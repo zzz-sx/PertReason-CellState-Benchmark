@@ -1,0 +1,27 @@
+status: final
+dataset: data/subsets/overnight_1k_seed42.jsonl
+split_manifest: data/manifests/overnight_1k_seed42.json
+prompts: outputs/final_1k/prompts
+effective_predictions: outputs/final_1k/predictions
+metrics: results/final_1k/metrics.csv
+provenance: results/final_1k/manifest.json
+original_nongraph_model_config: archive/2026-12-08-stage/history/outputs/overnight_seed42/run_config.json
+invalid_retry_config: outputs/phase1_invalid_retry_seed42/run_config.json
+formal_graph_model_config: outputs/threshold_v2_formal_seed42/run_config.json
+threshold_calibration: results/threshold_v2_formal/calibrated_thresholds.json
+threshold_training_ids: results/threshold_v2_formal/training_sample_ids.txt
+frozen_graph_mappings:
+  tahoe: data/knowledge_graphs/tahoe/drug_targets_omnipath.json
+  parse: data/knowledge_graphs/parse/cytokine_mapping_curated.json
+  gpsadb: data/knowledge_graphs/gpsadb/symbol_mapping.json
+arms:
+  e0: {source: e0}
+  e1: {source: e1}
+  e2a: {source: e2a}
+  e2a_plus: {source: e2a_plus}
+  e2b: {source: e2b}
+  e3a: {source: e3a}
+  e3b: {source: e3b}
+  e7a: {source: e7a_v2}
+  e7b: {source: e7b_v2}
+  pertreason_style: {source: pertreason_style_v2}

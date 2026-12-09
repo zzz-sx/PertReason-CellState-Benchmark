@@ -1,0 +1,28 @@
+[
+  {
+    "path": "data/raw/nopath_test_10k.jsonl",
+    "sha256": "7fe85e8a04e558394f513adc14b0fc63ccc082f98c43ddcdadeb38624ab02f34",
+    "size_bytes": 11915682
+  },
+  {
+    "path": "data/raw/pre_perturbation_union.csv",
+    "sha256": "db545070f705aac708baf1ecbd7ddb2fb22d66117f73ca0f893fe2fffa34cc3a",
+    "size_bytes": 76686114
+  },
+  {
+    "path": "data/knowledge_graphs/omnipath_edges.tsv.gz",
+    "sha256": "67087020030f2f05b6f33564e05fdbe7e46227fa5974a3d93ed1e23c80e17902",
+    "size_bytes": 1049321
+  },
+  {
+    "path": ".downloads/hgnc_complete_set.tsv",
+    "sha256": "e6f1e245ac6bf195bb71f5b7f0f19f0eff29aebb566efa93a75caae8d0d90526",
+    "size_bytes": 17067523
+  },
+  {
+    "path": "references/papers/author_release/model_prompt.py",
+    "sha256": "ba483205f63f8c83c05f42eacc1d2a90d01cb619c5574a6312e194f589f19cd0",
+    "size_bytes": 13026,
+    "url": "https://raw.githubusercontent.com/dongkwan-kim/PertReason/076b94497871719ec3bf9ce717a57b8800a6d8a4/src/model_prompt.py"
+  }
+]

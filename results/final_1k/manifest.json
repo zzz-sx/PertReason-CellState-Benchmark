@@ -1,0 +1,188 @@
+{
+  "arms": {
+    "e0": {
+      "frozen_prompt": {
+        "path": "archive/2026-12-08-stage/history/outputs/overnight_seed42/prompts/e0.jsonl",
+        "sha256": "484620fdaf2f431ac154f049983522b74a4d7a85c7a55cc84ff874d88d767769"
+      },
+      "raw_prediction": {
+        "path": "archive/2026-12-08-stage/history/outputs/overnight_seed42/predictions/e0.jsonl",
+        "sha256": "a8c61a2ebfa9d8e649c04d00457c96f66e3984810832bf58cb05c64f29e64439"
+      },
+      "prompt": {
+        "path": "outputs/final_1k/prompts/e0.jsonl",
+        "sha256": "484620fdaf2f431ac154f049983522b74a4d7a85c7a55cc84ff874d88d767769"
+      },
+      "prediction": {
+        "path": "outputs/final_1k/predictions/e0.jsonl",
+        "sha256": "4720b1f71acb860d1f5464d1357045e9d8cf2931062cb497a3db217b11cc2475"
+      }
+    },
+    "e1": {
+      "frozen_prompt": {
+        "path": "archive/2026-12-08-stage/history/outputs/overnight_seed42/prompts/e1.jsonl",
+        "sha256": "847b9504a64737e7d80d546174d0c1db5ce044299c573f16626600e944e25435"
+      },
+      "raw_prediction": {
+        "path": "archive/2026-12-08-stage/history/outputs/overnight_seed42/predictions/e1.jsonl",
+        "sha256": "4e102e3842cfd5ddd3d387231b5aa8c09de5662d409a96e876b9ca55746341da"
+      },
+      "prompt": {
+        "path": "outputs/final_1k/prompts/e1.jsonl",
+        "sha256": "847b9504a64737e7d80d546174d0c1db5ce044299c573f16626600e944e25435"
+      },
+      "prediction": {
+        "path": "outputs/final_1k/predictions/e1.jsonl",
+        "sha256": "e59d0e8b89c8b86e3d3ad3a1a230317b4b2c7127f184e485780708e01b87d154"
+      }
+    },
+    "e2a": {
+      "frozen_prompt": {
+        "path": "archive/2026-12-08-stage/history/outputs/overnight_seed42/prompts/e2a.jsonl",
+        "sha256": "5a7cc0511154ad2f291860ee3038cec74e2553ef0add64785aeebeeda5ec73d7"
+      },
+      "raw_prediction": {
+        "path": "archive/2026-12-08-stage/history/outputs/overnight_seed42/predictions/e2a.jsonl",
+        "sha256": "aee185390125d0880ba1380d16d887dd776ed6271206efa12cf88fdc90ab5686"
+      },
+      "prompt": {
+        "path": "outputs/final_1k/prompts/e2a.jsonl",
+        "sha256": "5a7cc0511154ad2f291860ee3038cec74e2553ef0add64785aeebeeda5ec73d7"
+      },
+      "prediction": {
+        "path": "outputs/final_1k/predictions/e2a.jsonl",
+        "sha256": "1b3308901656ef4e3c0f5bd4ee492a93bed366fab2139d53739cf350db1680ca"
+      }
+    },
+    "e2a_plus": {
+      "frozen_prompt": {
+        "path": "archive/2026-12-08-stage/history/outputs/overnight_seed42/prompts/e2a_plus.jsonl",
+        "sha256": "a1170acb7f81d0288d16ce2be48a58eaff37b2afed7e8a756beb5916602edd5a"
+      },
+      "raw_prediction": {
+        "path": "archive/2026-12-08-stage/history/outputs/overnight_seed42/predictions/e2a_plus.jsonl",
+        "sha256": "76f2b1639c92c755f71ee30a43f8e6fcbb0f52ff3406954e2aebef2eef609ea9"
+      },
+      "prompt": {
+        "path": "outputs/final_1k/prompts/e2a_plus.jsonl",
+        "sha256": "a1170acb7f81d0288d16ce2be48a58eaff37b2afed7e8a756beb5916602edd5a"
+      },
+      "prediction": {
+        "path": "outputs/final_1k/predictions/e2a_plus.jsonl",
+        "sha256": "6ce2ef3fa6c13f83aef9b65261118e6dd109d1b8b55386b44154bd56ffc8207c"
+      }
+    },
+    "e2b": {
+      "frozen_prompt": {
+        "path": "archive/2026-12-08-stage/history/outputs/overnight_seed42/prompts/e2b.jsonl",
+        "sha256": "632ad85862c9f7b9d976af5f5bcf0829efa9d8a0bae6a351f17dbb57bbe05a02"
+      },
+      "raw_prediction": {
+        "path": "archive/2026-12-08-stage/history/outputs/overnight_seed42/predictions/e2b.jsonl",
+        "sha256": "f87ec18a8eb5eca51bbe2d70261730ec72f0fee811098a6bbe3f6a01b91d91da"
+      },
+      "prompt": {
+        "path": "outputs/final_1k/prompts/e2b.jsonl",
+        "sha256": "632ad85862c9f7b9d976af5f5bcf0829efa9d8a0bae6a351f17dbb57bbe05a02"
+      },
+      "prediction": {
+        "path": "outputs/final_1k/predictions/e2b.jsonl",
+        "sha256": "714d800c4d4b11c711c50fea8f40ae53813123e6b4c4cec5c730dc03d9b205fc"
+      }
+    },
+    "e3a": {
+      "frozen_prompt": {
+        "path": "archive/2026-12-08-stage/history/outputs/overnight_seed42/prompts/e3a.jsonl",
+        "sha256": "75134657f1b10fbd0ab2be90aa0b3cc5f1b11f96385b31f5cef8ecf8c3aa3938"
+      },
+      "raw_prediction": {
+        "path": "archive/2026-12-08-stage/history/outputs/overnight_seed42/predictions/e3a.jsonl",
+        "sha256": "5e787f44c339f19cd21b405c47efc8e5cda2baea9f51138d542d15d539b97693"
+      },
+      "prompt": {
+        "path": "outputs/final_1k/prompts/e3a.jsonl",
+        "sha256": "75134657f1b10fbd0ab2be90aa0b3cc5f1b11f96385b31f5cef8ecf8c3aa3938"
+      },
+      "prediction": {
+        "path": "outputs/final_1k/predictions/e3a.jsonl",
+        "sha256": "e39a9792d14a0631c914f8f3c98304b8fc0181e4209e3a23ff2b0e8ee0f10d93"
+      }
+    },
+    "e3b": {
+      "frozen_prompt": {
+        "path": "archive/2026-12-08-stage/history/outputs/overnight_seed42/prompts/e3b.jsonl",
+        "sha256": "9234e9efa9fb94d9954061bc5ce1d6a08000fe0a82e684ad42ca7ee2cec45921"
+      },
+      "raw_prediction": {
+        "path": "archive/2026-12-08-stage/history/outputs/overnight_seed42/predictions/e3b.jsonl",
+        "sha256": "85d5ac38c6f3f7699d2d880820d3ecbec7e7ac204bb6e9cd63aa02d2985e3bd0"
+      },
+      "prompt": {
+        "path": "outputs/final_1k/prompts/e3b.jsonl",
+        "sha256": "9234e9efa9fb94d9954061bc5ce1d6a08000fe0a82e684ad42ca7ee2cec45921"
+      },
+      "prediction": {
+        "path": "outputs/final_1k/predictions/e3b.jsonl",
+        "sha256": "de3d6d775a70f61461914a165d28373137d4d78798ea0e66a374eedd954c31fb"
+      }
+    },
+    "e7a": {
+      "frozen_prompt": {
+        "path": "outputs/threshold_v2_formal_seed42/prompts/e7a_v2.jsonl",
+        "sha256": "33db1647aefd50790bf145f1f569b0478d17db235944c8cbce569aa18f813a69"
+      },
+      "raw_prediction": {
+        "path": "outputs/threshold_v2_formal_seed42/predictions/e7a_v2.jsonl",
+        "sha256": "2aa3b79e24edf7be12b39b9523faffd93570c69590f1b29b840ee2c828b3876b"
+      },
+      "prompt": {
+        "path": "outputs/final_1k/prompts/e7a.jsonl",
+        "sha256": "33db1647aefd50790bf145f1f569b0478d17db235944c8cbce569aa18f813a69"
+      },
+      "prediction": {
+        "path": "outputs/final_1k/predictions/e7a.jsonl",
+        "sha256": "2aa3b79e24edf7be12b39b9523faffd93570c69590f1b29b840ee2c828b3876b"
+      }
+    },
+    "e7b": {
+      "frozen_prompt": {
+        "path": "outputs/threshold_v2_formal_seed42/prompts/e7b_v2.jsonl",
+        "sha256": "f4b31fe513b0f1bb3943eeab56afb507e3e0a4d7e5a6bf3fc97e97e3d0322889"
+      },
+      "raw_prediction": {
+        "path": "outputs/threshold_v2_formal_seed42/predictions/e7b_v2.jsonl",
+        "sha256": "bca99ed6979333943caa2a6f56d1ad8e0140ce3e60f882189b0f3dee0612dce0"
+      },
+      "prompt": {
+        "path": "outputs/final_1k/prompts/e7b.jsonl",
+        "sha256": "f4b31fe513b0f1bb3943eeab56afb507e3e0a4d7e5a6bf3fc97e97e3d0322889"
+      },
+      "prediction": {
+        "path": "outputs/final_1k/predictions/e7b.jsonl",
+        "sha256": "bca99ed6979333943caa2a6f56d1ad8e0140ce3e60f882189b0f3dee0612dce0"
+      }
+    },
+    "pertreason_style": {
+      "frozen_prompt": {
+        "path": "outputs/threshold_v2_formal_seed42/prompts/pertreason_style_v2.jsonl",
+        "sha256": "0e9b21b7601bccc01997e26b4f9d9336fff8c0587f4063b3d1517f84f324c068"
+      },
+      "raw_prediction": {
+        "path": "outputs/threshold_v2_formal_seed42/predictions/pertreason_style_v2.jsonl",
+        "sha256": "7748952c544b4de188b5f3f3360c75d541960a5d79357e4681fd3f11f2a50448"
+      },
+      "prompt": {
+        "path": "outputs/final_1k/prompts/pertreason_style.jsonl",
+        "sha256": "0e9b21b7601bccc01997e26b4f9d9336fff8c0587f4063b3d1517f84f324c068"
+      },
+      "prediction": {
+        "path": "outputs/final_1k/predictions/pertreason_style.jsonl",
+        "sha256": "7748952c544b4de188b5f3f3360c75d541960a5d79357e4681fd3f11f2a50448"
+      }
+    }
+  },
+  "replaced_invalid": 11,
+  "retry_file": "outputs/phase1_invalid_retry_seed42/retry_responses.jsonl",
+  "retry_sha256": "ab5ac5ac843acb0d915f75d4d5999c573a697480301fae9b6ab6958ff496398b",
+  "metrics_sha256": "f84c14321997ea32055711726f5132ac16218eec168608e28cb23153b1f313cb"
+}

@@ -1,0 +1,16 @@
+confirmed:
+  model: gpt-5.6-sol
+  api_key_env: OPENAI_API_KEY
+  paid_api_in_phase_1: false
+handoff_defaults:
+  endpoint: chat_completions
+  max_tokens: 2048
+  temperature: 0.0
+  top_p: 1.0
+  seed: 42
+pending_validation:
+  endpoint: responses
+  reasoning_effort: null
+  max_output_tokens: null
+  parser_version: null
+  live_smoke_test: not_authorized_in_phase_1

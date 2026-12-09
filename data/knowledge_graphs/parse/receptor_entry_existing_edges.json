@@ -1,0 +1,324 @@
+{
+  "4-1BBL": [
+    "TNFRSF9"
+  ],
+  "ADSF": [
+    "TLR4"
+  ],
+  "APRIL": [
+    "FAS",
+    "SDC1",
+    "TNFRSF13B",
+    "TNFRSF14",
+    "TNFRSF17",
+    "TNFRSF1A"
+  ],
+  "BAFF": [
+    "TNFRSF13B",
+    "TNFRSF13C",
+    "TNFRSF17"
+  ],
+  "C5a": [
+    "C5AR1",
+    "C5AR2"
+  ],
+  "CD27L": [
+    "CD27"
+  ],
+  "CD30L": [
+    "TNFRSF8"
+  ],
+  "CD40L": [
+    "CD40",
+    "ITGA2B",
+    "ITGA4",
+    "ITGA5",
+    "ITGAM",
+    "ITGAV",
+    "ITGB1",
+    "ITGB2",
+    "ITGB3"
+  ],
+  "CT-1": [],
+  "Decorin": [
+    "EGFR",
+    "ERBB4",
+    "MET",
+    "TLR2",
+    "TLR4"
+  ],
+  "EGF": [
+    "AXL",
+    "EGFR",
+    "ERBB2",
+    "ERBB3",
+    "ERBB4",
+    "NRP1"
+  ],
+  "EPO": [
+    "CRLF3",
+    "EPHB4",
+    "EPOR"
+  ],
+  "FLT3L": [
+    "FLT3"
+  ],
+  "FasL": [
+    "FAS"
+  ],
+  "G-CSF": [
+    "CSF3R"
+  ],
+  "GDNF": [
+    "GFRA1",
+    "GFRA2",
+    "RET",
+    "SDC3"
+  ],
+  "GITRL": [
+    "TNFRSF18"
+  ],
+  "HGF": [
+    "CD44",
+    "MET",
+    "NRP1",
+    "NRP2",
+    "SDC1"
+  ],
+  "IFN-alpha1": [],
+  "IFN-beta": [
+    "IFNAR1",
+    "IFNAR2"
+  ],
+  "IFN-epsilon": [],
+  "IFN-gamma": [
+    "IFNGR1"
+  ],
+  "IFN-lambda1": [
+    "IFNLR1",
+    "IL10RB"
+  ],
+  "IFN-lambda2": [
+    "IFNLR1",
+    "IL10RB"
+  ],
+  "IFN-omega": [
+    "IFNAR1",
+    "IFNAR2"
+  ],
+  "IGF-1": [
+    "IGF1R",
+    "ITGA6",
+    "ITGAV",
+    "ITGB3",
+    "ITGB4"
+  ],
+  "IL-1-alpha": [
+    "IL1R1",
+    "IL1R2"
+  ],
+  "IL-1-beta": [
+    "IL1R1",
+    "IL1R2",
+    "IL1RAP",
+    "ITGA5",
+    "ITGAV",
+    "ITGB1",
+    "ITGB3"
+  ],
+  "IL-10": [
+    "IL10RA",
+    "IL10RB"
+  ],
+  "IL-11": [
+    "IL11RA"
+  ],
+  "IL-12": [],
+  "IL-13": [
+    "IL13RA1",
+    "IL13RA2",
+    "IL2RG",
+    "IL4R"
+  ],
+  "IL-15": [
+    "IL15RA",
+    "IL2RB",
+    "IL2RG"
+  ],
+  "IL-17A": [
+    "IL17RA",
+    "IL17RC"
+  ],
+  "IL-17B": [
+    "IL17RB"
+  ],
+  "IL-17D": [],
+  "IL-17F": [
+    "IL17RA",
+    "IL17RC"
+  ],
+  "IL-1Ra": [
+    "IL1R1",
+    "IL1R2"
+  ],
+  "IL-2": [
+    "IL2RA",
+    "IL2RB",
+    "IL2RG"
+  ],
+  "IL-20": [
+    "IL20RA",
+    "IL20RB",
+    "IL22RA1"
+  ],
+  "IL-21": [
+    "IL21R",
+    "IL2RG"
+  ],
+  "IL-22": [
+    "IL10RB",
+    "IL22RA1",
+    "IL22RA2"
+  ],
+  "IL-23": [],
+  "IL-24": [
+    "IL10RB",
+    "IL20RA",
+    "IL20RB",
+    "IL22RA1"
+  ],
+  "IL-26": [
+    "IL10RB",
+    "IL20RA"
+  ],
+  "IL-27": [],
+  "IL-3": [
+    "CSF2RB",
+    "IL3RA"
+  ],
+  "IL-31": [
+    "IL31RA",
+    "OSMR"
+  ],
+  "IL-32-beta": [
+    "ITGB3"
+  ],
+  "IL-33": [
+    "IL1RAP",
+    "IL1RL1"
+  ],
+  "IL-34": [
+    "CSF1R",
+    "PTPRZ1"
+  ],
+  "IL-35": [],
+  "IL-36-alpha": [
+    "IL1RAP",
+    "IL1RL2"
+  ],
+  "IL-36Ra": [
+    "IL1RL2"
+  ],
+  "IL-4": [
+    "IL13RA1",
+    "IL13RA2",
+    "IL2RG",
+    "IL4R"
+  ],
+  "IL-5": [
+    "CSF2RB",
+    "IL5RA"
+  ],
+  "IL-6": [
+    "IL6R",
+    "IL6ST"
+  ],
+  "IL-7": [
+    "IL2RG",
+    "IL7R"
+  ],
+  "IL-8": [
+    "ACKR1",
+    "CXCR1",
+    "CXCR2",
+    "SDC2"
+  ],
+  "IL-9": [
+    "IL9R"
+  ],
+  "LIF": [
+    "IL6ST",
+    "LIFR",
+    "LRP1"
+  ],
+  "LIGHT": [
+    "LTBR",
+    "TNFRSF14"
+  ],
+  "LT-alpha1-beta2": [],
+  "LT-alpha2-beta1": [],
+  "Leptin": [
+    "LEPR"
+  ],
+  "M-CSF": [
+    "CSF1R"
+  ],
+  "Noggin": [],
+  "OSM": [
+    "IL6ST",
+    "LIFR",
+    "OSMR"
+  ],
+  "OX40L": [
+    "TNFRSF4"
+  ],
+  "PRL": [
+    "PRLR"
+  ],
+  "PSPN": [
+    "GFRA1",
+    "GFRA4",
+    "RET"
+  ],
+  "RANKL": [
+    "LGR4",
+    "TNFRSF11A"
+  ],
+  "SCF": [
+    "KIT"
+  ],
+  "TL1A": [
+    "TNFRSF25"
+  ],
+  "TNF-alpha": [
+    "TNFRSF1A",
+    "TNFRSF1B"
+  ],
+  "TRAIL": [
+    "TNFRSF10A",
+    "TNFRSF10B",
+    "TNFRSF10C",
+    "TNFRSF10D"
+  ],
+  "TSLP": [
+    "CRLF2",
+    "IL7R"
+  ],
+  "TWEAK": [
+    "CD163",
+    "TNFRSF12A",
+    "TNFRSF25"
+  ],
+  "VEGF": [
+    "CD44",
+    "FLT1",
+    "GPC1",
+    "ITGA9",
+    "ITGB1",
+    "KDR",
+    "NRP1",
+    "NRP2",
+    "PDGFRB",
+    "PTPRZ1"
+  ]
+}

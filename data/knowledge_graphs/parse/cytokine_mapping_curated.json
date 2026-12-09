@@ -1,0 +1,245 @@
+{
+  "4-1BBL": [
+    "TNFSF9"
+  ],
+  "ADSF": [
+    "RETN"
+  ],
+  "APRIL": [
+    "TNFSF13"
+  ],
+  "BAFF": [
+    "TNFSF13B"
+  ],
+  "C5a": [
+    "C5"
+  ],
+  "CD27L": [
+    "CD70"
+  ],
+  "CD30L": [
+    "TNFSF8"
+  ],
+  "CD40L": [
+    "CD40LG"
+  ],
+  "CT-1": [
+    "CTF1"
+  ],
+  "Decorin": [
+    "DCN"
+  ],
+  "EGF": [
+    "EGF"
+  ],
+  "EPO": [
+    "EPO"
+  ],
+  "FLT3L": [
+    "FLT3LG"
+  ],
+  "FasL": [
+    "FASLG"
+  ],
+  "G-CSF": [
+    "CSF3"
+  ],
+  "GDNF": [
+    "GDNF"
+  ],
+  "GITRL": [
+    "TNFSF18"
+  ],
+  "HGF": [
+    "HGF"
+  ],
+  "IFN-alpha1": [
+    "IFNA1"
+  ],
+  "IFN-beta": [
+    "IFNB1"
+  ],
+  "IFN-epsilon": [
+    "IFNE"
+  ],
+  "IFN-gamma": [
+    "IFNG"
+  ],
+  "IFN-lambda1": [
+    "IFNL1"
+  ],
+  "IFN-lambda2": [
+    "IFNL2"
+  ],
+  "IFN-omega": [
+    "IFNW1"
+  ],
+  "IGF-1": [
+    "IGF1"
+  ],
+  "IL-1-alpha": [
+    "IL1A"
+  ],
+  "IL-1-beta": [
+    "IL1B"
+  ],
+  "IL-10": [
+    "IL10"
+  ],
+  "IL-11": [
+    "IL11"
+  ],
+  "IL-12": [
+    "IL12A",
+    "IL12B"
+  ],
+  "IL-13": [
+    "IL13"
+  ],
+  "IL-15": [
+    "IL15"
+  ],
+  "IL-17A": [
+    "IL17A"
+  ],
+  "IL-17B": [
+    "IL17B"
+  ],
+  "IL-17D": [
+    "IL17D"
+  ],
+  "IL-17F": [
+    "IL17F"
+  ],
+  "IL-1Ra": [
+    "IL1RN"
+  ],
+  "IL-2": [
+    "IL2"
+  ],
+  "IL-20": [
+    "IL20"
+  ],
+  "IL-21": [
+    "IL21"
+  ],
+  "IL-22": [
+    "IL22"
+  ],
+  "IL-23": [
+    "IL23A",
+    "IL12B"
+  ],
+  "IL-24": [
+    "IL24"
+  ],
+  "IL-26": [
+    "IL26"
+  ],
+  "IL-27": [
+    "IL27",
+    "EBI3"
+  ],
+  "IL-3": [
+    "IL3"
+  ],
+  "IL-31": [
+    "IL31"
+  ],
+  "IL-32-beta": [
+    "IL32"
+  ],
+  "IL-33": [
+    "IL33"
+  ],
+  "IL-34": [
+    "IL34"
+  ],
+  "IL-35": [
+    "IL12A",
+    "EBI3"
+  ],
+  "IL-36-alpha": [
+    "IL36A"
+  ],
+  "IL-36Ra": [
+    "IL36RN"
+  ],
+  "IL-4": [
+    "IL4"
+  ],
+  "IL-5": [
+    "IL5"
+  ],
+  "IL-6": [
+    "IL6"
+  ],
+  "IL-7": [
+    "IL7"
+  ],
+  "IL-8": [
+    "CXCL8"
+  ],
+  "IL-9": [
+    "IL9"
+  ],
+  "LIF": [
+    "LIF"
+  ],
+  "LIGHT": [
+    "TNFSF14"
+  ],
+  "LT-alpha1-beta2": [
+    "LTA",
+    "LTB"
+  ],
+  "LT-alpha2-beta1": [
+    "LTA",
+    "LTB"
+  ],
+  "Leptin": [
+    "LEP"
+  ],
+  "M-CSF": [
+    "CSF1"
+  ],
+  "Noggin": [
+    "NOG"
+  ],
+  "OSM": [
+    "OSM"
+  ],
+  "OX40L": [
+    "TNFSF4"
+  ],
+  "PRL": [
+    "PRL"
+  ],
+  "PSPN": [
+    "PSPN"
+  ],
+  "RANKL": [
+    "TNFSF11"
+  ],
+  "SCF": [
+    "KITLG"
+  ],
+  "TL1A": [
+    "TNFSF15"
+  ],
+  "TNF-alpha": [
+    "TNF"
+  ],
+  "TRAIL": [
+    "TNFSF10"
+  ],
+  "TSLP": [
+    "TSLP"
+  ],
+  "TWEAK": [
+    "TNFSF12"
+  ],
+  "VEGF": [
+    "VEGFA"
+  ]
+}

@@ -1,0 +1,20 @@
+dataset_status: frozen_handoff
+full: data/raw/nopath_test_10k.jsonl
+development: data/subsets/dev_balanced_1512_seed42.jsonl
+development_manifest: data/manifests/dev_balanced_1512_seed42.manifest.json
+pre: data/raw/pre_perturbation_union.csv
+graph: data/knowledge_graphs/omnipath_edges.tsv.gz
+dependency_manifest: data/manifests/source_files.json
+graph_mappings:
+  original:
+    drug: data/knowledge_graphs/tahoe/drug_targets_seed.json
+    cytokine: data/knowledge_graphs/parse/cytokine_mapping_original.json
+  curated:
+    drug: data/knowledge_graphs/tahoe/drug_targets_omnipath.json
+    cytokine: data/knowledge_graphs/parse/cytokine_mapping_curated.json
+    gps_symbols: data/knowledge_graphs/gpsadb/symbol_mapping.json
+    parse_receptors: data/knowledge_graphs/parse/receptor_entry_existing_edges.json
+deferred_subset:
+  size: 1000
+  strata: [source, ground_truth]
+  status: not_materialized

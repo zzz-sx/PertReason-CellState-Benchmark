@@ -1,0 +1,29 @@
+{
+  "revision": "076b94497871719ec3bf9ce717a57b8800a6d8a4",
+  "files": [
+    {
+      "source": "https://github.com/dongkwan-kim/PertReason/blob/076b94497871719ec3bf9ce717a57b8800a6d8a4/src/model_prompt.py",
+      "project_path": "references/papers/author_release/model_prompt.py",
+      "size_bytes": 13026,
+      "sha256": "ba483205f63f8c83c05f42eacc1d2a90d01cb619c5574a6312e194f589f19cd0",
+      "use": "original public paper example artifacts; legacy dataset only",
+      "allowed_for_input_construction": false
+    },
+    {
+      "source": "https://github.com/dongkwan-kim/PertReason/blob/076b94497871719ec3bf9ce717a57b8800a6d8a4/data_samples/basal_thresholds.json",
+      "project_path": "references/papers/author_release/basal_thresholds.json",
+      "size_bytes": 1197,
+      "sha256": "4916e6e8f3f009596bbebd38efd67d1274b51c76f17e3f6ca2169d2b4963ab1b",
+      "use": "original public paper example artifacts; legacy dataset only",
+      "allowed_for_input_construction": false
+    },
+    {
+      "source": "https://github.com/dongkwan-kim/PertReason/blob/076b94497871719ec3bf9ce717a57b8800a6d8a4/data_samples/samples_input.jsonl",
+      "project_path": "references/papers/author_release/samples_input.jsonl",
+      "size_bytes": 2403,
+      "sha256": "e5790baa8f74de83f4256697ebb7f737d9f9fa2b43a8ec60760e0700a15089d5",
+      "use": "original public paper example artifacts; legacy dataset only",
+      "allowed_for_input_construction": false
+    }
+  ]
+}
