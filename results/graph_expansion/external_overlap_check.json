@@ -1,0 +1,7 @@
+{
+  "curated_low_throughput_records": 132,
+  "exact_benchmark_query_pair_matches": [],
+  "count_exact_pairs": 0,
+  "imported_external_response_matrices": 0,
+  "provenance_limit": "No GEO or publication IDs supplied per assay by the local benchmark manifest. Exact perturbation–target overlap only; full assay-level provenance unresolved."
+}

@@ -1,0 +1,1799 @@
+{
+  "omni_archive.tsv.xz": {
+    "url": "https://archive.omnipathdb.org/legacy-interactions-collectri2-separate-20260625T011819Z/omnipath_webservice_interactions.tsv.xz",
+    "sha256": "cbacbd68725e1b99114d3c8dd090a7677e0703d6fb9db6a3315a1fbf2eede332"
+  },
+  "omni_resources.json": {
+    "url": "https://omnipathdb.org/resources",
+    "sha256": "4064ee6eca41f1f2acb1fd40cc82eacc157f2f8b274f7cf7f60f0443a3427672"
+  },
+  "trrust.tsv": {
+    "url": "https://www.grnpedia.org/trrust/data/trrust_rawdata.human.tsv",
+    "sha256": "9b909319ccc8e36588b5a1bd3640e0dfba03936c6fc154cc4304d742bec11bed"
+  },
+  "signor.tsv": {
+    "url": "https://signor.uniroma2.it/download_entity.php?organism=human&format=csv&submit=Download",
+    "sha256": "eb31083c67143d990b43de6aa34d6d37db03f4db279919ae4689470898947930"
+  },
+  "pc14_detailed.tsv.gz": {
+    "url": "https://download.baderlab.org/PathwayCommons/PC2/v14/pc-hgnc.txt.gz",
+    "sha256": "065707de92e189376f9ba72b850a4e2b4662ba95beda1f777b69ee7f9ca908a5"
+  },
+  "mirtarbase_reporter.csv": {
+    "url": "https://awi.cuhk.edu.cn/miRTarBase/downloads/files/11.0/miRTarBase_SE_R.csv",
+    "sha256": "c6a712f717a613ca5b0e9d7fc23af9782e80ba7bd77d9dadc3eafde1fefa815c"
+  },
+  "mirtarbase_license.txt": {
+    "url": "https://awi.cuhk.edu.cn/miRTarBase/downloads/files/LICENSE",
+    "sha256": null
+  },
+  "base_graph_sha256": "67087020030f2f05b6f33564e05fdbe7e46227fa5974a3d93ed1e23c80e17902",
+  "base_edge_types": {
+    "unknown": 108620,
+    "inhibits": 21666,
+    "activates": 152576
+  },
+  "base_release": "unknown",
+  "hgnc_sha256": "e6f1e245ac6bf195bb71f5b7f0f19f0eff29aebb566efa93a75caae8d0d90526",
+  "gencode_sha256": "b12d327d9d82a5ab52eebabbc1a4a92f4c7b0a9d07a88f451fb09c1cfbe91024",
+  "evidence_exclusions_sha256": "991d204dc935e974f63a394e3b929313a77162ca3637c4525118cc5616daf7f5",
+  "resource_licenses": {
+    "ProtMapper": {
+      "name": "CC BY 4.0",
+      "full_name": "Creative Commons Attribution 4.0 International",
+      "purpose": "commercial",
+      "attrib": "attrib",
+      "sharing": "free",
+      "url": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "RLIMS-P_ProtMapper": {
+      "name": "CC BY 4.0",
+      "full_name": "Creative Commons Attribution 4.0 International",
+      "purpose": "commercial",
+      "attrib": "attrib",
+      "sharing": "free",
+      "url": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "PhosphoSite_KEA": {
+      "name": "CC BY-NC-SA 3.0",
+      "full_name": "Creative Commons Attribution-NonCommercial-ShareAlike 3.0 International",
+      "purpose": "academic",
+      "attrib": "attrib",
+      "sharing": "alike",
+      "url": "https://creativecommons.org/licenses/by-nc-sa/3.0/"
+    },
+    "SignaLink3": {
+      "name": "CC BY-SA 3.0",
+      "full_name": "Creative Commons Attribution-ShareAlike 3.0 International",
+      "purpose": "commercial",
+      "attrib": "attrib",
+      "sharing": "alike",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0/"
+    },
+    "phosphoELM_KEA": {
+      "name": "ELM",
+      "full_name": "ELM Software License Agreement",
+      "purpose": "academic",
+      "attrib": "attrib",
+      "sharing": "free",
+      "url": "http://elm.eu.org/media/Elm_academic_license.pdf"
+    },
+    "UniProt_LRdb": {
+      "name": "CC BY 4.0",
+      "full_name": "Creative Commons Attribution 4.0 International",
+      "purpose": "commercial",
+      "attrib": "attrib",
+      "sharing": "free",
+      "url": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "Li2012": {
+      "name": "CC BY-NC 3.0",
+      "full_name": "Creative Commons Attribution-NonCommercial 3.0 International",
+      "purpose": "academic",
+      "attrib": "attrib",
+      "sharing": "free",
+      "url": "https://creativecommons.org/licenses/by-nc/3.0/"
+    },
+    "Lit-BM-17": {
+      "name": "CC BY 4.0",
+      "full_name": "Creative Commons Attribution 4.0 International",
+      "purpose": "commercial",
+      "attrib": "attrib",
+      "sharing": "free",
+      "url": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "talklr": {
+      "name": "GPLv3",
+      "full_name": "GNU General Public License version 3",
+      "purpose": "commercial",
+      "attrib": "attrib",
+      "sharing": "alike",
+      "url": "https://www.gnu.org/licenses/gpl-3.0.html"
+    },
+    "scConnect": {
+      "name": "MIT",
+      "full_name": "MIT License",
+      "purpose": "commercial",
+      "attrib": "attrib",
+      "sharing": "free",
+      "url": "https://spdx.org/licenses/MIT.html"
+    },
+    "PAZAR_DoRothEA": {
+      "name": "LGPLv3",
+      "full_name": "GNU Lesser General Public License version 3",
+      "purpose": "commercial",
+      "attrib": "attrib",
+      "sharing": "free",
+      "url": "https://www.gnu.org/licenses/lgpl-3.0.en.html"
+    },
+    "miRDeathDB": {
+      "name": "CC BY-NC 4.0",
+      "full_name": "Creative Commons Attribution-NonCommercial 4.0 International",
+      "purpose": "academic",
+      "attrib": "attrib",
+      "sharing": "free",
+      "url": "https://creativecommons.org/licenses/by-nc/4.0/"
+    },
+    "DLRP_talklr": {
+      "name": "Unspecified NC-SA",
+      "full_name": "Unspecified Non-commercial Redistributable",
+      "purpose": "academic",
+      "attrib": "attrib",
+      "sharing": "alike",
+      "url": ""
+    },
+    "CancerCellMap": {
+      "name": "CC BY 2.5",
+      "full_name": "Creative Commons Attribution 2.5 International",
+      "purpose": "commercial",
+      "attrib": "attrib",
+      "sharing": "free",
+      "url": "https://creativecommons.org/licenses/by/2.5/"
+    },
+    "BEL-Large-Corpus_ProtMapper": {
+      "name": "NAR Open Access",
+      "full_name": "Nucleic Acids Research Open Access",
+      "purpose": "commercial",
+      "attrib": "attrib",
+      "sharing": "alike",
+      "url": ""
+    },
+    "PhosphoSite_noref": {
+      "name": "CC BY-NC-SA 3.0",
+      "full_name": "Creative Commons Attribution-NonCommercial-ShareAlike 3.0 International",
+      "purpose": "academic",
+      "attrib": "attrib",
+      "sharing": "alike",
+      "url": "https://creativecommons.org/licenses/by-nc-sa/3.0/"
+    },
+    "PAZAR": {
+      "name": "LGPLv3",
+      "full_name": "GNU Lesser General Public License version 3",
+      "purpose": "commercial",
+      "attrib": "attrib",
+      "sharing": "free",
+      "url": "https://www.gnu.org/licenses/lgpl-3.0.en.html"
+    },
+    "miRecords": {
+      "name": "miRecords",
+      "full_name": "miRecords License",
+      "purpose": "commercial",
+      "attrib": "attrib",
+      "sharing": "free",
+      "url": "http://c1.accurascience.com/miRecords/copyright.php"
+    },
+    "NTNU.Curated_CollecTRI": {
+      "name": "CC BY 4.0",
+      "full_name": "Creative Commons Attribution 4.0 International",
+      "purpose": "commercial",
+      "attrib": "attrib",
+      "sharing": "free",
+      "url": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "PDZBase": {
+      "name": "Unspecified NC-SA",
+      "full_name": "Unspecified Non-commercial Redistributable",
+      "purpose": "academic",
+      "attrib": "attrib",
+      "sharing": "alike",
+      "url": ""
+    },
+    "phosphoELM": {
+      "name": "ELM",
+      "full_name": "ELM Software License Agreement",
+      "purpose": "academic",
+      "attrib": "attrib",
+      "sharing": "free",
+      "url": "http://elm.eu.org/media/Elm_academic_license.pdf"
+    },
+    "TCRcuration_SignaLink3": {
+      "name": "CC BY-SA 3.0",
+      "full_name": "Creative Commons Attribution-ShareAlike 3.0 International",
+      "purpose": "commercial",
+      "attrib": "attrib",
+      "sharing": "alike",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0/"
+    },
+    "CellCall": {
+      "name": "Artistic-2.0",
+      "full_name": "Artistic License 2.0",
+      "purpose": "commercial",
+      "attrib": "attrib",
+      "sharing": "alike",
+      "url": "https://directory.fsf.org/wiki/License:Artistic-2.0"
+    },
+    "Adhesome": {
+      "name": "CC BY 4.0",
+      "full_name": "Creative Commons Attribution 4.0 International",
+      "purpose": "commercial",
+      "attrib": "attrib",
+      "sharing": "free",
+      "url": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "HPMR_Cellinker": {
+      "name": "CC BY-NC 4.0",
+      "full_name": "Creative Commons Attribution-NonCommercial 4.0 International",
+      "purpose": "academic",
+      "attrib": "attrib",
+      "sharing": "free",
+      "url": "https://creativecommons.org/licenses/by-nc/4.0/"
+    },
+    "DoRothEA-reviews_DoRothEA": {
+      "name": "CC BY 4.0",
+      "full_name": "Creative Commons Attribution 4.0 International",
+      "purpose": "commercial",
+      "attrib": "attrib",
+      "sharing": "free",
+      "url": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "connectomeDB2020": {
+      "name": "MIT",
+      "full_name": "MIT License",
+      "purpose": "commercial",
+      "attrib": "attrib",
+      "sharing": "free",
+      "url": "https://spdx.org/licenses/MIT.html"
+    },
+    "AlzPathway": {
+      "name": "CC BY 3.0",
+      "full_name": "Creative Commons Attribution 3.0 International",
+      "purpose": "commercial",
+      "attrib": "attrib",
+      "sharing": "free",
+      "url": "https://creativecommons.org/licenses/by/3.0/"
+    },
+    "LRdb": {
+      "name": "GPLv3",
+      "full_name": "GNU General Public License version 3",
+      "purpose": "commercial",
+      "attrib": "attrib",
+      "sharing": "alike",
+      "url": "https://www.gnu.org/licenses/gpl-3.0.html"
+    },
+    "SPIKE": {
+      "name": "CC BY 4.0",
+      "full_name": "Creative Commons Attribution 4.0 International",
+      "purpose": "commercial",
+      "attrib": "attrib",
+      "sharing": "free",
+      "url": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "HPRD_MIMP": {
+      "name": "HPRD",
+      "full_name": "HPRD License",
+      "purpose": "academic",
+      "attrib": "attrib",
+      "sharing": "free",
+      "url": "http://hprd.org/FAQ"
+    },
+    "HTRI_CollecTRI": {
+      "name": "LGPLv3",
+      "full_name": "GNU Lesser General Public License version 3",
+      "purpose": "commercial",
+      "attrib": "attrib",
+      "sharing": "free",
+      "url": "https://www.gnu.org/licenses/lgpl-3.0.en.html"
+    },
+    "Guide2Pharma_LRdb": {
+      "name": "CC BY-SA 3.0",
+      "full_name": "Creative Commons Attribution-ShareAlike 3.0 International",
+      "purpose": "commercial",
+      "attrib": "attrib",
+      "sharing": "alike",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0/"
+    },
+    "TRRUST_DoRothEA": {
+      "name": "CC BY-SA 4.0",
+      "full_name": "Creative Commons Attribution-ShareAlike 4.0 International",
+      "purpose": "commercial",
+      "attrib": "attrib",
+      "sharing": "alike",
+      "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "TFe_DoRothEA": {
+      "name": "CC BY-SA 3.0",
+      "full_name": "Creative Commons Attribution-ShareAlike 3.0 International",
+      "purpose": "commercial",
+      "attrib": "attrib",
+      "sharing": "alike",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0/"
+    },
+    "dbPTM": {
+      "name": "NAR Open Access",
+      "full_name": "Nucleic Acids Research Open Access",
+      "purpose": "commercial",
+      "attrib": "attrib",
+      "sharing": "alike",
+      "url": ""
+    },
+    "HINT": {
+      "name": "Unspecified NC-SA",
+      "full_name": "Unspecified Non-commercial Redistributable",
+      "purpose": "academic",
+      "attrib": "attrib",
+      "sharing": "alike",
+      "url": ""
+    },
+    "HuRI": {
+      "name": "CC BY 4.0",
+      "full_name": "Creative Commons Attribution 4.0 International",
+      "purpose": "commercial",
+      "attrib": "attrib",
+      "sharing": "free",
+      "url": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "ReMap_DoRothEA": {
+      "name": "CC BY 4.0",
+      "full_name": "Creative Commons Attribution 4.0 International",
+      "purpose": "commercial",
+      "attrib": "attrib",
+      "sharing": "free",
+      "url": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "HPRD_LRdb": {
+      "name": "HPRD",
+      "full_name": "HPRD License",
+      "purpose": "academic",
+      "attrib": "attrib",
+      "sharing": "free",
+      "url": "http://hprd.org/FAQ"
+    },
+    "DLRP_Cellinker": {
+      "name": "Unspecified NC-SA",
+      "full_name": "Unspecified Non-commercial Redistributable",
+      "purpose": "academic",
+      "attrib": "attrib",
+      "sharing": "alike",
+      "url": ""
+    },
+    "ENCODE_tf-mirna": {
+      "name": "CC BY 4.0",
+      "full_name": "Creative Commons Attribution 4.0 International",
+      "purpose": "commercial",
+      "attrib": "attrib",
+      "sharing": "free",
+      "url": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "InnateDB_SignaLink3": {
+      "name": "DSL",
+      "full_name": "Design Science License",
+      "purpose": "commercial",
+      "attrib": "attrib",
+      "sharing": "alike",
+      "url": "https://www.gnu.org/licenses/license-list.html#dsl"
+    },
+    "Reactome_SignaLink3": {
+      "name": "CC0 1.0",
+      "full_name": "Creative Commons Zero 1.0 Universal",
+      "purpose": "commercial",
+      "attrib": "noattrib",
+      "sharing": "free",
+      "url": "https://creativecommons.org/publicdomain/zero/1.0/legalcode"
+    },
+    "DoRothEA": {
+      "name": "Composite",
+      "full_name": "Constituting databases carry their own licenses",
+      "purpose": "composite",
+      "attrib": "attrib",
+      "sharing": "composite",
+      "url": ""
+    },
+    "NRF2ome": {
+      "name": "CC BY-SA 3.0",
+      "full_name": "Creative Commons Attribution-ShareAlike 3.0 International",
+      "purpose": "commercial",
+      "attrib": "attrib",
+      "sharing": "alike",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0/"
+    },
+    "TRRD_DoRothEA": {
+      "name": "CC BY 4.0",
+      "full_name": "Creative Commons Attribution 4.0 International",
+      "purpose": "commercial",
+      "attrib": "attrib",
+      "sharing": "free",
+      "url": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "Kinexus_KEA": {
+      "name": "CC BY 4.0",
+      "full_name": "Creative Commons Attribution 4.0 International",
+      "purpose": "commercial",
+      "attrib": "attrib",
+      "sharing": "free",
+      "url": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "CA1": {
+      "name": "CC BY 4.0",
+      "full_name": "Creative Commons Attribution 4.0 International",
+      "purpose": "commercial",
+      "attrib": "attrib",
+      "sharing": "free",
+      "url": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "Ramilowski2015_Baccin2019": {
+      "name": "CC BY 4.0",
+      "full_name": "Creative Commons Attribution 4.0 International",
+      "purpose": "commercial",
+      "attrib": "attrib",
+      "sharing": "free",
+      "url": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "LMPID": {
+      "name": "CC BY-NC 2.0",
+      "full_name": "Creative Commons Attribution-NonCommercial 2.0 International",
+      "purpose": "academic",
+      "attrib": "attrib",
+      "sharing": "free",
+      "url": "https://creativecommons.org/licenses/by-nc/2.0/"
+    },
+    "Guide2Pharma_Cellinker": {
+      "name": "CC BY-SA 3.0",
+      "full_name": "Creative Commons Attribution-ShareAlike 3.0 International",
+      "purpose": "commercial",
+      "attrib": "attrib",
+      "sharing": "alike",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0/"
+    },
+    "ACSN_SignaLink3": {
+      "name": "CC BY 4.0",
+      "full_name": "Creative Commons Attribution 4.0 International",
+      "purpose": "commercial",
+      "attrib": "attrib",
+      "sharing": "free",
+      "url": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "PhosphoSite_ProtMapper": {
+      "name": "CC BY-NC-SA 3.0",
+      "full_name": "Creative Commons Attribution-NonCommercial-ShareAlike 3.0 International",
+      "purpose": "academic",
+      "attrib": "attrib",
+      "sharing": "alike",
+      "url": "https://creativecommons.org/licenses/by-nc-sa/3.0/"
+    },
+    "Ramilowski2015": {
+      "name": "CC BY 4.0",
+      "full_name": "Creative Commons Attribution 4.0 International",
+      "purpose": "commercial",
+      "attrib": "attrib",
+      "sharing": "free",
+      "url": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "ncRDeathDB": {
+      "name": "CC BY-NC 4.0",
+      "full_name": "Creative Commons Attribution-NonCommercial 4.0 International",
+      "purpose": "academic",
+      "attrib": "attrib",
+      "sharing": "free",
+      "url": "https://creativecommons.org/licenses/by-nc/4.0/"
+    },
+    "ENCODE-proximal": {
+      "name": "CC BY 4.0",
+      "full_name": "Creative Commons Attribution 4.0 International",
+      "purpose": "commercial",
+      "attrib": "attrib",
+      "sharing": "free",
+      "url": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "CollecTRI": {
+      "name": "Composite",
+      "full_name": "Constituting databases carry their own licenses",
+      "purpose": "composite",
+      "attrib": "attrib",
+      "sharing": "composite",
+      "url": ""
+    },
+    "iPTMnet": {
+      "name": "CC BY-NC-SA 4.0",
+      "full_name": "Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International",
+      "purpose": "academic",
+      "attrib": "attrib",
+      "sharing": "alike",
+      "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+    },
+    "SIGNOR_CollecTRI": {
+      "name": "CC BY 4.0",
+      "full_name": "Creative Commons Attribution 4.0 International",
+      "purpose": "commercial",
+      "attrib": "attrib",
+      "sharing": "free",
+      "url": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "Baccin2019": {
+      "name": "CC BY-NC 4.0",
+      "full_name": "Creative Commons Attribution-NonCommercial 4.0 International",
+      "purpose": "academic",
+      "attrib": "attrib",
+      "sharing": "free",
+      "url": "https://creativecommons.org/licenses/by-nc/4.0/"
+    },
+    "IntAct_DoRothEA": {
+      "name": "CC BY 4.0",
+      "full_name": "Creative Commons Attribution 4.0 International",
+      "purpose": "commercial",
+      "attrib": "attrib",
+      "sharing": "free",
+      "url": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "SIGNOR_ProtMapper": {
+      "name": "CC BY 4.0",
+      "full_name": "Creative Commons Attribution 4.0 International",
+      "purpose": "commercial",
+      "attrib": "attrib",
+      "sharing": "free",
+      "url": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "lncrnadb": {
+      "name": "NAR Open Access",
+      "full_name": "Nucleic Acids Research Open Access",
+      "purpose": "commercial",
+      "attrib": "attrib",
+      "sharing": "alike",
+      "url": ""
+    },
+    "REACH_ProtMapper": {
+      "name": "CC BY 4.0",
+      "full_name": "Creative Commons Attribution 4.0 International",
+      "purpose": "commercial",
+      "attrib": "attrib",
+      "sharing": "free",
+      "url": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "miR2Disease": {
+      "name": "CC BY-NC 2.0",
+      "full_name": "Creative Commons Attribution-NonCommercial 2.0 International",
+      "purpose": "academic",
+      "attrib": "attrib",
+      "sharing": "free",
+      "url": "https://creativecommons.org/licenses/by-nc/2.0/"
+    },
+    "Macrophage": {
+      "name": "CC BY 4.0",
+      "full_name": "Creative Commons Attribution 4.0 International",
+      "purpose": "commercial",
+      "attrib": "attrib",
+      "sharing": "free",
+      "url": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "DoRothEA-A_CollecTRI": {
+      "name": "Informal",
+      "full_name": "Informal license",
+      "purpose": "commercial",
+      "attrib": "attrib",
+      "sharing": "free",
+      "url": "https://www.gnu.org/licenses/license-list.en.html#informal"
+    },
+    "HPRD-phos": {
+      "name": "HPRD",
+      "full_name": "HPRD License",
+      "purpose": "academic",
+      "attrib": "attrib",
+      "sharing": "free",
+      "url": "http://hprd.org/FAQ"
+    },
+    "ORegAnno_DoRothEA": {
+      "name": "LGPLv3",
+      "full_name": "GNU Lesser General Public License version 3",
+      "purpose": "commercial",
+      "attrib": "attrib",
+      "sharing": "free",
+      "url": "https://www.gnu.org/licenses/lgpl-3.0.en.html"
+    },
+    "iTALK": {
+      "name": "CC BY-NC-SA 3.0",
+      "full_name": "Creative Commons Attribution-NonCommercial-ShareAlike 3.0 International",
+      "purpose": "academic",
+      "attrib": "attrib",
+      "sharing": "alike",
+      "url": "https://creativecommons.org/licenses/by-nc-sa/3.0/"
+    },
+    "Kirouac2010": {
+      "name": "CC BY-NC-ND 3.0",
+      "full_name": "Creative Commons Attribution-NonCommercial-NoDerivs 3.0 International",
+      "purpose": "nonprofit",
+      "attrib": "attrib",
+      "sharing": "noderiv",
+      "url": "https://creativecommons.org/licenses/by-nc-nd/3.0/"
+    },
+    "ExTRI_CollecTRI": {
+      "name": "CC BY 4.0",
+      "full_name": "Creative Commons Attribution 4.0 International",
+      "purpose": "commercial",
+      "attrib": "attrib",
+      "sharing": "free",
+      "url": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "SIGNOR": {
+      "name": "CC BY 4.0",
+      "full_name": "Creative Commons Attribution 4.0 International",
+      "purpose": "commercial",
+      "attrib": "attrib",
+      "sharing": "free",
+      "url": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "FANTOM4_DoRothEA": {
+      "name": "CC BY 4.0",
+      "full_name": "Creative Commons Attribution 4.0 International",
+      "purpose": "commercial",
+      "attrib": "attrib",
+      "sharing": "free",
+      "url": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "JASPAR_DoRothEA": {
+      "name": "CC BY 4.0",
+      "full_name": "Creative Commons Attribution 4.0 International",
+      "purpose": "commercial",
+      "attrib": "attrib",
+      "sharing": "free",
+      "url": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "IntAct_CollecTRI": {
+      "name": "CC BY 4.0",
+      "full_name": "Creative Commons Attribution 4.0 International",
+      "purpose": "commercial",
+      "attrib": "attrib",
+      "sharing": "free",
+      "url": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "DIP": {
+      "name": "CC BY-ND 3.0",
+      "full_name": "Creative Commons Attribution-NoDerivatives 3.0 International",
+      "purpose": "commercial",
+      "attrib": "attrib",
+      "sharing": "noderiv",
+      "url": "https://creativecommons.org/licenses/by-nd/3.0/"
+    },
+    "InnateDB": {
+      "name": "DSL",
+      "full_name": "Design Science License",
+      "purpose": "commercial",
+      "attrib": "attrib",
+      "sharing": "alike",
+      "url": "https://www.gnu.org/licenses/license-list.html#dsl"
+    },
+    "HPMR_talklr": {
+      "name": "CC BY-NC 4.0",
+      "full_name": "Creative Commons Attribution-NonCommercial 4.0 International",
+      "purpose": "academic",
+      "attrib": "attrib",
+      "sharing": "free",
+      "url": "https://creativecommons.org/licenses/by-nc/4.0/"
+    },
+    "HOCOMOCO_DoRothEA": {
+      "name": "CC BY 4.0",
+      "full_name": "Creative Commons Attribution 4.0 International",
+      "purpose": "commercial",
+      "attrib": "attrib",
+      "sharing": "free",
+      "url": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "CellChatDB": {
+      "name": "GPLv3",
+      "full_name": "GNU General Public License version 3",
+      "purpose": "commercial",
+      "attrib": "attrib",
+      "sharing": "alike",
+      "url": "https://www.gnu.org/licenses/gpl-3.0.html"
+    },
+    "HPRD": {
+      "name": "HPRD",
+      "full_name": "HPRD License",
+      "purpose": "academic",
+      "attrib": "attrib",
+      "sharing": "free",
+      "url": "http://hprd.org/FAQ"
+    },
+    "Cui2007": {
+      "name": "CC BY 4.0",
+      "full_name": "Creative Commons Attribution 4.0 International",
+      "purpose": "commercial",
+      "attrib": "attrib",
+      "sharing": "free",
+      "url": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "HTRIdb": {
+      "name": "LGPLv3",
+      "full_name": "GNU Lesser General Public License version 3",
+      "purpose": "commercial",
+      "attrib": "attrib",
+      "sharing": "free",
+      "url": "https://www.gnu.org/licenses/lgpl-3.0.en.html"
+    },
+    "Wojtowicz2020": {
+      "name": "CC BY 4.0",
+      "full_name": "Creative Commons Attribution 4.0 International",
+      "purpose": "commercial",
+      "attrib": "attrib",
+      "sharing": "free",
+      "url": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "IntAct": {
+      "name": "CC BY 4.0",
+      "full_name": "Creative Commons Attribution 4.0 International",
+      "purpose": "commercial",
+      "attrib": "attrib",
+      "sharing": "free",
+      "url": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "NetworKIN_KEA": {
+      "name": "CC BY 4.0",
+      "full_name": "Creative Commons Attribution 4.0 International",
+      "purpose": "commercial",
+      "attrib": "attrib",
+      "sharing": "free",
+      "url": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "HPMR_LRdb": {
+      "name": "CC BY-NC 4.0",
+      "full_name": "Creative Commons Attribution-NonCommercial 4.0 International",
+      "purpose": "academic",
+      "attrib": "attrib",
+      "sharing": "free",
+      "url": "https://creativecommons.org/licenses/by-nc/4.0/"
+    },
+    "phosphoELM_MIMP": {
+      "name": "ELM",
+      "full_name": "ELM Software License Agreement",
+      "purpose": "academic",
+      "attrib": "attrib",
+      "sharing": "free",
+      "url": "http://elm.eu.org/media/Elm_academic_license.pdf"
+    },
+    "PhosphoSite_MIMP": {
+      "name": "CC BY-NC-SA 3.0",
+      "full_name": "Creative Commons Attribution-NonCommercial-ShareAlike 3.0 International",
+      "purpose": "academic",
+      "attrib": "attrib",
+      "sharing": "alike",
+      "url": "https://creativecommons.org/licenses/by-nc-sa/3.0/"
+    },
+    "MIMP": {
+      "name": "LGPLv3",
+      "full_name": "GNU Lesser General Public License version 3",
+      "purpose": "commercial",
+      "attrib": "attrib",
+      "sharing": "free",
+      "url": "https://www.gnu.org/licenses/lgpl-3.0.en.html"
+    },
+    "CellPhoneDB": {
+      "name": "MIT",
+      "full_name": "MIT License",
+      "purpose": "commercial",
+      "attrib": "attrib",
+      "sharing": "free",
+      "url": "https://spdx.org/licenses/MIT.html"
+    },
+    "PhosphoPoint": {
+      "name": "CC BY-SA 4.0",
+      "full_name": "Creative Commons Attribution-ShareAlike 4.0 International",
+      "purpose": "commercial",
+      "attrib": "attrib",
+      "sharing": "alike",
+      "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "Reactome_LRdb": {
+      "name": "CC0 1.0",
+      "full_name": "Creative Commons Zero 1.0 Universal",
+      "purpose": "commercial",
+      "attrib": "noattrib",
+      "sharing": "free",
+      "url": "https://creativecommons.org/publicdomain/zero/1.0/legalcode"
+    },
+    "Pavlidis2021_CollecTRI": {
+      "name": "CC BY 4.0",
+      "full_name": "Creative Commons Attribution 4.0 International",
+      "purpose": "commercial",
+      "attrib": "attrib",
+      "sharing": "free",
+      "url": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "Guide2Pharma_talklr": {
+      "name": "CC BY-SA 3.0",
+      "full_name": "Creative Commons Attribution-ShareAlike 3.0 International",
+      "purpose": "commercial",
+      "attrib": "attrib",
+      "sharing": "alike",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0/"
+    },
+    "BioGRID": {
+      "name": "MIT",
+      "full_name": "MIT License",
+      "purpose": "commercial",
+      "attrib": "attrib",
+      "sharing": "free",
+      "url": "https://spdx.org/licenses/MIT.html"
+    },
+    "HPRD_KEA": {
+      "name": "HPRD",
+      "full_name": "HPRD License",
+      "purpose": "academic",
+      "attrib": "attrib",
+      "sharing": "free",
+      "url": "http://hprd.org/FAQ"
+    },
+    "ARACNe-GTEx_DoRothEA": {
+      "name": "CC BY 4.0",
+      "full_name": "Creative Commons Attribution 4.0 International",
+      "purpose": "commercial",
+      "attrib": "attrib",
+      "sharing": "free",
+      "url": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "STRING_talklr": {
+      "name": "CC BY 4.0",
+      "full_name": "Creative Commons Attribution 4.0 International",
+      "purpose": "commercial",
+      "attrib": "attrib",
+      "sharing": "free",
+      "url": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "CellTalkDB": {
+      "name": "GPLv3",
+      "full_name": "GNU General Public License version 3",
+      "purpose": "commercial",
+      "attrib": "attrib",
+      "sharing": "alike",
+      "url": "https://www.gnu.org/licenses/gpl-3.0.html"
+    },
+    "Sparser_ProtMapper": {
+      "name": "CC BY 4.0",
+      "full_name": "Creative Commons Attribution 4.0 International",
+      "purpose": "commercial",
+      "attrib": "attrib",
+      "sharing": "free",
+      "url": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "NetPath": {
+      "name": "CC BY 2.5",
+      "full_name": "Creative Commons Attribution 2.5 International",
+      "purpose": "commercial",
+      "attrib": "attrib",
+      "sharing": "free",
+      "url": "https://creativecommons.org/licenses/by/2.5/"
+    },
+    "TRIP": {
+      "name": "CC BY-NC-SA 3.0",
+      "full_name": "Creative Commons Attribution-NonCommercial-ShareAlike 3.0 International",
+      "purpose": "academic",
+      "attrib": "attrib",
+      "sharing": "alike",
+      "url": "https://creativecommons.org/licenses/by-nc-sa/3.0/"
+    },
+    "TransmiR": {
+      "name": "CC BY-NC 4.0",
+      "full_name": "Creative Commons Attribution-NonCommercial 4.0 International",
+      "purpose": "academic",
+      "attrib": "attrib",
+      "sharing": "free",
+      "url": "https://creativecommons.org/licenses/by-nc/4.0/"
+    },
+    "ACSN": {
+      "name": "CC BY 4.0",
+      "full_name": "Creative Commons Attribution 4.0 International",
+      "purpose": "commercial",
+      "attrib": "attrib",
+      "sharing": "free",
+      "url": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "HTRIdb_DoRothEA": {
+      "name": "LGPLv3",
+      "full_name": "GNU Lesser General Public License version 3",
+      "purpose": "commercial",
+      "attrib": "attrib",
+      "sharing": "free",
+      "url": "https://www.gnu.org/licenses/lgpl-3.0.en.html"
+    },
+    "TRRUST": {
+      "name": "CC BY-SA 4.0",
+      "full_name": "Creative Commons Attribution-ShareAlike 4.0 International",
+      "purpose": "commercial",
+      "attrib": "attrib",
+      "sharing": "alike",
+      "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "SPIKE_LC": {
+      "name": "CC BY 4.0",
+      "full_name": "Creative Commons Attribution 4.0 International",
+      "purpose": "commercial",
+      "attrib": "attrib",
+      "sharing": "free",
+      "url": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "ORegAnno": {
+      "name": "LGPLv3",
+      "full_name": "GNU Lesser General Public License version 3",
+      "purpose": "commercial",
+      "attrib": "attrib",
+      "sharing": "free",
+      "url": "https://www.gnu.org/licenses/lgpl-3.0.en.html"
+    },
+    "CellChatDB-cofactors": {
+      "name": "GPLv3",
+      "full_name": "GNU General Public License version 3",
+      "purpose": "commercial",
+      "attrib": "attrib",
+      "sharing": "alike",
+      "url": "https://www.gnu.org/licenses/gpl-3.0.html"
+    },
+    "TFactS_CollecTRI": {
+      "name": "CC BY 4.0",
+      "full_name": "Creative Commons Attribution 4.0 International",
+      "purpose": "commercial",
+      "attrib": "attrib",
+      "sharing": "free",
+      "url": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "CytReg_CollecTRI": {
+      "name": "CC BY 4.0",
+      "full_name": "Creative Commons Attribution 4.0 International",
+      "purpose": "commercial",
+      "attrib": "attrib",
+      "sharing": "free",
+      "url": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "GEREDB_CollecTRI": {
+      "name": "AFL 3.0",
+      "full_name": "Academic Free License v3.0",
+      "purpose": "academic",
+      "attrib": "attrib",
+      "sharing": "alike",
+      "url": "https://directory.fsf.org/wiki/License:AFL-3.0"
+    },
+    "KEGG-MEDICUS": {
+      "name": "CC BY-SA 4.0",
+      "full_name": "Creative Commons Attribution-ShareAlike 4.0 International",
+      "purpose": "commercial",
+      "attrib": "attrib",
+      "sharing": "alike",
+      "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "TFactS_DoRothEA": {
+      "name": "CC BY 4.0",
+      "full_name": "Creative Commons Attribution 4.0 International",
+      "purpose": "commercial",
+      "attrib": "attrib",
+      "sharing": "free",
+      "url": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "ICELLNET": {
+      "name": "GPLv3",
+      "full_name": "GNU General Public License version 3",
+      "purpose": "commercial",
+      "attrib": "attrib",
+      "sharing": "alike",
+      "url": "https://www.gnu.org/licenses/gpl-3.0.html"
+    },
+    "ARN": {
+      "name": "CC BY-SA 3.0",
+      "full_name": "Creative Commons Attribution-ShareAlike 3.0 International",
+      "purpose": "commercial",
+      "attrib": "attrib",
+      "sharing": "alike",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0/"
+    },
+    "CellPhoneDB_Cellinker": {
+      "name": "MIT",
+      "full_name": "MIT License",
+      "purpose": "commercial",
+      "attrib": "attrib",
+      "sharing": "free",
+      "url": "https://spdx.org/licenses/MIT.html"
+    },
+    "HPMR": {
+      "name": "CC BY-NC 4.0",
+      "full_name": "Creative Commons Attribution-NonCommercial 4.0 International",
+      "purpose": "academic",
+      "attrib": "attrib",
+      "sharing": "free",
+      "url": "https://creativecommons.org/licenses/by-nc/4.0/"
+    },
+    "DOMINO": {
+      "name": "CC BY 2.5",
+      "full_name": "Creative Commons Attribution 2.5 International",
+      "purpose": "commercial",
+      "attrib": "attrib",
+      "sharing": "free",
+      "url": "https://creativecommons.org/licenses/by/2.5/"
+    },
+    "PhosphoNetworks": {
+      "name": "PhosphoNetworks",
+      "full_name": "PhosphoNetworks License",
+      "purpose": "non_profit",
+      "attrib": "attrib",
+      "sharing": "alike",
+      "url": "https://phosphonetworks.org/about.html"
+    },
+    "NCI-PID_ProtMapper": {
+      "name": "BSD",
+      "full_name": "3-clause BSD License",
+      "purpose": "commercial",
+      "attrib": "attrib",
+      "sharing": "alike",
+      "url": "https://www.gnu.org/licenses/license-list.html#ModifiedBSD"
+    },
+    "CancerDrugsDB": {
+      "name": "Unspecified NC-SA",
+      "full_name": "Unspecified Non-commercial Redistributable",
+      "purpose": "academic",
+      "attrib": "attrib",
+      "sharing": "alike",
+      "url": ""
+    },
+    "MPPI": {
+      "name": "MPPI",
+      "full_name": "MPPI License",
+      "purpose": "commercial",
+      "attrib": "attrib",
+      "sharing": "free",
+      "url": "http://mips.helmholtz-muenchen.de/proj/ppi/"
+    },
+    "DeathDomain": {
+      "name": "NAR Open Access",
+      "full_name": "Nucleic Acids Research Open Access",
+      "purpose": "commercial",
+      "attrib": "attrib",
+      "sharing": "alike",
+      "url": ""
+    },
+    "ENCODE-distal": {
+      "name": "CC BY 4.0",
+      "full_name": "Creative Commons Attribution 4.0 International",
+      "purpose": "commercial",
+      "attrib": "attrib",
+      "sharing": "free",
+      "url": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "RegNetwork_DoRothEA": {
+      "name": "LGPLv3",
+      "full_name": "GNU Lesser General Public License version 3",
+      "purpose": "commercial",
+      "attrib": "attrib",
+      "sharing": "free",
+      "url": "https://www.gnu.org/licenses/lgpl-3.0.en.html"
+    },
+    "GOA_CollecTRI": {
+      "name": "CC BY 4.0",
+      "full_name": "Creative Commons Attribution 4.0 International",
+      "purpose": "commercial",
+      "attrib": "attrib",
+      "sharing": "free",
+      "url": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "Wang": {
+      "name": "CC BY-NC 3.0",
+      "full_name": "Creative Commons Attribution-NonCommercial 3.0 International",
+      "purpose": "academic",
+      "attrib": "attrib",
+      "sharing": "free",
+      "url": "https://creativecommons.org/licenses/by-nc/3.0/"
+    },
+    "miRTarBase": {
+      "name": "miRTarBase",
+      "full_name": "miRTarBase License",
+      "purpose": "academic",
+      "attrib": "attrib",
+      "sharing": "free",
+      "url": "http://mirtarbase.cuhk.edu.cn/cache/download/LICENSE"
+    },
+    "NFIRegulomeDB_DoRothEA": {
+      "name": "LGPLv3",
+      "full_name": "GNU Lesser General Public License version 3",
+      "purpose": "commercial",
+      "attrib": "attrib",
+      "sharing": "free",
+      "url": "https://www.gnu.org/licenses/lgpl-3.0.en.html"
+    },
+    "DEPOD": {
+      "name": "CC BY-NC 4.0",
+      "full_name": "Creative Commons Attribution-NonCommercial 4.0 International",
+      "purpose": "academic",
+      "attrib": "attrib",
+      "sharing": "free",
+      "url": "https://creativecommons.org/licenses/by-nc/4.0/"
+    },
+    "ELM": {
+      "name": "ELM",
+      "full_name": "ELM Software License Agreement",
+      "purpose": "academic",
+      "attrib": "attrib",
+      "sharing": "free",
+      "url": "http://elm.eu.org/media/Elm_academic_license.pdf"
+    },
+    "TRED_DoRothEA": {
+      "name": "NAR Open Access",
+      "full_name": "Nucleic Acids Research Open Access",
+      "purpose": "commercial",
+      "attrib": "attrib",
+      "sharing": "alike",
+      "url": ""
+    },
+    "HPRD_talklr": {
+      "name": "HPRD",
+      "full_name": "HPRD License",
+      "purpose": "academic",
+      "attrib": "attrib",
+      "sharing": "free",
+      "url": "http://hprd.org/FAQ"
+    },
+    "KEA": {
+      "name": "Unspecified NC-SA",
+      "full_name": "Unspecified Non-commercial Redistributable",
+      "purpose": "academic",
+      "attrib": "attrib",
+      "sharing": "alike",
+      "url": ""
+    },
+    "Cellinker": {
+      "name": "CC BY-NC 4.0",
+      "full_name": "Creative Commons Attribution-NonCommercial 4.0 International",
+      "purpose": "academic",
+      "attrib": "attrib",
+      "sharing": "free",
+      "url": "https://creativecommons.org/licenses/by-nc/4.0/"
+    },
+    "PhosphoSite": {
+      "name": "CC BY-NC-SA 3.0",
+      "full_name": "Creative Commons Attribution-NonCommercial-ShareAlike 3.0 International",
+      "purpose": "academic",
+      "attrib": "attrib",
+      "sharing": "alike",
+      "url": "https://creativecommons.org/licenses/by-nc-sa/3.0/"
+    },
+    "EMBRACE": {
+      "name": "CC BY 4.0",
+      "full_name": "Creative Commons Attribution 4.0 International",
+      "purpose": "commercial",
+      "attrib": "attrib",
+      "sharing": "free",
+      "url": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "Guide2Pharma": {
+      "name": "CC BY-SA 3.0",
+      "full_name": "Creative Commons Attribution-ShareAlike 3.0 International",
+      "purpose": "commercial",
+      "attrib": "attrib",
+      "sharing": "alike",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0/"
+    },
+    "Fantom5_LRdb": {
+      "name": "CC BY 4.0",
+      "full_name": "Creative Commons Attribution 4.0 International",
+      "purpose": "commercial",
+      "attrib": "attrib",
+      "sharing": "free",
+      "url": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "LncRNADisease": {
+      "name": "CC BY-NC 4.0",
+      "full_name": "Creative Commons Attribution-NonCommercial 4.0 International",
+      "purpose": "academic",
+      "attrib": "attrib",
+      "sharing": "free",
+      "url": "https://creativecommons.org/licenses/by-nc/4.0/"
+    },
+    "TRRUST_CollecTRI": {
+      "name": "CC BY-SA 4.0",
+      "full_name": "Creative Commons Attribution-ShareAlike 4.0 International",
+      "purpose": "commercial",
+      "attrib": "attrib",
+      "sharing": "alike",
+      "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "Reactome_ProtMapper": {
+      "name": "CC0 1.0",
+      "full_name": "Creative Commons Zero 1.0 Universal",
+      "purpose": "commercial",
+      "attrib": "noattrib",
+      "sharing": "free",
+      "url": "https://creativecommons.org/publicdomain/zero/1.0/legalcode"
+    },
+    "Havugimana2012": {
+      "name": "CC BY 4.0",
+      "full_name": "Creative Commons Attribution 4.0 International",
+      "purpose": "commercial",
+      "attrib": "attrib",
+      "sharing": "free",
+      "url": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "CORUM": {
+      "name": "CC BY-NC 4.0",
+      "full_name": "Creative Commons Attribution-NonCommercial 4.0 International",
+      "purpose": "academic",
+      "attrib": "attrib",
+      "sharing": "free",
+      "url": "https://creativecommons.org/licenses/by-nc/4.0/"
+    },
+    "ComplexPortal": {
+      "name": "CC BY 4.0",
+      "full_name": "Creative Commons Attribution 4.0 International",
+      "purpose": "commercial",
+      "attrib": "attrib",
+      "sharing": "free",
+      "url": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "NetworkBlast": {
+      "name": "CC BY 4.0",
+      "full_name": "Creative Commons Attribution 4.0 International",
+      "purpose": "commercial",
+      "attrib": "attrib",
+      "sharing": "free",
+      "url": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "Compleat": {
+      "name": "CC BY-SA 4.0",
+      "full_name": "Creative Commons Attribution-ShareAlike 4.0 International",
+      "purpose": "commercial",
+      "attrib": "attrib",
+      "sharing": "alike",
+      "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "hu.MAP2": {
+      "name": "CC BY 4.0",
+      "full_name": "Creative Commons Attribution 4.0 International",
+      "purpose": "commercial",
+      "attrib": "attrib",
+      "sharing": "free",
+      "url": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "hu.MAP": {
+      "name": "CC BY 4.0",
+      "full_name": "Creative Commons Attribution 4.0 International",
+      "purpose": "commercial",
+      "attrib": "attrib",
+      "sharing": "free",
+      "url": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "CFinder": {
+      "name": "CC BY 4.0",
+      "full_name": "Creative Commons Attribution 4.0 International",
+      "purpose": "commercial",
+      "attrib": "attrib",
+      "sharing": "free",
+      "url": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "PDB": {
+      "name": "PDB",
+      "full_name": "PDB License",
+      "purpose": "commercial",
+      "attrib": "attrib",
+      "sharing": "free",
+      "url": "https://www.wwpdb.org/about/privacy"
+    },
+    "Almen2009": {
+      "name": "CC BY 4.0",
+      "full_name": "Creative Commons Attribution 4.0 International",
+      "purpose": "commercial",
+      "attrib": "attrib",
+      "sharing": "free",
+      "url": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "Integrins": {
+      "name": "CC BY 4.0",
+      "full_name": "Creative Commons Attribution 4.0 International",
+      "purpose": "commercial",
+      "attrib": "attrib",
+      "sharing": "free",
+      "url": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "OPM": {
+      "name": "Apache 2.0",
+      "full_name": "Apache License, version 2.0",
+      "purpose": "commercial",
+      "attrib": "attrib",
+      "sharing": "alike",
+      "url": "http://www.apache.org/licenses/LICENSE-2.0"
+    },
+    "MCAM": {
+      "name": "Unspecified NC-SA",
+      "full_name": "Unspecified Non-commercial Redistributable",
+      "purpose": "academic",
+      "attrib": "attrib",
+      "sharing": "alike",
+      "url": ""
+    },
+    "GPCRdb": {
+      "name": "CC BY 4.0",
+      "full_name": "Creative Commons Attribution 4.0 International",
+      "purpose": "commercial",
+      "attrib": "attrib",
+      "sharing": "free",
+      "url": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "Membranome": {
+      "name": "Apache 2.0",
+      "full_name": "Apache License, version 2.0",
+      "purpose": "commercial",
+      "attrib": "attrib",
+      "sharing": "alike",
+      "url": "http://www.apache.org/licenses/LICENSE-2.0"
+    },
+    "HGNC": {
+      "name": "HGNC",
+      "full_name": "HGNC License",
+      "purpose": "commercial",
+      "attrib": "attrib",
+      "sharing": "free",
+      "url": "https://www.genenames.org/about/"
+    },
+    "CellCellInteractions": {
+      "name": "CellCellInteractions",
+      "full_name": "CellCellInteractions License",
+      "purpose": "non_profit",
+      "attrib": "attrib",
+      "sharing": "alike",
+      "url": "https://baderlab.org/CellCellInteractions"
+    },
+    "HPA_secretome": {
+      "name": "CC BY-SA 3.0",
+      "full_name": "Creative Commons Attribution-ShareAlike 3.0 International",
+      "purpose": "commercial",
+      "attrib": "attrib",
+      "sharing": "alike",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0/"
+    },
+    "Surfaceome": {
+      "name": "CC BY 4.0",
+      "full_name": "Creative Commons Attribution 4.0 International",
+      "purpose": "commercial",
+      "attrib": "attrib",
+      "sharing": "free",
+      "url": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "OmniPath": {
+      "name": "CC BY 4.0",
+      "full_name": "Creative Commons Attribution 4.0 International",
+      "purpose": "commercial",
+      "attrib": "attrib",
+      "sharing": "free",
+      "url": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "Phobius": {
+      "name": "CC BY 4.0",
+      "full_name": "Creative Commons Attribution 4.0 International",
+      "purpose": "commercial",
+      "attrib": "attrib",
+      "sharing": "free",
+      "url": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "TopDB": {
+      "name": "CC BY-NC 4.0",
+      "full_name": "Creative Commons Attribution-NonCommercial 4.0 International",
+      "purpose": "academic",
+      "attrib": "attrib",
+      "sharing": "free",
+      "url": "https://creativecommons.org/licenses/by-nc/4.0/"
+    },
+    "CSPA": {
+      "name": "CC BY 4.0",
+      "full_name": "Creative Commons Attribution 4.0 International",
+      "purpose": "commercial",
+      "attrib": "attrib",
+      "sharing": "free",
+      "url": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "ComPPI": {
+      "name": "CC BY-SA 4.0",
+      "full_name": "Creative Commons Attribution-ShareAlike 4.0 International",
+      "purpose": "commercial",
+      "attrib": "attrib",
+      "sharing": "alike",
+      "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "DGIdb": {
+      "name": "MIT",
+      "full_name": "MIT License",
+      "purpose": "commercial",
+      "attrib": "attrib",
+      "sharing": "free",
+      "url": "https://spdx.org/licenses/MIT.html"
+    },
+    "UniProt_keyword": {
+      "name": "CC BY 4.0",
+      "full_name": "Creative Commons Attribution 4.0 International",
+      "purpose": "commercial",
+      "attrib": "attrib",
+      "sharing": "free",
+      "url": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "UniProt_location": {
+      "name": "CC BY 4.0",
+      "full_name": "Creative Commons Attribution 4.0 International",
+      "purpose": "commercial",
+      "attrib": "attrib",
+      "sharing": "free",
+      "url": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "LOCATE": {
+      "name": "NAR Open Access",
+      "full_name": "Nucleic Acids Research Open Access",
+      "purpose": "commercial",
+      "attrib": "attrib",
+      "sharing": "alike",
+      "url": ""
+    },
+    "GO_Intercell": {
+      "name": "CC BY 4.0",
+      "full_name": "Creative Commons Attribution 4.0 International",
+      "purpose": "commercial",
+      "attrib": "attrib",
+      "sharing": "free",
+      "url": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "Zhong2015": {
+      "name": "CC BY 4.0",
+      "full_name": "Creative Commons Attribution 4.0 International",
+      "purpose": "commercial",
+      "attrib": "attrib",
+      "sharing": "free",
+      "url": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "SignaLink_function": {
+      "name": "CC BY-SA 3.0",
+      "full_name": "Creative Commons Attribution-ShareAlike 3.0 International",
+      "purpose": "commercial",
+      "attrib": "attrib",
+      "sharing": "alike",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0/"
+    },
+    "Ramilowski_location": {
+      "name": "CC BY 4.0",
+      "full_name": "Creative Commons Attribution 4.0 International",
+      "purpose": "commercial",
+      "attrib": "attrib",
+      "sharing": "free",
+      "url": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "Matrisome": {
+      "name": "CC BY-NC 4.0",
+      "full_name": "Creative Commons Attribution-NonCommercial 4.0 International",
+      "purpose": "academic",
+      "attrib": "attrib",
+      "sharing": "free",
+      "url": "https://creativecommons.org/licenses/by-nc/4.0/"
+    },
+    "UniProt_topology": {
+      "name": "CC BY 4.0",
+      "full_name": "Creative Commons Attribution 4.0 International",
+      "purpose": "commercial",
+      "attrib": "attrib",
+      "sharing": "free",
+      "url": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "MatrixDB": {
+      "name": "CC BY 4.0",
+      "full_name": "Creative Commons Attribution 4.0 International",
+      "purpose": "commercial",
+      "attrib": "attrib",
+      "sharing": "free",
+      "url": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "ICELLNET_complex": {
+      "name": "GPLv3",
+      "full_name": "GNU General Public License version 3",
+      "purpose": "commercial",
+      "attrib": "attrib",
+      "sharing": "alike",
+      "url": "https://www.gnu.org/licenses/gpl-3.0.html"
+    },
+    "Vesiclepedia": {
+      "name": "CC BY 4.0",
+      "full_name": "Creative Commons Attribution 4.0 International",
+      "purpose": "commercial",
+      "attrib": "attrib",
+      "sharing": "free",
+      "url": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "CORUM_Funcat": {
+      "name": "CC BY-NC 4.0",
+      "full_name": "Creative Commons Attribution-NonCommercial 4.0 International",
+      "purpose": "academic",
+      "attrib": "attrib",
+      "sharing": "free",
+      "url": "https://creativecommons.org/licenses/by-nc/4.0/"
+    },
+    "InterPro": {
+      "name": "CC0 1.0",
+      "full_name": "Creative Commons Zero 1.0 Universal",
+      "purpose": "commercial",
+      "attrib": "noattrib",
+      "sharing": "free",
+      "url": "https://creativecommons.org/publicdomain/zero/1.0/legalcode"
+    },
+    "TCDB": {
+      "name": "CC BY-SA 3.0",
+      "full_name": "Creative Commons Attribution-ShareAlike 3.0 International",
+      "purpose": "commercial",
+      "attrib": "attrib",
+      "sharing": "alike",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0/"
+    },
+    "HPA_subcellular": {
+      "name": "CC BY-SA 3.0",
+      "full_name": "Creative Commons Attribution-ShareAlike 3.0 International",
+      "purpose": "commercial",
+      "attrib": "attrib",
+      "sharing": "alike",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0/"
+    },
+    "CancerGeneCensus": {
+      "name": "COSMIC",
+      "full_name": "COSMIC License",
+      "purpose": "academic",
+      "attrib": "attrib",
+      "sharing": "free",
+      "url": "https://cancer.sanger.ac.uk/cosmic/license"
+    },
+    "KEGG-PC": {
+      "name": "PathwayCommons",
+      "full_name": "PathwayCommons License",
+      "purpose": "academic",
+      "attrib": "attrib",
+      "sharing": "alike",
+      "url": "http://www.pathwaycommons.org/#faq-2"
+    },
+    "HumanCellMap": {
+      "name": "CC BY 4.0",
+      "full_name": "Creative Commons Attribution 4.0 International",
+      "purpose": "commercial",
+      "attrib": "attrib",
+      "sharing": "free",
+      "url": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "MSigDB": {
+      "name": "CC BY 4.0",
+      "full_name": "Creative Commons Attribution 4.0 International",
+      "purpose": "commercial",
+      "attrib": "attrib",
+      "sharing": "free",
+      "url": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "IntOGen": {
+      "name": "CC0 1.0",
+      "full_name": "Creative Commons Zero 1.0 Universal",
+      "purpose": "commercial",
+      "attrib": "noattrib",
+      "sharing": "free",
+      "url": "https://creativecommons.org/publicdomain/zero/1.0/legalcode"
+    },
+    "Exocarta": {
+      "name": "CC BY 4.0",
+      "full_name": "Creative Commons Attribution 4.0 International",
+      "purpose": "commercial",
+      "attrib": "attrib",
+      "sharing": "free",
+      "url": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "PROGENy": {
+      "name": "Apache 2.0",
+      "full_name": "Apache License, version 2.0",
+      "purpose": "commercial",
+      "attrib": "attrib",
+      "sharing": "alike",
+      "url": "http://www.apache.org/licenses/LICENSE-2.0"
+    },
+    "SignaLink_pathway": {
+      "name": "CC BY-SA 3.0",
+      "full_name": "Creative Commons Attribution-ShareAlike 3.0 International",
+      "purpose": "commercial",
+      "attrib": "attrib",
+      "sharing": "alike",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0/"
+    },
+    "Lambert2018": {
+      "name": "EUL",
+      "full_name": "Elsevier User License",
+      "purpose": "academic",
+      "attrib": "attrib",
+      "sharing": "alike",
+      "url": "https://www.elsevier.com/about/policies/open-access-licenses/elsevier-user-license"
+    },
+    "scConnect_complex": {
+      "name": "MIT",
+      "full_name": "MIT License",
+      "purpose": "commercial",
+      "attrib": "attrib",
+      "sharing": "free",
+      "url": "https://spdx.org/licenses/MIT.html"
+    },
+    "Cellinker_complex": {
+      "name": "CC BY-NC 4.0",
+      "full_name": "Creative Commons Attribution-NonCommercial 4.0 International",
+      "purpose": "academic",
+      "attrib": "attrib",
+      "sharing": "free",
+      "url": "https://creativecommons.org/licenses/by-nc/4.0/"
+    },
+    "HPA_tissue": {
+      "name": "CC BY-SA 3.0",
+      "full_name": "Creative Commons Attribution-ShareAlike 3.0 International",
+      "purpose": "commercial",
+      "attrib": "attrib",
+      "sharing": "alike",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0/"
+    },
+    "CytoSig": {
+      "name": "CytoSig",
+      "full_name": "CytoSig License",
+      "purpose": "non_profit",
+      "attrib": "attrib",
+      "sharing": "alike",
+      "url": "https://github.com/data2intelligence/CytoSig/blob/master/LICENSE"
+    },
+    "UniProt_tissue": {
+      "name": "CC BY 4.0",
+      "full_name": "Creative Commons Attribution 4.0 International",
+      "purpose": "commercial",
+      "attrib": "attrib",
+      "sharing": "free",
+      "url": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "CellChatDB_complex": {
+      "name": "GPLv3",
+      "full_name": "GNU General Public License version 3",
+      "purpose": "commercial",
+      "attrib": "attrib",
+      "sharing": "alike",
+      "url": "https://www.gnu.org/licenses/gpl-3.0.html"
+    },
+    "kinase.com": {
+      "name": "Kinase.com",
+      "full_name": "Kinase.com License",
+      "purpose": "non_profit",
+      "attrib": "attrib",
+      "sharing": "alike",
+      "url": "http://kinase.com/about/Disclaimer.html"
+    },
+    "CORUM_GO": {
+      "name": "CC BY-NC 4.0",
+      "full_name": "Creative Commons Attribution-NonCommercial 4.0 International",
+      "purpose": "academic",
+      "attrib": "attrib",
+      "sharing": "free",
+      "url": "https://creativecommons.org/licenses/by-nc/4.0/"
+    },
+    "DisGeNet": {
+      "name": "CC BY-NC-SA 4.0",
+      "full_name": "Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International",
+      "purpose": "academic",
+      "attrib": "attrib",
+      "sharing": "alike",
+      "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+    },
+    "CSPA_celltype": {
+      "name": "CC BY 4.0",
+      "full_name": "Creative Commons Attribution 4.0 International",
+      "purpose": "commercial",
+      "attrib": "attrib",
+      "sharing": "free",
+      "url": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "CellTypist": {
+      "name": "CC BY 3.0",
+      "full_name": "Creative Commons Attribution 3.0 International",
+      "purpose": "commercial",
+      "attrib": "attrib",
+      "sharing": "free",
+      "url": "https://creativecommons.org/licenses/by/3.0/"
+    },
+    "UniProt_family": {
+      "name": "CC BY 4.0",
+      "full_name": "Creative Commons Attribution 4.0 International",
+      "purpose": "commercial",
+      "attrib": "attrib",
+      "sharing": "free",
+      "url": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "TFcensus": {
+      "name": "CC BY 4.0",
+      "full_name": "Creative Commons Attribution 4.0 International",
+      "purpose": "commercial",
+      "attrib": "attrib",
+      "sharing": "free",
+      "url": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "CellPhoneDB_complex": {
+      "name": "MIT",
+      "full_name": "MIT License",
+      "purpose": "commercial",
+      "attrib": "attrib",
+      "sharing": "free",
+      "url": "https://spdx.org/licenses/MIT.html"
+    },
+    "Phosphatome": {
+      "name": "CC BY 4.0",
+      "full_name": "Creative Commons Attribution 4.0 International",
+      "purpose": "commercial",
+      "attrib": "attrib",
+      "sharing": "free",
+      "url": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "CancerSEA": {
+      "name": "CC BY-NC 4.0",
+      "full_name": "Creative Commons Attribution-NonCommercial 4.0 International",
+      "purpose": "academic",
+      "attrib": "attrib",
+      "sharing": "free",
+      "url": "https://creativecommons.org/licenses/by-nc/4.0/"
+    },
+    "PanglaoDB": {
+      "name": "Informal",
+      "full_name": "Informal license",
+      "purpose": "commercial",
+      "attrib": "attrib",
+      "sharing": "free",
+      "url": "https://www.gnu.org/licenses/license-list.en.html#informal"
+    }
+  },
+  "license_notes": {
+    "local_G0": "unknown; retain unchanged original handoff",
+    "OmniPath": "composite source terms; resource terms preserved in this manifest",
+    "TRRUST": "CC BY-SA 4.0 in OmniPath resource registry",
+    "SIGNOR": "CC BY 4.0 in OmniPath resource registry",
+    "Pathway Commons/Reactome": "upstream source-specific terms; Reactome derived interactions CC0",
+    "miRTarBase v11": "public academic download; exact v11 license file not accessible at audit time; local analysis only",
+    "ChEMBL": "public API records; exact InChIKey subset cache; full release download failed"
+  },
+  "input_hashes": {
+    "data/raw/nopath_test_10k.jsonl": "7fe85e8a04e558394f513adc14b0fc63ccc082f98c43ddcdadeb38624ab02f34",
+    "data/subsets/overnight_1k_seed42.jsonl": "eff7fa4af0f4035695845256d4e83a85c2edfa43361ffc5840bfae32104b21a7",
+    "data/raw/pre_perturbation_union.csv": "db545070f705aac708baf1ecbd7ddb2fb22d66117f73ca0f893fe2fffa34cc3a"
+  },
+  "runtime": {
+    "python": "3.12.7",
+    "numpy": "1.26.4",
+    "numba": "0.60.0",
+    "dosage_or_cell_specific_causality": "not established by graph overlap"
+  },
+  "chembl_subset_sqlite": {
+    "sha256": "b0b1bddab2a3746f0925c200d0d1091751e1f2bf56421e014a5d49e0805ccb11",
+    "origin": "EMBL-EBI ChEMBL web API selected molecule, mechanism and target records",
+    "full_sqlite_status": "download interrupted and resume failed",
+    "expected_compressed_size_bytes": 5764252857,
+    "download_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_37/chembl_37_sqlite.tar.gz"
+  },
+  "graph_files": {
+    "G0": {
+      "nodes": 20415,
+      "edges": 282862,
+      "sha256": "67087020030f2f05b6f33564e05fdbe7e46227fa5974a3d93ed1e23c80e17902",
+      "candidates_sha256": "48fbac44d692c22bb2a5d1bd365d4ccac63e5bd5b8e3a9dd8d3cf0ae6297dbc0"
+    },
+    "G1": {
+      "nodes": 20429,
+      "edges": 283413,
+      "sha256": "91d056f2071c2d5ae381b5abf9fe683498c44e4e64e6acafddeb363a1830930d",
+      "candidates_sha256": "0f45d709eace88a98be01e888a99211f536b89d0b2652bd9feba5eb3802d7a67"
+    },
+    "G2": {
+      "nodes": 20438,
+      "edges": 284132,
+      "sha256": "164fc84c36ba72093b2e2978bdc5b5de2a9607bde960803fe126e379ec4b8669",
+      "candidates_sha256": "ea14e826d4b0565eca8dbb07b471d0baa0d720fb8db067eab053aa07b6631068"
+    },
+    "G3": {
+      "nodes": 21321,
+      "edges": 295109,
+      "sha256": "d59a1db64440cc74e0f07a52efc6d73cd9b9ef6090d03558e5ab5c09af741b8a",
+      "candidates_sha256": "78aba37b4f3416318e276ed3c19544a69170fff9a07ce034df7addd9e7fbe38e"
+    }
+  }
+}

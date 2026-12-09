@@ -1,0 +1,12 @@
+{
+  "version": "ChEMBL 37",
+  "full_local_sqlite_available": false,
+  "full_archive_partial_bytes": 187478016,
+  "local_API_subset_table_counts": {
+    "molecules": 38,
+    "mechanisms": 29,
+    "targets": 27
+  },
+  "reviewed_drugs": 18,
+  "retained_mapping": 104
+}

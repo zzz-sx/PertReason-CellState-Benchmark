@@ -1,0 +1,17 @@
+﻿resource,evidence_status,count
+CollecTRI2,identified_pair_rows,227419
+CollecTRI2/CytReg,usable_records,838
+CollecTRI2/ExTRI2,hypothesis_rows,215877
+CollecTRI2/GEREDB,usable_records,5008
+CollecTRI2/HTRI,hypothesis_rows,2244
+CollecTRI2/IntAct,hypothesis_rows,406
+CollecTRI2/NTNU Curated,usable_records,11370
+CollecTRI2/SIGNOR,usable_records,2990
+CollecTRI2/TFactS,usable_records,11
+CollecTRI2/TRRUST,usable_records,8366
+LncRNA2Target_low,human_rows,2273
+LncRNA2Target_low,hypothesis_rows,1589
+LncRNA2Target_low,omics_or_overlap_excluded,53
+LncRNA2Target_low,rna_identity_or_biotype_excluded,299
+LncRNA2Target_low,usable_records,132
+RegNetwork 2025 core,hypothesis_rows,194204

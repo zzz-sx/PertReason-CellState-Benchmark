@@ -1,0 +1,31 @@
+drug	symbols	action	database	url	confidence	scope
+Aspirin	PTGS1	covalent inhibition	DrugBank cross-reference + primary literature	https://www.spandidos-publications.com/10.3892/ijmm.2018.3883	High	DB00945 PTGS1 inhibition documented with independent reference
+Aspirin	PTGS2	covalent inhibition	UniProt reviewed	https://www.uniprot.org/uniprotkb/P35354/entry	High	Acetylation inhibits cyclooxygenase activity, not all outputs
+4EGI-1	EIF4E	allosteric PPI inhibition	Primary direct binding/structure	https://pmc.ncbi.nlm.nih.gov/articles/PMC4128100/	High	EIF4E binding disrupts EIF4G engagement
+BI-3406	SOS1	PPI inhibitor	Primary direct binding	https://doi.org/10.1158/2159-8290.CD-20-0142	High	Binds SOS1, not used as direct KRAS evidence
+AZD1390	ATM	kinase inhibitor	Primary experimental paper	https://www.nature.com/articles/s41467-024-49316-8	High	ATM kinase inhibitor
+AZD-7648	PRKDC	kinase inhibitor	Primary medicinal chemistry	https://pubmed.ncbi.nlm.nih.gov/31851518/	High	Catalytic DNA-PKcs
+Bimiralisib	PIK3CA|PIK3CB|PIK3CG|PIK3CD|MTOR	kinase inhibitor	NCI + trial biochemical summary	https://www.cancer.gov/publications/dictionaries/cancer-drug/def/bimiralisib	High	Four class I PI3K catalytic isoforms and mTOR
+Ipatasertib	AKT1|AKT2|AKT3	ATP-competitive kinase inhibitor	Clinical protocol citing biochemical assay	https://cdn.clinicaltrials.gov/large-docs/51/NCT06400251/Prot_002.pdf#page=7	High	Named biochemical isoforms
+BAY1125976	AKT1|AKT2	allosteric inhibitor	Primary biochemical study	https://aacrjournals.org/cancerres/article/73/8_Supplement/2050/587743/Abstract-2050-BAY-1125976-a-highly-selective-and	High	Major targets, weaker AKT3 omitted
+Almonertinib (hydrochloride)	EGFR	kinase inhibitor	NCI, parent salt	https://www.cancer.gov/publications/dictionaries/cancer-drug/def/aumolertinib	Moderate	Aumolertinib/Almonertinib parent, mutant-selective evidence; genotype not inferred
+Dapagliflozin ((2S)-1,2-propanediol, hydrate)	SLC5A2	transport inhibitor	DailyMed prescribing label	https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=82cdd5ad-df2b-4bdd-a3a6-a059040100b4	High	Same propanediol hydrate in label
+Volasertib	PLK1	kinase inhibitor	NCI	https://www.cancer.gov/publications/dictionaries/cancer-drug/def/volasertib	High	Conservative main PLK isoform
+Bestatin	ANPEP	enzyme inhibitor	BindingDB human activity entry	https://bindingdb.org/rwd/jsp/dbsearch/Summary_ki.jsp?energyterm=kJ%2Fmole&entryid=50021969&icunit=nM&ki_result_id=51604615&kiunit=nM&reactant_set_id=51604615	High	Human aminopeptidase N biochemical evidence
+Auranofin	TXNRD1	enzyme inhibitor	Primary study	https://pubmed.ncbi.nlm.nih.gov/38636790/	High	Canonical target; secondary targets not extrapolated
+L-Eflornithine (monohydrochloride)	ODC1	irreversible enzyme inhibition	FDA multidisciplinary review	https://www.accessdata.fda.gov/drugsatfda_docs/nda/2024/215500Orig1s000MultidisciplineR.pdf#page=128	Moderate	Clinical source covers eflornithine hydrochloride, target enzyme; L form retained as declared
+TAK-901	AURKB	kinase inhibitor	NCI	https://www.cancer.gov/publications/dictionaries/cancer-drug/def/aurora-b-serine-threonine-kinase-inhibitor-tak-901	High	Direct Aurora B binding
+Raltitrexed	TYMS	enzyme inhibitor	NCI	https://www.cancer.gov/publications/dictionaries/cancer-drug/def/raltitrexed	High	Activity follows polyglutamation
+Tucatinib	ERBB2	kinase inhibitor	DailyMed prescribing label	https://www.dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f27eb1b9-b7fc-424e-988f-84dd7bb195a3	High	Label explicitly identifies HER2
+Lapatinib ditosylate	ERBB2	kinase inhibitor	NCI exact product	https://www.cancer.gov/about-cancer/treatment/drugs/lapatinibditosylate	High	Confirmed HER2; not from pathway membership
+Topotecan (hydrochloride)	TOP1	topoisomerase–DNA complex trapping	FDA prescribing label	https://www.accessdata.fda.gov/drugsatfda_docs/label/2017/022453s010lbl.pdf#page=10	High	Target complex, not TOP1MT
+Tirabrutinib (hydrochloride)	BTK	covalent inhibition	NCI, parent salt	https://www.cancer.gov/publications/dictionaries/cancer-drug/def/tirabrutinib	High	BTK covalent interaction
+Sapanisertib	MTOR	kinase inhibitor	NCI	https://www.cancer.gov/publications/dictionaries/cancer-drug/def/sapanisertib	High	Targets mTOR complexes
+Sivelestat (sodium tetrahydrate)	ELANE	enzyme inhibitor	Human ELANE activity study	https://pmc.ncbi.nlm.nih.gov/articles/PMC11759478/	Moderate	Human NE inhibition, sodium hydrate active moiety
+Lenalidomide (hemihydrate)	CRBN	molecular-glue recruitment	DailyMed prescribing label	https://www.dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=da7b5dda-79ed-4c4a-88aa-52394fdc7c54	High	Direct CRBN binding; IKZF1/IKZF3 excluded as substrate consequences
+HI-TOPK-032	PBK	kinase inhibition	Primary biochemical study	https://aacrjournals.org/cancerres/article/72/12/3060/575468/Novel-TOPK-Inhibitor-HI-TOPK-032-Effectively	High	Biochemical inhibition of TOPK; downstream JNK effects are not direct targets
+Hydroxyfasudil	ROCK1|ROCK2	kinase inhibition	BindingDB human activity entry	https://bindingdb.org/rwd/bind/chemsearch/marvin/MolStructure.jsp?monomerid=50027431	High	Human ROCK1 and ROCK2 activity; no extrapolation to PRKACA
+Tofacitinib (citrate)	JAK1|JAK2|JAK3	kinase inhibition	FDA isolated-enzyme assays	https://www.accessdata.fda.gov/drugsatfda_docs/nda/2018/207924Orig1s000PharmR.pdf#page=79	High	Cell-free isolated enzyme inhibition corroborates JAK1/2/3; citrate provides active tofacitinib
+Medroxyprogesterone acetate	PGR	receptor agonism	IUPHAR human pharmacology	https://www.guidetopharmacology.org/GRAC/PharmacologySearchForward?accTypes=hgncId&numInts=all&order=rank&searchAcc=8910&species=Human&submitAcc=Search+pharmacology+data	High	Exact acetate CHEMBL717; human PGR functional evidence
+Medroxyprogesterone acetate	NR3C1	receptor agonism	Primary human receptor binding	https://www.sciencedirect.com/science/article/pii/S0303720705002509	Moderate	Human glucocorticoid receptor binding and agonism; exposure and context dependent
+Lonafarnib	FNTA|FNTB	enzyme-complex inhibition	IUPHAR biochemical human enzyme assay	https://www.guidetopharmacology.org/GRAC/LigandDisplayForward?ligandId=8024&tab=biology	High	Human farnesyltransferase heterodimer; FNTA/FNTB represent the inhibited complex, not independent single-chain binding; RAS proteins are substrates

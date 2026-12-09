@@ -1,0 +1,56 @@
+{
+  "graph": "G4",
+  "edges": 295541,
+  "nodes": 21425,
+  "added_edges": 432,
+  "added_nodes": 104,
+  "upgraded_signs": 7,
+  "contradictory_pairs": 726,
+  "G3_sha256": "d59a1db64440cc74e0f07a52efc6d73cd9b9ef6090d03558e5ab5c09af741b8a",
+  "G4_sha256": "bfa2f65d6980d365d20782639b72ee25bedbb75e146a11412c7422c88a7d53db",
+  "evidence_sha256": "752d3d81e5e8e96ca5a1ce7ad18a7de446cf02a890d8c14c8a3fb28d92f5304c",
+  "context_only_sha256": "a7bb600f586ba026a0a32ae00bad07ea7e6d47d650ffeae87c6df4feb35b639c",
+  "overlap_policy": "No external response matrices or GEO datasets imported; explicit benchmark PMID exclusions and curated assay-type constraint",
+  "explicit_local_benchmark_pmids": [],
+  "sources": {
+    "CollecTRI2": {
+      "url": "https://zenodo.org/records/19773408",
+      "version": "Zenodo v1",
+      "license": "CC BY 4.0 and source terms",
+      "sha256": "20f0c031c6a4be9a8f173a62b2a6b8787d2e640f49e766292e4f3f1703c8fb76"
+    },
+    "LncRNA2Target": {
+      "url": "https://bio-computing.hrbmu.edu.cn/lncrna2target/download.jsp",
+      "version": "v3.0 low-throughput",
+      "license": "public download, exact redistribution license unknown",
+      "sha256": "1a909d35678921f36787fc5f29574bb7a7d3c3286330ad487e62767fbc4f5d8f"
+    },
+    "RegNetwork": {
+      "url": "https://www.zpliulab.cn/RegNetwork/download",
+      "version": "2025 human core",
+      "license": "public download; preserve upstream terms",
+      "raw_sha256": {
+        "reg_lncRNA_Target.7z": "5ef99670f8fbe0e90084b43f2c8683ab9e83b021fe3198f9f013f5de8bc249b7",
+        "reg_Regulator_Gene.7z": "a746a8470653967e2156abd8c579230ae102175fd3047f09b2361e3e6d98280e",
+        "reg_Regulator_lncRNA.7z": "d3cb9b736676b4289e03b98da7cdf84828ecdd2522a5776ccee84176a45f0c08",
+        "reg_TF_Target.7z": "e6c7b1e119811e6fbc2f61874478395cd1ad6b632633d1a370ae213676ed9eaf"
+      }
+    },
+    "hTFtarget": {
+      "url": "https://guolab.wchscu.cn/hTFtarget/",
+      "status": "public query landing page returned captcha; illustrated ChIP-derived evidence also seen in RegNetwork details"
+    },
+    "ENCODE SCREEN": {
+      "url": "https://screen.wenglab.org/downloads",
+      "status": "binding/element links do not identify causal TF-gene effects; site returned HTTP 429 to CLI"
+    },
+    "LncReg": {
+      "url": "https://doi.org/10.1093/database/bav083",
+      "status": "legacy file host TLS unavailable"
+    },
+    "LncTarD": {
+      "url": "https://doi.org/10.1093/nar/gkac984",
+      "status": "official bulk endpoints in this environment returned 403 or TLS certificate error"
+    }
+  }
+}

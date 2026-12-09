@@ -99,3 +99,7 @@ python scripts/reproduce_release.py verify --predictions outputs/reproduction
 - [Parse 10M PBMC 与 Allen 衍生下载](https://apps.allenimmunology.org/aifi/resources/parse-10m-cytokines/downloads/) 为 CC BY-NC 4.0。
 - [Tahoe-100M](https://huggingface.co/datasets/tahoebio/Tahoe-100M) 标注 CC0 1.0。
 - [OmniPath](https://omnipathdb.org/info) 逐来源管理数据许可。冻结混合图谱、原始表达矩阵和完整交接题库在持授权的本地副本中使用。 [文件与校验和](data/manifests/release_inputs.json)
+
+## 知识图谱补全进度
+
+独立于正式模型结果的 G0–G4 覆盖对照使用原排序与正式固定跳数。G4 与 104 种药物映射在固定 1K 上覆盖 69.50%，完整 10K 覆盖 68.19%。 [图谱进度、来源与复现](reports/OmniPath_Graph_Progress.md)

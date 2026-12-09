@@ -1,0 +1,19 @@
+﻿drug,pubchem_cid,provider_candidates,10K_questions,previous_exact_supported_rows,DrugCentral_human_MOA_parent_name_rows,reviewed_target,action,evidence_type,source,qualification,admitted_to_G2_G3_G4
+5-Azacytidine,9444,DNMT1,36,0,2,DNMT1,mechanism-dependent trapping,FDA label,https://www.accessdata.fda.gov/drugsatfda_docs/label/2024/050794s036lbl.pdf,核苷类似物经代谢并掺入核酸；不能作为裸蛋白直接抑制。,False
+APTO-253,11960271,KLF4|MYC,18,0,0,DNA G4,"stabilization, iron complex",原始研究,https://doi.org/10.1158/1535-7163.MCT-17-1209,DNA G4 是作用对象；MYC、KLF4 不作为直接蛋白靶点。,False
+Atazanavir (sulfate),158550,CYP3A4,18,0,0,HIV-1 protease; CYP3A,protease inhibition; drug interaction,FDA label,https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/021567s050lbl.pdf,主要靶点为病毒蛋白；CYP3A 证据与药物相互作用相关。,False
+Benproperine (phosphate),167811,ARPC2,18,0,0,ARPC2,"ARPC2 binding, ARP2/3 inhibition",原始研究,https://pubmed.ncbi.nlm.nih.gov/36558913/,S 异构体有 SPR、CETSA、DARTS 支持；Tahoe 实际立体组成未独立核实。,False
+Bentamapimod,10195250,MAPK10|MAPK8|MAPK9,18,1,0,MAPK8/MAPK9/MAPK10,putative JNK inhibition,IUPHAR/BPS,https://www.guidetopharmacology.org/GRAC/LigandDisplayForward?ligandId=9926&tab=biology,IUPHAR 明确提示直接抑制证据不足以验证主要分子靶点。,False
+Epirubicin (hydrochloride),65348,TOP2A,18,0,0,TOP2-DNA complex,intercalation-associated cleavage,FDA label,https://www.accessdata.fda.gov/drugsatfda_docs/label/2005/50778s008lbl.pdf,TOP2-DNA 复合机制有支持，标签不能独立确定 TOP2A 与 TOP2B。,False
+Fostamatinib (disodium hexahydrate),146673142,FLT3|LCK|LYN|SYK,18,1,1,SYK,inhibition by R406 metabolite,FDA label,https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=21149cc3-049b-43e2-b141-c9499160556c,盐型已标明；活性体 R406 在本培养系统中的形成未确认。,False
+MK-3903,45256689,PRKAA1,18,0,0,AMPK heterotrimer,allosteric activation,PubChem assay and original study,https://pubchem.ncbi.nlm.nih.gov/bioassay/1471575/,人重组 α2/β1/γ1 复合物激活；不能映射为单独 PRKAA1。,False
+Mebendazole,4030,TUBA1A|TUBA1B|TUBA1C|TUBB|TUBB1|TUBB2A|TUBB3|TUBB4A|TUBB4B|TUBB6,54,2,0,tubulin family,microtubule polymerization inhibition,原始研究,https://pmc.ncbi.nlm.nih.gov/articles/PMC3158014/,人源 β-微管蛋白成员分辨证据不足，药理类信息不扩成十个入口。,False
+NVP-BHG712,16747388,EPHB4,18,0,0,EPHB4,regioisomer-dependent inhibition,原始研究,https://doi.org/10.1002/cmdc.201800398,商业供应曾普遍出现位置异构体，现有元数据缺少足以证明采购批次的结构证据。,False
+OTS514,67448836,MAP3K8,75,0,0,PBK; provider MAP3K8,putative inhibition,研究团队综述,https://pmc.ncbi.nlm.nih.gov/articles/PMC6072478/,初始 PBK 生化证据与供应注释冲突；另一化合物 OTS964 的主要细胞靶点不可转移。,False
+Palmatine (chloride),73442,IDO1,42,0,0,IDO1,proposed inhibition,此前供应和筛查记录,,未获得可确认该盐型的直接人 IDO1 活性证据。,False
+Pentagastrin,9853654,CCKBR,57,0,0,CCKBR,agonism,IUPHAR/BPS,https://www.guidetopharmacology.org/GRAC/LigandDisplayForward?ligandId=870&tab=biology,定量条目为小鼠 CCKBR；数据库亦记载结构表示分歧。,False
+Procainamide (hydrochloride),66068,DNMT1,18,0,1,DNMT1,partial competitive inhibition,原始研究,https://pmc.ncbi.nlm.nih.gov/articles/PMC1989680/,人重组 DNMT1 和细胞证据成立，作用依赖半甲基化底物；本轮作为有条件备选，104 固定对照未扩入。,False
+Quinidine (15% dihydroquinidine),441074,KCNH2,39,0,3,KCNH2,hERG inhibition by pure quinidine,FDA review,https://www.accessdata.fda.gov/drugsatfda_docs/nda/2010/021879Orig1s000ClinPharmR.pdf#page=299,主成份纯奎尼丁明确抑制人 hERG；指定混合物缺同一制剂佐证，存有条件备选。,False
+RMC-6236,164726578,KRAS,18,0,0,PPIA:RAS(ON),tri-complex inhibition,原始研究及 IUPHAR/BPS,https://doi.org/10.1158/2159-8290.CD-24-0027,需要 PPIA 和活化 RAS 三元复合体；不能扁平化为单一 KRAS 抑制。,False
+Sinomenine,5459308,OPRM1,36,0,0,OPRM1,context-dependent agonism,原始研究,https://pubmed.ncbi.nlm.nih.gov/18692550/,异源细胞和小鼠证据存在；人受体配体证据未核实。,False
+Sulfisoxazole,5344,EDNRA|EDNRB,18,0,0,EDNRA,"reported receptor engagement, functional conflict",独立复核,https://www.nature.com/articles/s41467-021-21074-x,胞外囊泡效应有独立不复现结果，亦无充分证据扩展为 EDNRB。,False

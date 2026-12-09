@@ -1,0 +1,41 @@
+﻿kind,provider,scope,evidence_pairs_total,added_edges_supported,added_edges_only_provider,missing_recovered_g0_plus_source,recovered_lost_g3_without_source
+dataset,OmniPath/collectri,10K,45381,102,85,1,1
+dataset,OmniPath/collectri,1K,45381,102,85,0,0
+dataset,OmniPath/dorothea,10K,1914,3,0,0,0
+dataset,OmniPath/dorothea,1K,1914,3,0,0,0
+dataset,OmniPath/kinaseextra,10K,0,0,0,0,0
+dataset,OmniPath/kinaseextra,1K,0,0,0,0,0
+dataset,OmniPath/ligrecextra,10K,0,0,0,0,0
+dataset,OmniPath/ligrecextra,1K,0,0,0,0,0
+dataset,OmniPath/lncrna_mrna,10K,0,0,0,0,0
+dataset,OmniPath/lncrna_mrna,1K,0,0,0,0,0
+dataset,OmniPath/mirnatarget,10K,6984,0,0,0,0
+dataset,OmniPath/mirnatarget,1K,6984,0,0,0,0
+dataset,OmniPath/omnipath,10K,19097,0,0,0,0
+dataset,OmniPath/omnipath,1K,19097,0,0,0,0
+dataset,OmniPath/pathwayextra,10K,4801,0,0,0,0
+dataset,OmniPath/pathwayextra,1K,4801,0,0,0,0
+dataset,OmniPath/tf_mirna,10K,113,0,0,0,0
+dataset,OmniPath/tf_mirna,1K,113,0,0,0,0
+dataset,OmniPath/tf_target,10K,9135,18,0,0,0
+dataset,OmniPath/tf_target,1K,9135,18,0,0,0
+dataset,Pathway Commons v14/Reactome,10K,8019,6752,6747,72,27
+dataset,Pathway Commons v14/Reactome,1K,8019,6752,6747,6,3
+dataset,SIGNOR 3 human,10K,15001,1355,1324,67,23
+dataset,SIGNOR 3 human,1K,15001,1355,1324,5,2
+dataset,TRRUST v2 human,10K,8368,34,26,0,0
+dataset,TRRUST v2 human,1K,8368,34,26,0,0
+dataset,miRTarBase v11 reporter,10K,7780,4041,4015,6,7
+dataset,miRTarBase v11 reporter,1K,7780,4041,4015,1,1
+original_database,CollecTRI,10K,45494,102,85,1,1
+original_database,CollecTRI,1K,45494,102,85,0,0
+original_database,DoRothEA,10K,1914,3,0,0,0
+original_database,DoRothEA,1K,1914,3,0,0,0
+original_database,Reactome,10K,8019,6752,6747,72,27
+original_database,Reactome,1K,8019,6752,6747,6,3
+original_database,SIGNOR,10K,18098,1355,1324,67,23
+original_database,SIGNOR,1K,18098,1355,1324,5,2
+original_database,TRRUST,10K,8418,44,28,0,0
+original_database,TRRUST,1K,8418,44,28,0,0
+original_database,miRTarBase,10K,11042,4041,4015,6,7
+original_database,miRTarBase,1K,11042,4041,4015,1,1

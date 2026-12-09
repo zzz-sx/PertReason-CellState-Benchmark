@@ -1,0 +1,1140 @@
+role	original	approved	hgnc_id	original_graph_node	graph_node	questions	resolution	source_url
+effect_gene	AAMDC	AAMDC	HGNC:30205	False		1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	AARS	AARS1	HGNC:20	False	AARS1	1	unique_hgnc_alias_or_previous	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	ABR	ABR	HGNC:81	True	ABR	2	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	ABT1	ABT1	HGNC:17369	True	ABT1	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	AC004067.1			False		28	no_hgnc_match	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	AC005077.4			False		3	no_hgnc_match	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	AC005520.5			False		12	no_hgnc_match	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	AC006042.1			False		1	no_hgnc_match	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	AC006145.1			False		9	no_hgnc_match	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	AC006213.1			False		4	no_hgnc_match	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	AC007040.2			False		7	no_hgnc_match	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	AC007448.1			False		1	no_hgnc_match	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	AC007785.1			False		1	no_hgnc_match	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	AC007846.1			False		1	no_hgnc_match	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	AC007998.4			False		3	no_hgnc_match	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	AC008517.1			False		1	no_hgnc_match	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	AC008937.2			False		1	no_hgnc_match	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	AC009145.4			False		1	no_hgnc_match	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	AC009884.2			False		6	no_hgnc_match	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	AC010409.1			False		1	no_hgnc_match	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	AC010478.1			False		1	no_hgnc_match	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	AC016687.3			False		1	no_hgnc_match	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	AC016747.1			False		2	no_hgnc_match	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	AC018445.3			False		1	no_hgnc_match	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	AC019205.1			False		1	no_hgnc_match	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	AC023442.3			False		1	no_hgnc_match	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	AC023794.3			False		1	no_hgnc_match	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	AC024896.1	TM7SF3-AS1	HGNC:58075	False		1	unique_hgnc_alias_or_previous	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	AC027449.1			False		1	no_hgnc_match	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	AC036108.3	TTC23-AS1	HGNC:56675	False		1	unique_hgnc_alias_or_previous	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	AC040169.2			False		1	no_hgnc_match	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	AC064799.1			False		1	no_hgnc_match	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	AC067931.1			False		11	no_hgnc_match	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	AC068946.1			False		16	no_hgnc_match	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	AC069528.2			False		2	no_hgnc_match	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	AC073115.2			False		8	no_hgnc_match	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	AC087392.1			False		1	no_hgnc_match	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	AC087588.2			False		1	no_hgnc_match	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	AC089983.1			False		1	no_hgnc_match	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	AC090409.1			False		1	no_hgnc_match	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	AC090607.5			False		4	no_hgnc_match	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	AC091181.1			False		1	no_hgnc_match	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	AC091729.2			False		15	no_hgnc_match	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	AC092139.1			False		1	no_hgnc_match	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	AC092279.1			False		1	no_hgnc_match	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	AC092611.3			False		1	no_hgnc_match	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	AC092881.1			False		1	no_hgnc_match	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	AC096632.2			False		1	no_hgnc_match	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	AC104063.1			False		2	no_hgnc_match	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	AC104137.1			False		1	no_hgnc_match	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	AC105345.2			False		1	no_hgnc_match	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	AC108673.2			False		20	no_hgnc_match	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	AC108751.4			False		1	no_hgnc_match	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	AC112721.2			False		1	no_hgnc_match	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	AC115284.3			False		10	no_hgnc_match	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	AC124067.4			False		1	no_hgnc_match	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	AC124301.1			False		1	no_hgnc_match	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	AC126177.1			False		1	no_hgnc_match	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	AC128677.1			False		1	no_hgnc_match	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	AC131649.2			False		1	no_hgnc_match	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	AC131934.1			False		1	no_hgnc_match	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	AC144831.1			False		1	no_hgnc_match	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	AC244517.11			False		1	no_hgnc_match	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	ACSL4	ACSL4	HGNC:3571	True	ACSL4	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	ACSM3	ACSM3	HGNC:10522	True	ACSM3	3	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	ACTC1	ACTC1	HGNC:143	True	ACTC1	3	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	ADAM11	ADAM11	HGNC:189	True	ADAM11	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	ADAM28	ADAM28	HGNC:206	True	ADAM28	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	ADAMTS2	ADAMTS2	HGNC:218	True	ADAMTS2	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	ADCY5	ADCY5	HGNC:236	True	ADCY5	2	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	ADGRF1	ADGRF1	HGNC:18990	True	ADGRF1	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	ADGRV1	ADGRV1	HGNC:17416	True	ADGRV1	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	AFDN	AFDN	HGNC:7137	True	AFDN	19	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	AFMID	AFMID	HGNC:20910	True	AFMID	5	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	AGO2	AGO2	HGNC:3263	True	AGO2	6	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	AGO3	AGO3	HGNC:18421	True	AGO3	2	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	AGPS	AGPS	HGNC:327	True	AGPS	5	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	AHR	AHR	HGNC:348	True	AHR	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	AKAP10	AKAP10	HGNC:368	True	AKAP10	21	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	AKAP13	AKAP13	HGNC:371	True	AKAP13	3	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	AKAP17BP	AKAP17BP	HGNC:38514	False		7	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	AKAP5	AKAP5	HGNC:375	True	AKAP5	4	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	AKR1C1	AKR1C1	HGNC:384	True	AKR1C1	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	AL008726.1			False		4	no_hgnc_match	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	AL021392.1			False		1	no_hgnc_match	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	AL022323.4			False		1	no_hgnc_match	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	AL023803.3			False		19	no_hgnc_match	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	AL139008.1			False		7	no_hgnc_match	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	AL162458.1			False		1	no_hgnc_match	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	AL353622.1			False		1	no_hgnc_match	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	AL356234.2			False		1	no_hgnc_match	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	AL357054.4			False		25	no_hgnc_match	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	AL392046.1			False		15	no_hgnc_match	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	AL450992.1			False		19	no_hgnc_match	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	AL590438.1			False		1	no_hgnc_match	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	AL731571.1			False		4	no_hgnc_match	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	ALDH1B1	ALDH1B1	HGNC:407	True	ALDH1B1	2	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	ALDH3A2	ALDH3A2	HGNC:403	True	ALDH3A2	5	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	ALMS1	ALMS1	HGNC:428	True	ALMS1	2	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	AMER1	AMER1	HGNC:26837	True	AMER1	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	ANAPC16	ANAPC16	HGNC:26976	True	ANAPC16	25	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	ANKRD36C	ANKRD36C	HGNC:32946	False		3	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	ANKRD65	ANKRD65	HGNC:42950	False		1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	AP001046.1			False		1	no_hgnc_match	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	AP001469.3			False		2	no_hgnc_match	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	AP002360.1			False		3	no_hgnc_match	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	AP003068.2			False		4	no_hgnc_match	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	AP003548.1			False		3	no_hgnc_match	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	AP3M2	AP3M2	HGNC:570	True	AP3M2	3	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	AP3S1	AP3S1	HGNC:2013	True	AP3S1	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	APOBEC3B	APOBEC3B	HGNC:17352	True	APOBEC3B	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	ARAP2	ARAP2	HGNC:16924	True	ARAP2	4	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	ARAP3	ARAP3	HGNC:24097	True	ARAP3	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	ARGLU1	ARGLU1	HGNC:25482	True	ARGLU1	2	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	ARHGAP1	ARHGAP1	HGNC:673	True	ARHGAP1	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	ARHGAP26	ARHGAP26	HGNC:17073	True	ARHGAP26	3	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	ARL14EP	ARL14EP	HGNC:26798	True	ARL14EP	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	ARL6IP5	ARL6IP5	HGNC:16937	True	ARL6IP5	5	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	ARMCX3	ARMCX3	HGNC:24065	True	ARMCX3	11	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	ARMCX5	ARMCX5	HGNC:25772	True	ARMCX5	4	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	ARRDC4	ARRDC4	HGNC:28087	True	ARRDC4	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	ASAP1	ASAP1	HGNC:2720	True	ASAP1	6	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	ASCC3	ASCC3	HGNC:18697	True	ASCC3	5	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	ASH2LP3	ASH2LP3	HGNC:53060	False		1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	ASTL	ASTL	HGNC:31704	True	ASTL	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	ATAD2B	ATAD2B	HGNC:29230	True	ATAD2B	4	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	ATG7	ATG7	HGNC:16935	True	ATG7	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	ATP13A3	ATP13A3	HGNC:24113	True	ATP13A3	2	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	ATP2B4	ATP2B4	HGNC:817	True	ATP2B4	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	ATP5IF1	ATP5IF1	HGNC:871	True	ATP5IF1	2	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	ATP5MC1	ATP5MC1	HGNC:841	True	ATP5MC1	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	ATP5MC2P1	ATP5MC2P1	HGNC:844	False		2	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	ATP8A1	ATP8A1	HGNC:13531	True	ATP8A1	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	ATRNL1	ATRNL1	HGNC:29063	True	ATRNL1	3	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	ATXN1L	ATXN1L	HGNC:33279	True	ATXN1L	3	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	AURKA	AURKA	HGNC:11393	True	AURKA	2	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	BABAM2	BABAM2	HGNC:1106	True	BABAM2	4	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	BACE2	BACE2	HGNC:934	True	BACE2	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	BAG1	BAG1	HGNC:937	True	BAG1	6	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	BARX2	BARX2	HGNC:956	True	BARX2	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	BBS4	BBS4	HGNC:969	True	BBS4	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	BCLAF1	BCLAF1	HGNC:16863	True	BCLAF1	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	BCYRN1	BCYRN1	HGNC:1022	True	BCYRN1	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	BEX1	BEX1	HGNC:1036	True	BEX1	2	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	BISPR	BISPR	HGNC:51290	False		1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	BMP4	BMP4	HGNC:1071	True	BMP4	5	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	BRAT1	BRAT1	HGNC:21701	False		2	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	BTG2	BTG2	HGNC:1131	True	BTG2	4	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	BX547991.1			False		1	no_hgnc_match	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	C10ORF113	NEBL	HGNC:16932	False	NEBL	1	unique_hgnc_alias_or_previous	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	C11ORF21	C11orf21	HGNC:13231	False	C11orf21	2	approved_case_only	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	C11ORF86	C11orf86	HGNC:34442	False	C11orf86	1	approved_case_only	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	C14ORF119	C14orf119	HGNC:20270	False	C14orf119	1	approved_case_only	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	C1ORF167	C1orf167	HGNC:25262	False		3	approved_case_only	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	C1ORF61	MIR9-1HG	HGNC:30780	False	MIR9-1HG	1	unique_hgnc_alias_or_previous	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	C22ORF46	C22orf46P	HGNC:26294	False		3	unique_hgnc_alias_or_previous	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	C2ORF40	ECRG4	HGNC:24642	False	ECRG4	1	unique_hgnc_alias_or_previous	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	C3	C3	HGNC:1318	True	C3	5	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	C5ORF17	LINC02899	HGNC:26630	False		4	unique_hgnc_alias_or_previous	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	C6ORF52	C6orf52	HGNC:20881	False	C6orf52	1	approved_case_only	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	C7ORF26	INTS15	HGNC:21702	False		4	unique_hgnc_alias_or_previous	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	CABLES1	CABLES1	HGNC:25097	True	CABLES1	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	CACNA1G	CACNA1G	HGNC:1394	True	CACNA1G	10	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	CAD	CAD	HGNC:1424	True	CAD	10	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	CALM2	CALM2	HGNC:1445	True	CALM2	5	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	CALN1	CALN1	HGNC:13248	True	CALN1	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	CALY	CALY	HGNC:17938	True	CALY	2	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	CAMK4	CAMK4	HGNC:1464	True	CAMK4	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	CBS	CBS	HGNC:1550	True	CBS	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	CBX1P1	CBX1P1	HGNC:38655	False		10	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	CCDC25	CCDC25	HGNC:25591	True	CCDC25	3	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	CCDC7	CCDC7	HGNC:26533	True	CCDC7	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	CCDC74A	CCDC74A	HGNC:25197	False		1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	CCNB1IP1	CCNB1IP1	HGNC:19437	True	CCNB1IP1	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	CCNG1	CCNG1	HGNC:1592	True	CCNG1	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	CCNT2-AS1	CCNT2-AS1	HGNC:40130	False		2	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	CCR2	CCR2	HGNC:1603	True	CCR2	2	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	CCT6A	CCT6A	HGNC:1620	True	CCT6A	2	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	CD226	CD226	HGNC:16961	True	CD226	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	CD38	CD38	HGNC:1667	True	CD38	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	CD44	CD44	HGNC:1681	True	CD44	6	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	CD63	CD63	HGNC:1692	True	CD63	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	CDA	CDA	HGNC:1712	True	CDA	2	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	CDC20	CDC20	HGNC:1723	True	CDC20	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	CDC42EP3	CDC42EP3	HGNC:16943	True	CDC42EP3	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	CDCP1	CDCP1	HGNC:24357	True	CDCP1	3	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	CDH19	CDH19	HGNC:1758	True	CDH19	3	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	CDH24	CDH24	HGNC:14265	True	CDH24	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	CDH6	CDH6	HGNC:1765	True	CDH6	2	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	CDK17	CDK17	HGNC:8750	True	CDK17	2	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	CDK19	CDK19	HGNC:19338	True	CDK19	3	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	CDK2AP2	CDK2AP2	HGNC:30833	True	CDK2AP2	4	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	CDK2AP2P2	CDK2AP2P2	HGNC:38493	False		14	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	CDKL3	CDKL3	HGNC:15483	True	CDKL3	32	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	CDON	CDON	HGNC:17104	True	CDON	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	CDYL2	CDYL2	HGNC:23030	True	CDYL2	2	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	CEMIP2	CEMIP2	HGNC:11869	True	CEMIP2	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	CENPJ	CPAP	HGNC:17272	False	CPAP	17	unique_hgnc_alias_or_previous	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	CEP128	CEP128	HGNC:20359	True	CEP128	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	CEP135	CEP135	HGNC:29086	True	CEP135	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	CES2	CES2	HGNC:1864	True	CES2	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	CFAP45	CFAP45	HGNC:17229	True	CFAP45	3	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	CFAP46	CFAP46	HGNC:25247	True	CFAP46	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	CFAP73	CFAP73	HGNC:37100	False		1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	CFAP97	CFAP97	HGNC:29276	True	CFAP97	5	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	CHAF1B	CHAF1B	HGNC:1911	True	CHAF1B	3	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	CHCHD2	CHCHD2	HGNC:21645	True	CHCHD2	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	CHORDC1	CHORDC1	HGNC:14525	True	CHORDC1	2	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	CHST10	CHST10	HGNC:19650	True	CHST10	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	CHST12	CHST12	HGNC:17423	True	CHST12	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	CHST3	CHST3	HGNC:1971	True	CHST3	3	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	CHTF18	CHTF18	HGNC:18435	True	CHTF18	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	CLDN1	CLDN1	HGNC:2032	True	CLDN1	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	CLDN4	CLDN4	HGNC:2046	True	CLDN4	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	CLEC17A	CLEC17A	HGNC:34520	True	CLEC17A	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	CLTRN	CLTRN	HGNC:29437	True	CLTRN	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	COL25A1	COL25A1	HGNC:18603	True	COL25A1	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	COL4A5	COL4A5	HGNC:2207	True	COL4A5	5	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	COL5A1	COL5A1	HGNC:2209	True	COL5A1	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	COL5A2	COL5A2	HGNC:2210	True	COL5A2	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	COL9A1	COL9A1	HGNC:2217	True	COL9A1	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	COL9A2	COL9A2	HGNC:2218	True	COL9A2	2	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	COX10	COX10	HGNC:2260	True	COX10	8	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	COX7C	COX7C	HGNC:2292	True	COX7C	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	CPVL	CPVL	HGNC:14399	True	CPVL	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	CREBRF	CREBRF	HGNC:24050	True	CREBRF	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	CRISPLD1	CRISPLD1	HGNC:18206	False		11	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	CSF2	CSF2	HGNC:2434	True	CSF2	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	CSRP1	CSRP1	HGNC:2469	True	CSRP1	2	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	CTCFL	CTCFL	HGNC:16234	True	CTCFL	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	CTDSP2	CTDSP2	HGNC:17077	True	CTDSP2	2	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	CTNNA1	CTNNA1	HGNC:2509	True	CTNNA1	13	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	CTTNBP2	CTTNBP2	HGNC:15679	True	CTTNBP2	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	CUL2	CUL2	HGNC:2552	True	CUL2	2	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	CUL7	CUL7	HGNC:21024	True	CUL7	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	CUL9	CUL9	HGNC:15982	True	CUL9	17	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	CXCL12	CXCL12	HGNC:10672	True	CXCL12	2	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	CYFIP1	CYFIP1	HGNC:13759	True	CYFIP1	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	CYP1A1	CYP1A1	HGNC:2595	True	CYP1A1	4	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	CYP2C19	CYP2C19	HGNC:2621	True	CYP2C19	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	CYP2S1	CYP2S1	HGNC:15654	False		6	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	CYR61	CCN1	HGNC:2654	False	CCN1	2	unique_hgnc_alias_or_previous	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	CYSTM1	CYSTM1	HGNC:30239	True	CYSTM1	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	DAB2	DAB2	HGNC:2662	True	DAB2	3	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	DACH1	DACH1	HGNC:2663	True	DACH1	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	DAGLA	DAGLA	HGNC:1165	True	DAGLA	15	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	DBP	DBP	HGNC:2697	True	DBP	5	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	DCLK1	DCLK1	HGNC:2700	True	DCLK1	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	DCTN3	DCTN3	HGNC:2713	True	DCTN3	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	DDX10	DDX10	HGNC:2735	True	DDX10	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	DDX3Y	DDX3Y	HGNC:2699	True	DDX3Y	2	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	DENND3	DENND3	HGNC:29134	True	DENND3	2	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	DEPP1	DEPP1	HGNC:23355	True	DEPP1	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	DHRS3	DHRS3	HGNC:17693	True	DHRS3	7	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	DHRS9	DHRS9	HGNC:16888	True	DHRS9	2	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	DHTKD1	DHTKD1	HGNC:23537	True	DHTKD1	12	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	DIP2C	DIP2C	HGNC:29150	True	DIP2C	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	DLX2	DLX2	HGNC:2915	True	DLX2	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	DMRT1	DMRT1	HGNC:2934	True	DMRT1	10	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	DNAH6	DNAH6	HGNC:2951	False		1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	DNAJA1	DNAJA1	HGNC:5229	True	DNAJA1	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	DNAJB11	DNAJB11	HGNC:14889	True	DNAJB11	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	DNASE1L3	DNASE1L3	HGNC:2959	True	DNASE1L3	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	DPY19L1	DPY19L1	HGNC:22205	True	DPY19L1	3	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	DPY19L3	DPY19L3	HGNC:27120	True	DPY19L3	3	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	DPYSL2	DPYSL2	HGNC:3014	True	DPYSL2	6	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	DRG1	DRG1	HGNC:3029	True	DRG1	4	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	DSCAML1	DSCAML1	HGNC:14656	True	DSCAML1	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	DUSP10	DUSP10	HGNC:3065	True	DUSP10	8	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	DUSP3	DUSP3	HGNC:3069	True	DUSP3	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	DUSP4	DUSP4	HGNC:3070	True	DUSP4	13	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	DYRK4	DYRK4	HGNC:3095	True	DYRK4	2	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	ECM2	ECM2	HGNC:3154	True	ECM2	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	ECPAS	ECPAS	HGNC:29020	False		4	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	EEF1A2	EEF1A2	HGNC:3192	True	EEF1A2	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	EFCAB14	EFCAB14	HGNC:29051	True	EFCAB14	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	EGFL7	EGFL7	HGNC:20594	True	EGFL7	2	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	EHF	EHF	HGNC:3246	True	EHF	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	EIF4E2	EIF4E2	HGNC:3293	True	EIF4E2	10	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	EIF5B	EIF5B	HGNC:30793	True	EIF5B	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	ELL2	ELL2	HGNC:17064	True	ELL2	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	ELP3	ELP3	HGNC:20696	True	ELP3	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	ENOX1	ENOX1	HGNC:25474	True	ENOX1	9	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	EPAS1	EPAS1	HGNC:3374	True	EPAS1	8	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	EPB41L5	EPB41L5	HGNC:19819	True	EPB41L5	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	EPHB6	EPHB6	HGNC:3396	True	EPHB6	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	EPN3	EPN3	HGNC:18235	True	EPN3	9	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	ERCC6	ERCC6	HGNC:3438	True	ERCC6	2	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	ERG	ERG	HGNC:3446	True	ERG	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	ERO1A	ERO1A	HGNC:13280	True	ERO1A	21	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	ESYT1	ESYT1	HGNC:29534	True	ESYT1	8	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	ETFDH	ETFDH	HGNC:3483	True	ETFDH	4	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	ETS1	ETS1	HGNC:3488	True	ETS1	4	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	ETV4	ETV4	HGNC:3493	True	ETV4	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	EXOC6	EXOC6	HGNC:23196	True	EXOC6	2	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	EXTL2	EXTL2	HGNC:3516	True	EXTL2	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	EYA3	EYA3	HGNC:3521	True	EYA3	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	F13A1	F13A1	HGNC:3531	True	F13A1	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	F2R	F2R	HGNC:3537	True	F2R	2	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	FAM160B1	FHIP2A	HGNC:29320	False	FHIP2A	1	unique_hgnc_alias_or_previous	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	FAM178B	FAM178B	HGNC:28036	True	FAM178B	14	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	FAM210B	MIMS2	HGNC:16102	True	FAM210B	1	unique_hgnc_alias_or_previous	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	FAM3B	FAM3B	HGNC:1253	True	FAM3B	11	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	FAM43A	FAM43A	HGNC:26888	True	FAM43A	6	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	FAM83D	SACK1D	HGNC:16122	True	FAM83D	1	unique_hgnc_alias_or_previous	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	FBLN1	FBLN1	HGNC:3600	True	FBLN1	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	FBN3	FBN3	HGNC:18794	False		2	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	FBXO25	FBXO25	HGNC:13596	True	FBXO25	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	FBXO9	FBXO9	HGNC:13588	True	FBXO9	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	FCRL4	FCRL4	HGNC:18507	True	FCRL4	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	FEM1C	FEM1C	HGNC:16933	True	FEM1C	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	FERMT3	FERMT3	HGNC:23151	True	FERMT3	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	FGD5-AS1	FGD5-AS1	HGNC:40410	False		2	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	FGFR1	FGFR1	HGNC:3688	True	FGFR1	12	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	FHIT	FHIT	HGNC:3701	True	FHIT	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	FILIP1L	FILIP1L	HGNC:24589	True	FILIP1L	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	FIRRE	FIRRE	HGNC:49627	False		1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	FKBP4	FKBP4	HGNC:3720	True	FKBP4	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	FKBP5	FKBP5	HGNC:3721	True	FKBP5	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	FLVCR1	FLVCR1	HGNC:24682	True	FLVCR1	5	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	FMNL3	FMNL3	HGNC:23698	True	FMNL3	2	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	FMOD	FMOD	HGNC:3774	True	FMOD	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	FNDC1	FNDC1	HGNC:21184	True	FNDC1	2	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	FNDC3B	FNDC3B	HGNC:24670	True	FNDC3B	2	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	FNDC5	FNDC5	HGNC:20240	True	FNDC5	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	FOXO1	FOXO1	HGNC:3819	True	FOXO1	3	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	FRAT1	FRAT1	HGNC:3944	True	FRAT1	2	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	FREM2	FREM2	HGNC:25396	True	FREM2	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	FRK	FRK	HGNC:3955	True	FRK	2	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	FRMPD3	FRMPD3	HGNC:29382	True	FRMPD3	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	FSTL5	FSTL5	HGNC:21386	True	FSTL5	3	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	FTH1	FTH1	HGNC:3976	True	FTH1	2	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	FZD2	FZD2	HGNC:4040	True	FZD2	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	FZD5	FZD5	HGNC:4043	True	FZD5	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	GAA	GAA	HGNC:4065	True	GAA	13	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	GALC	GALC	HGNC:4115	True	GALC	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	GALP	GALP	HGNC:24840	True	GALP	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	GBP6	GBP6	HGNC:25395	True	GBP6	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	GCC1	GCC1	HGNC:19095	True	GCC1	2	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	GDF11	GDF11	HGNC:4216	True	GDF11	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	GEM	GEM	HGNC:4234	True	GEM	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	GFRA1	GFRA1	HGNC:4243	True	GFRA1	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	GLCCI1	GLCCI1	HGNC:18713	True	GLCCI1	7	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	GLDC	GLDC	HGNC:4313	True	GLDC	10	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	GLE1	GLE1	HGNC:4315	True	GLE1	2	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	GLIPR1	GLIPR1	HGNC:17001	True	GLIPR1	2	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	GLIPR2	GLIPR2	HGNC:18007	True	GLIPR2	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	GNG11	GNG11	HGNC:4403	True	GNG11	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	GNL3	GNL3	HGNC:29931	True	GNL3	2	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	GNPAT	GNPAT	HGNC:4416	True	GNPAT	2	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	GNPTAB	GNPTAB	HGNC:29670	True	GNPTAB	2	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	GOLGB1	GOLGB1	HGNC:4429	True	GOLGB1	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	GPATCH2	GPATCH2	HGNC:25499	True	GPATCH2	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	GPATCH8	GPATCH8	HGNC:29066	True	GPATCH8	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	GPNMB	GPNMB	HGNC:4462	True	GPNMB	10	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	GPR143	GPR143	HGNC:20145	True	GPR143	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	GPR3	GPR3	HGNC:4484	True	GPR3	2	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	GPR4	GPR4	HGNC:4497	True	GPR4	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	GPR6	GPR6	HGNC:4515	True	GPR6	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	GRAMD2B	GRAMD2B	HGNC:24911	True	GRAMD2B	17	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	GREB1	GREB1	HGNC:24885	True	GREB1	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	GRIA4	GRIA4	HGNC:4574	True	GRIA4	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	GRPEL1	GRPEL1	HGNC:19696	True	GRPEL1	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	GSN	GSN	HGNC:4620	True	GSN	3	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	GSTA8P	GSTA8P	HGNC:49903	False		1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	GTF2H2	GTF2H2	HGNC:4656	True	GTF2H2	9	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	GTF3C6	GTF3C6	HGNC:20872	True	GTF3C6	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	H2AFY	MACROH2A1	HGNC:4740	False	MACROH2A1	1	unique_hgnc_alias_or_previous	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	H2AFZ	H2AZ1	HGNC:4741	False	H2AZ1	1	unique_hgnc_alias_or_previous	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	H6PD	H6PD	HGNC:4795	True	H6PD	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	HACL1	HACL1	HGNC:17856	True	HACL1	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	HAPLN2	HAPLN2	HGNC:17410	True	HAPLN2	9	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	HAPLN3	HAPLN3	HGNC:21446	True	HAPLN3	31	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	HAR1A	HAR1A	HGNC:33117	False		1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	HARS2	HARS2	HGNC:4817	True	HARS2	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	HAS2	HAS2	HGNC:4819	True	HAS2	5	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	HBEGF	HBEGF	HGNC:3059	True	HBEGF	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	HDAC3	HDAC3	HGNC:4854	True	HDAC3	5	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	HDGFL3	HDGFL3	HGNC:24937	True	HDGFL3	2	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	HES5	HES5	HGNC:19764	True	HES5	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	HEXA	HEXA	HGNC:4878	True	HEXA	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	HHIPL1	HHIPL1	HGNC:19710	False		1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	HIBADH	HIBADH	HGNC:4907	True	HIBADH	13	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	HIST1H1D	H1-3	HGNC:4717	False	H1-3	3	unique_hgnc_alias_or_previous	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	HIST1H1E	H1-4	HGNC:4718	False	H1-4	1	unique_hgnc_alias_or_previous	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	HIST1H2AL	H2AC16	HGNC:4730	False		1	unique_hgnc_alias_or_previous	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	HK1	HK1	HGNC:4922	True	HK1	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	HLA-B	HLA-B	HGNC:4932	True	HLA-B	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	HLA-C	HLA-C	HGNC:4933	True	HLA-C	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	HLA-DOB	HLA-DOB	HGNC:4937	True	HLA-DOB	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	HMGB1P45	HMGB1P45	HGNC:39277	False		2	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	HMGXB3	HMGXB3	HGNC:28982	True	HMGXB3	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	HMOX1	HMOX1	HGNC:5013	True	HMOX1	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	HMOX2	HMOX2	HGNC:5014	True	HMOX2	6	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	HOMER2P1	HOMER2P1	HGNC:20336	False		5	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	HOXB-AS1	HOXB-AS1	HGNC:43744	False		1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	HP1BP3	HP1BP3	HGNC:24973	True	HP1BP3	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	HPGD	HPGD	HGNC:5154	True	HPGD	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	HRCT1	HRCT1	HGNC:33872	True	HRCT1	2	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	HTR1F	HTR1F	HGNC:5292	True	HTR1F	3	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	HTR7P1	HTR7P1	HGNC:30411	False		11	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	HTT	HTT	HGNC:4851	True	HTT	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	ICAM1	ICAM1	HGNC:5344	True	ICAM1	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	ICK	CILK1	HGNC:21219	False	CILK1	1	unique_hgnc_alias_or_previous	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	IDH1	IDH1	HGNC:5382	True	IDH1	2	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	IFI44	IFI44	HGNC:16938	True	IFI44	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	IFI6	IFI6	HGNC:4054	True	IFI6	2	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	IFIH1	IFIH1	HGNC:18873	True	IFIH1	22	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	IFIT3	IFIT3	HGNC:5411	True	IFIT3	2	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	IFT80	IFT80	HGNC:29262	True	IFT80	2	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	IGF2BP2-AS1	IGF2BP2-AS1	HGNC:32674	True	IGF2BP2-AS1	22	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	IGFBP4	IGFBP4	HGNC:5473	True	IGFBP4	4	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	IGSF3	IGSF3	HGNC:5950	True	IGSF3	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	IKZF2	IKZF2	HGNC:13177	True	IKZF2	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	IL11	IL11	HGNC:5966	True	IL11	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	IL22RA1	IL22RA1	HGNC:13700	True	IL22RA1	2	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	IL27RA	IL27RA	HGNC:17290	True	IL27RA	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	IL6R	IL6R	HGNC:6019	True	IL6R	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	IL7R	IL7R	HGNC:6024	True	IL7R	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	IMMT	IMMT	HGNC:6047	True	IMMT	5	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	IMPA2	IMPA2	HGNC:6051	True	IMPA2	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	INA	INA	HGNC:6057	True	INA	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	INAVA	INAVA	HGNC:25599	False		3	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	INF2	INF2	HGNC:23791	True	INF2	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	INHBE	INHBE	HGNC:24029	True	INHBE	7	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	INSIG1	INSIG1	HGNC:6083	True	INSIG1	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	INSR	INSR	HGNC:6091	True	INSR	6	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	INSRR	INSRR	HGNC:6093	True	INSRR	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	INTS1	INTS1	HGNC:24555	True	INTS1	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	IRS1	IRS1	HGNC:6125	True	IRS1	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	IRX5	IRX5	HGNC:14361	True	IRX5	15	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	ISOC2	ISOC2	HGNC:26278	True	ISOC2	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	ITGA4	ITGA4	HGNC:6140	True	ITGA4	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	ITGB2-AS1	ITGB2-AS1	HGNC:44304	False		1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	ITLN1	ITLN1	HGNC:18259	True	ITLN1	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	ITPK1	ITPK1	HGNC:6177	True	ITPK1	4	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	ITSN1	ITSN1	HGNC:6183	True	ITSN1	4	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	JADE1	JADE1	HGNC:30027	True	JADE1	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	JAG2	JAG2	HGNC:6189	True	JAG2	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	JAZF1	JAZF1	HGNC:28917	True	JAZF1	2	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	JUN	JUN	HGNC:6204	True	JUN	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	JUNB	JUNB	HGNC:6205	True	JUNB	2	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	KANSL1-AS1	KANSL1-AS1	HGNC:43740	False		1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	KANTR	KANTR	HGNC:49510	False		1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	KBTBD6	KBTBD6	HGNC:25340	True	KBTBD6	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	KC877392.1			False		1	no_hgnc_match	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	KCNQ5	KCNQ5	HGNC:6299	True	KCNQ5	19	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	KCTD1	KCTD1	HGNC:18249	True	KCTD1	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	KDM1A	KDM1A	HGNC:29079	True	KDM1A	8	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	KIAA0556	KATNIP	HGNC:29068	False	KATNIP	1	unique_hgnc_alias_or_previous	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	KIAA1147	DENND11	HGNC:29472	False		6	unique_hgnc_alias_or_previous	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	KIAA1522	NHSL3	HGNC:29301	False	NHSL3	1	unique_hgnc_alias_or_previous	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	KIAA1549	KIAA1549	HGNC:22219	True	KIAA1549	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	KIAA1549L	KIAA1549L	HGNC:24836	True	KIAA1549L	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	KIF20A	KIF20A	HGNC:9787	True	KIF20A	3	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	KLF15	KLF15	HGNC:14536	True	KLF15	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	KLHDC3	KLHDC3	HGNC:20704	False		1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	KLHL1	KLHL1	HGNC:6352	True	KLHL1	3	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	KLHL24	KLHL24	HGNC:25947	True	KLHL24	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	KLHL26	KLHL26	HGNC:25623	True	KLHL26	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	KPNB1	KPNB1	HGNC:6400	True	KPNB1	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	KRT1	KRT1	HGNC:6412	True	KRT1	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	KRT17P1	KRT17P1	HGNC:6428	False		2	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	KRT5	KRT5	HGNC:6442	True	KRT5	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	LAMB1	LAMB1	HGNC:6486	True	LAMB1	8	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	LAMTOR1	LAMTOR1	HGNC:26068	True	LAMTOR1	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	LAMTOR2	LAMTOR2	HGNC:29796	True	LAMTOR2	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	LARGE2	LARGE2	HGNC:16522	False		3	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	LARP4B	LARP4B	HGNC:28987	True	LARP4B	7	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	LDB2	LDB2	HGNC:6533	True	LDB2	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	LENG8	LENG8	HGNC:15500	True	LENG8	11	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	LGALSL	LGALSL	HGNC:25012	False		1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	LGI1	LGI1	HGNC:6572	True	LGI1	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	LGI3	LGI3	HGNC:18711	True	LGI3	2	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	LGR6	LGR6	HGNC:19719	True	LGR6	4	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	LIMD2	LIMD2	HGNC:28142	True	LIMD2	10	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	LIMK2	LIMK2	HGNC:6614	True	LIMK2	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	LINC00113	LINC00113	HGNC:1264	False		1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	LINC00242	LINC00242	HGNC:21249	True	LINC00242	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	LINC00632	LINC00632	HGNC:27865	False		1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	LINC00652	LINC00652	HGNC:25003	False		3	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	LINC00672	LASP1NB	HGNC:44353	False		1	unique_hgnc_alias_or_previous	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	LINC00982	PRDM16-DT	HGNC:48664	False		1	unique_hgnc_alias_or_previous	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	LINC01252	LINC01252	HGNC:27888	False		1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	LINC01741	LINC01741	HGNC:52529	False		2	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	LINC01764	UCA1-AS1	HGNC:52553	False		1	unique_hgnc_alias_or_previous	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	LINC02067	LINC02067	HGNC:52913	False		4	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	LINC02290	LINC02290	HGNC:53206	False		3	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	LINC02348	LINC02348	HGNC:53270	False		2	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	LITAF	LITAF	HGNC:16841	True	LITAF	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	LMNB2	LMNB2	HGNC:6638	True	LMNB2	16	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	LRIG1	LRIG1	HGNC:17360	True	LRIG1	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	LRIG3	LRIG3	HGNC:30991	True	LRIG3	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	LRP1	LRP1	HGNC:6692	True	LRP1	11	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	LRP12	LRP12	HGNC:31708	True	LRP12	16	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	LRP3	LRP3	HGNC:6695	True	LRP3	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	LRRN4	LRRN4	HGNC:16208	False		1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	LSM14A	LSM14A	HGNC:24489	True	LSM14A	3	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	LTA4H	LTA4H	HGNC:6710	True	LTA4H	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	LUZP2	LUZP2	HGNC:23206	True	LUZP2	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	MAFG-DT	MILIP	HGNC:43649	False		1	unique_hgnc_alias_or_previous	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	MAGEA5	MAGEA5P	HGNC:6803	False		2	unique_hgnc_alias_or_previous	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	MAK16	MAK16	HGNC:13703	True	MAK16	10	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	MALT1	MALT1	HGNC:6819	True	MALT1	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	MANCR	MANCR	HGNC:44678	False		1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	MAP1A	MAP1A	HGNC:6835	True	MAP1A	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	MAP1B	MAP1B	HGNC:6836	True	MAP1B	2	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	MAP1LC3A	MAP1LC3A	HGNC:6838	True	MAP1LC3A	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	MAP2	MAP2	HGNC:6839	True	MAP2	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	MAP3K4	MAP3K4	HGNC:6856	True	MAP3K4	3	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	MAP6	MAP6	HGNC:6868	False		1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	MAPKAPK3	MAPKAPK3	HGNC:6888	True	MAPKAPK3	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	MCL1	MCL1	HGNC:6943	True	MCL1	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	MCM9	MCM9	HGNC:21484	True	MCM9	4	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	MCRIP2	MCRIP2	HGNC:14142	True	MCRIP2	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	MDM2	MDM2	HGNC:6973	True	MDM2	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	MED28	MED28	HGNC:24628	True	MED28	38	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	MEMO1	MEMO1	HGNC:14014	True	MEMO1	24	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	MET	MET	HGNC:7029	True	MET	3	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	MGAT4A	MGAT4A	HGNC:7047	True	MGAT4A	10	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	MGAT5	MGAT5	HGNC:7049	True	MGAT5	2	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	MICALL2	MICALL2	HGNC:29672	True	MICALL2	2	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	MIF4GD	MIF4GD	HGNC:24030	True	MIF4GD	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	MINCR	MINCR	HGNC:51653	False		1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	MIR153-2	MIR153-2	HGNC:31540	False		1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	MIR500A	MIR500A	HGNC:32134	False		1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	MKX	MKX	HGNC:23729	True	MKX	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	MLEC	MLEC	HGNC:28973	True	MLEC	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	MME	MME	HGNC:7154	True	MME	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	MMP2	MMP2	HGNC:7166	True	MMP2	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	MOV10	MOV10	HGNC:7200	True	MOV10	5	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	MRE11	MRE11	HGNC:7230	True	MRE11	3	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	MRFAP1	MRFAP1	HGNC:24549	False		1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	MRPL13	MRPL13	HGNC:14278	True	MRPL13	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	MRPL41	MRPL41	HGNC:14492	True	MRPL41	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	MRPS15	MRPS15	HGNC:14504	True	MRPS15	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	MS4A1	MS4A1	HGNC:7315	True	MS4A1	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	MSI1	MSI1	HGNC:7330	True	MSI1	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	MSLN	MSLN	HGNC:7371	True	MSLN	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	MT-CO3	MT-CO3	HGNC:7422	False		1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	MT-ND6	MT-ND6	HGNC:7462	False		1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	MT2A	MT2A	HGNC:7406	True	MT2A	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	MTATP6P1	MTATP6P1	HGNC:44575	False		1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	MTFMT	MTFMT	HGNC:29666	True	MTFMT	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	MTMR9	MTMR9	HGNC:14596	True	MTMR9	2	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	MTND2P28	MTND2P28	HGNC:42129	False		4	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	MTPN	MTPN	HGNC:15667	True	MTPN	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	MTREX	MTREX	HGNC:18734	True	MTREX	4	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	MTRNR2L13	MTRNR2L13	HGNC:37170	False		1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	MUC1	MUC1	HGNC:7508	True	MUC1	10	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	MUC12	MUC12	HGNC:7510	True	MUC12	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	MVD	MVD	HGNC:7529	True	MVD	2	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	MYADM	MYADM	HGNC:7544	True	MYADM	23	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	MYBPH	MYBPH	HGNC:7552	True	MYBPH	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	MYBPHL	MYBPHL	HGNC:30434	True	MYBPHL	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	MYLK2	MYLK2	HGNC:16243	True	MYLK2	12	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	MYO10	MYO10	HGNC:7593	True	MYO10	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	MYPN	MYPN	HGNC:23246	True	MYPN	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	MYRF	MYRF	HGNC:1181	True	MYRF	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	NAGS	NAGS	HGNC:17996	True	NAGS	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	NAPRT	NAPRT	HGNC:30450	False		1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	NCBP2-AS2	NCBP2AS2	HGNC:25121	False		2	unique_hgnc_alias_or_previous	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	NCKAP5	NCKAP5	HGNC:29847	True	NCKAP5	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	NCOA1	NCOA1	HGNC:7668	True	NCOA1	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	NCS1	NCS1	HGNC:3953	True	NCS1	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	NDN	NDN	HGNC:7675	True	NDN	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	NEAT1	NEAT1	HGNC:30815	True	NEAT1	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	NEDD9	NEDD9	HGNC:7733	True	NEDD9	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	NEFL	NEFL	HGNC:7739	True	NEFL	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	NEIL3	NEIL3	HGNC:24573	True	NEIL3	2	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	NEK7	NEK7	HGNC:13386	True	NEK7	2	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	NETO2	NETO2	HGNC:14644	True	NETO2	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	NGF	NGF	HGNC:7808	True	NGF	3	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	NKIRAS1	NKIRAS1	HGNC:17899	True	NKIRAS1	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	NMNAT2	NMNAT2	HGNC:16789	True	NMNAT2	8	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	NMU	NMU	HGNC:7859	True	NMU	3	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	NODAL	NODAL	HGNC:7865	True	NODAL	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	NOL11	NOL11	HGNC:24557	True	NOL11	15	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	NOL6	NOL6	HGNC:19910	True	NOL6	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	NOS2	NOS2	HGNC:7873	True	NOS2	2	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	NOV			False		1	ambiguous_hgnc	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	NPAS2	NPAS2	HGNC:7895	True	NPAS2	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	NPAS4	NPAS4	HGNC:18983	True	NPAS4	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	NPR3	NPR3	HGNC:7945	True	NPR3	2	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	NR2F1	NR2F1	HGNC:7975	True	NR2F1	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	NRGN	NRGN	HGNC:8000	True	NRGN	7	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	NRP1	NRP1	HGNC:8004	True	NRP1	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	NSMCE1	NSMCE1	HGNC:29897	True	NSMCE1	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	NSMCE2	NSMCE2	HGNC:26513	True	NSMCE2	2	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	NT5DC1	NT5DC1	HGNC:21556	True	NT5DC1	3	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	NUDT16L1	NUDT16L1	HGNC:28154	True	NUDT16L1	2	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	NUDT4	NUDT4	HGNC:8051	True	NUDT4	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	NUF2	NUF2	HGNC:14621	True	NUF2	4	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	NUP62	NUP62	HGNC:8066	True	NUP62	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	NXPE3	NXPE3	HGNC:28238	True	NXPE3	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	OAS3	OAS3	HGNC:8088	True	OAS3	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	OCIAD2	OCIAD2	HGNC:28685	True	OCIAD2	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	OLFML2A	OLFML2A	HGNC:27270	True	OLFML2A	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	OR9A4	OR9A4	HGNC:15095	False		1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	ORC4	ORC4	HGNC:8490	True	ORC4	2	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	OSBPL10	OSBPL10	HGNC:16395	True	OSBPL10	27	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	OSTC	OSTC	HGNC:24448	True	OSTC	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	OTUB1	OTUB1	HGNC:23077	True	OTUB1	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	OTUB2	OTUB2	HGNC:20351	True	OTUB2	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	P2RX6	P2RX6	HGNC:8538	True	P2RX6	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	PA2G4P4	PA2G4P4	HGNC:32217	False		1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	PAK1	PAK1	HGNC:8590	True	PAK1	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	PAQR5	PAQR5	HGNC:29645	True	PAQR5	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	PARM1	PARM1	HGNC:24536	True	PARM1	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	PARP14	PARP14	HGNC:29232	True	PARP14	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	PAX5	PAX5	HGNC:8619	True	PAX5	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	PBX1	PBX1	HGNC:8632	True	PBX1	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	PBXIP1	PBXIP1	HGNC:21199	True	PBXIP1	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	PCDH17	PCDH17	HGNC:14267	True	PCDH17	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	PCDHB17P	PCDHB17P	HGNC:14547	False		6	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	PCDHB5	PCDHB5	HGNC:8690	True	PCDHB5	2	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	PDGFA	PDGFA	HGNC:8799	True	PDGFA	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	PDGFB	PDGFB	HGNC:8800	True	PDGFB	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	PDGFC	PDGFC	HGNC:8801	True	PDGFC	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	PDGFRB	PDGFRB	HGNC:8804	True	PDGFRB	3	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	PDIA4	PDIA4	HGNC:30167	True	PDIA4	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	PDLIM1	PDLIM1	HGNC:2067	True	PDLIM1	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	PDXK	PDXK	HGNC:8819	True	PDXK	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	PELI2	PELI2	HGNC:8828	True	PELI2	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	PEPD	PEPD	HGNC:8840	True	PEPD	26	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	PEX11G	PEX11G	HGNC:20208	False		2	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	PFDN2	PFDN2	HGNC:8867	True	PFDN2	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	PFKFB3	PFKFB3	HGNC:8874	True	PFKFB3	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	PGAM5	PGAM5	HGNC:28763	True	PGAM5	4	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	PGRMC1	PGRMC1	HGNC:16090	True	PGRMC1	6	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	PHC1	PHC1	HGNC:3182	True	PHC1	2	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	PHF10	PHF10	HGNC:18250	True	PHF10	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	PHF13	PHF13	HGNC:22983	True	PHF13	6	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	PHLPP2	PHLPP2	HGNC:29149	True	PHLPP2	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	PHOSPHO2	PHOSPHO2	HGNC:28316	True	PHOSPHO2	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	PHOX2A	PHOX2A	HGNC:691	True	PHOX2A	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	PI16	PI16	HGNC:21245	True	PI16	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	PI4KA	PI4KA	HGNC:8983	True	PI4KA	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	PIGA	PIGA	HGNC:8957	True	PIGA	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	PIGO	PIGO	HGNC:23215	True	PIGO	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	PIPOX	PIPOX	HGNC:17804	True	PIPOX	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	PKM	PKM	HGNC:9021	True	PKM	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	PLAC4	PLAC4	HGNC:14616	True	PLAC4	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	PLAT	PLAT	HGNC:9051	True	PLAT	3	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	PLAU	PLAU	HGNC:9052	True	PLAU	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	PLBD1-AS1	PLBD1-AS1	HGNC:51143	False		1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	PLBD2	PLBD2	HGNC:27283	True	PLBD2	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	PLEKHG6	PLEKHG6	HGNC:25562	True	PLEKHG6	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	PLEKHN1	PLEKHN1	HGNC:25284	False		8	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	PLIN2	PLIN2	HGNC:248	True	PLIN2	6	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	PLPPR4	PLPPR4	HGNC:23496	True	PLPPR4	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	PLXNB2	PLXNB2	HGNC:9104	True	PLXNB2	3	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	PMAIP1	PMAIP1	HGNC:9108	True	PMAIP1	4	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	PMS1	PMS1	HGNC:9121	True	PMS1	27	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	PNMA5	PNMA5	HGNC:18743	False		2	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	PODN	PODN	HGNC:23174	False		2	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	PPARGC1A	PPARGC1A	HGNC:9237	True	PPARGC1A	2	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	PPM1L	PPM1L	HGNC:16381	True	PPM1L	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	PPP1R14C	PPP1R14C	HGNC:14952	True	PPP1R14C	5	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	PPP1R15A	PPP1R15A	HGNC:14375	True	PPP1R15A	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	PPP1R2	PPP1R2	HGNC:9288	True	PPP1R2	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	PPP1R3G	PPP1R3G	HGNC:14945	False		1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	PPP2R2D	PPP2R2D	HGNC:23732	True	PPP2R2D	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	PPP2R3B	PPP2R3B	HGNC:13417	True	PPP2R3B	21	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	PPT1	PPT1	HGNC:9325	True	PPT1	2	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	PRAG1	PRAG1	HGNC:25438	True	PRAG1	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	PRDM11	PRDM11	HGNC:13996	True	PRDM11	6	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	PRKAB1	PRKAB1	HGNC:9378	True	PRKAB1	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	PRPF4B	PRP4K	HGNC:17346	False	PRP4K	5	unique_hgnc_alias_or_previous	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	PRR14L	PRR14L	HGNC:28738	True	PRR14L	2	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	PRR18	PRR18	HGNC:28574	False		2	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	PRRC2B	PRRC2B	HGNC:28121	True	PRRC2B	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	PRRG3	PRRG3	HGNC:30798	False		1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	PRRG4	PRRG4	HGNC:30799	True	PRRG4	3	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	PRSS3	PRSS3	HGNC:9486	True	PRSS3	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	PSKH1	PSKH1	HGNC:9529	True	PSKH1	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	PSMD2	PSMD2	HGNC:9559	True	PSMD2	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	PSMD4	PSMD4	HGNC:9561	True	PSMD4	3	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	PTHLH	PTHLH	HGNC:9607	True	PTHLH	18	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	PTPN9	PTPN9	HGNC:9661	True	PTPN9	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	PTPRH	PTPRH	HGNC:9672	True	PTPRH	21	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	PTPRM	PTPRM	HGNC:9675	True	PTPRM	3	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	PTPRN2	PTPRN2	HGNC:9677	True	PTPRN2	2	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	PTS	PTS	HGNC:9689	True	PTS	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	PURG	PURG	HGNC:17930	True	PURG	12	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	PUS3	PUS3	HGNC:25461	True	PUS3	4	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	PYGB	PYGB	HGNC:9723	True	PYGB	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	PYHIN1	PYHIN1	HGNC:28894	True	PYHIN1	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	PZP	PZP	HGNC:9750	True	PZP	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	QRFPR	QRFPR	HGNC:15565	True	QRFPR	4	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	QTRT1	QTRT1	HGNC:23797	True	QTRT1	2	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	RAB29	RAB29	HGNC:9789	True	RAB29	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	RAB32	RAB32	HGNC:9772	True	RAB32	2	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	RAB3B	RAB3B	HGNC:9778	True	RAB3B	13	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	RAET1G	RAET1G	HGNC:16795	True	RAET1G	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	RAF1	RAF1	HGNC:9829	True	RAF1	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	RAMP1	RAMP1	HGNC:9843	True	RAMP1	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	RAN	RAN	HGNC:9846	True	RAN	7	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	RAP2B	RAP2B	HGNC:9862	True	RAP2B	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	RAPGEF5	RAPGEF5	HGNC:16862	True	RAPGEF5	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	RASL10B	RASL10B	HGNC:30295	False		1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	RASSF9	RASSF9	HGNC:15739	True	RASSF9	3	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	RB1	RB1	HGNC:9884	True	RB1	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	RBM24	RBM24	HGNC:21539	True	RBM24	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	RBM27	RBM27	HGNC:29243	True	RBM27	2	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	RBM4B	RBM4B	HGNC:28842	True	RBM4B	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	RCC1L	RCC1L	HGNC:14948	True	RCC1L	5	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	RCC2	RCC2	HGNC:30297	True	RCC2	2	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	RCN3	RCN3	HGNC:21145	True	RCN3	7	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	RDH11	RDH11	HGNC:17964	True	RDH11	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	RETREG1	RETREG1	HGNC:25964	True	RETREG1	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	RETREG3	RETREG3	HGNC:27258	True	RETREG3	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	RF00560			False		1	no_hgnc_match	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	RFK	RFK	HGNC:30324	False		1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	RFX3	RFX3	HGNC:9984	True	RFX3	23	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	RFX4	RFX4	HGNC:9985	True	RFX4	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	RGS1	RGS1	HGNC:9991	True	RGS1	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	RGS2	RGS2	HGNC:9998	True	RGS2	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	RHOB	RHOB	HGNC:668	True	RHOB	9	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	RHOBTB1	RHOBTB1	HGNC:18738	True	RHOBTB1	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	RIOK2	RIOK2	HGNC:18999	True	RIOK2	6	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	RIOX2	RIOX2	HGNC:19441	True	RIOX2	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	RLBP1	RLBP1	HGNC:10024	True	RLBP1	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	RN7SL160P	RN7SL160P	HGNC:46176	False		1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	RN7SL2	RN7SL2	HGNC:23134	False		2	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	RNASET2	RNASET2	HGNC:21686	True	RNASET2	2	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	RNF135	RNF135	HGNC:21158	True	RNF135	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	RNF145	RNF145	HGNC:20853	True	RNF145	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	RNF181	RNF181	HGNC:28037	True	RNF181	7	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	RNF34	RNF34	HGNC:17297	True	RNF34	4	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	RNF43	RNF43	HGNC:18505	True	RNF43	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	RNH1	RNH1	HGNC:10074	True	RNH1	10	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	RNU6-223P	RNU6-223P	HGNC:47186	False		2	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	RPA2P3	RPA2P3	HGNC:45118	False		2	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	RPL12P4	RPL12P4	HGNC:16587	False		26	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	RPL23AP2	RPL23AP2	HGNC:10319	False		5	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	RPL23AP49	RPL23AP49	HGNC:35689	False		15	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	RPL34	RPL34	HGNC:10340	True	RPL34	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	RPL36	RPL36	HGNC:13631	True	RPL36	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	RPL4P4	RPL4P4	HGNC:36179	False		1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	RPL7P61	RPL7P61	HGNC:49217	False		1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	RPS12	RPS12	HGNC:10385	True	RPS12	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	RPS13	RPS13	HGNC:10386	True	RPS13	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	RPS2	RPS2	HGNC:10404	True	RPS2	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	RPS26	RPS26	HGNC:10414	True	RPS26	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	RPS26P39	RPS26P39	HGNC:36958	False		5	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	RPTOR	RPTOR	HGNC:30287	True	RPTOR	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	RRN3P1	RRN3P1	HGNC:30548	False		1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	RRP12	RRP12	HGNC:29100	True	RRP12	10	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	RTF2	RTF2	HGNC:15890	True	RTF2	2	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	RUVBL1	RUVBL1	HGNC:10474	True	RUVBL1	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	S100A8	S100A8	HGNC:10498	True	S100A8	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	S100A9	S100A9	HGNC:10499	True	S100A9	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	SAMD4A	SAMD4A	HGNC:23023	True	SAMD4A	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	SAMD5	SAMD5	HGNC:21180	True	SAMD5	2	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	SAMD9L	SAMD9L	HGNC:1349	True	SAMD9L	5	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	SAR1A	SAR1A	HGNC:10534	True	SAR1A	2	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	SARM1	SARM1	HGNC:17074	True	SARM1	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	SCAF11	SCAF11	HGNC:10784	True	SCAF11	3	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	SCARNA9	SCARNA9	HGNC:32566	False		1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	SCD5	SCD5	HGNC:21088	True	SCD5	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	SCMH1	SCMH1	HGNC:19003	True	SCMH1	3	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	SCML2	SCML2	HGNC:10581	True	SCML2	9	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	SCN8A	SCN8A	HGNC:10596	True	SCN8A	8	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	SEC14L5	SEC14L5	HGNC:29032	True	SEC14L5	2	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	SEC22C	SEC22C	HGNC:16828	True	SEC22C	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	SEC23B	SEC23B	HGNC:10702	True	SEC23B	8	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	SEMA6D	SEMA6D	HGNC:16770	True	SEMA6D	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	SEMA7A	SEMA7A	HGNC:10741	True	SEMA7A	29	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	SERINC2	SERINC2	HGNC:23231	True	SERINC2	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	SERPINB8	SERPINB8	HGNC:8952	True	SERPINB8	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	SERPINE1	SERPINE1	HGNC:8583	True	SERPINE1	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	SERPINE2	SERPINE2	HGNC:8951	True	SERPINE2	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	SESN2	SESN2	HGNC:20746	True	SESN2	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	SFMBT2	SFMBT2	HGNC:20256	True	SFMBT2	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	SFXN1	SFXN1	HGNC:16085	True	SFXN1	2	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	SH3RF3	SH3RF3	HGNC:24699	True	SH3RF3	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	SHANK2	SHANK2	HGNC:14295	True	SHANK2	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	SHANK3	SHANK3	HGNC:14294	True	SHANK3	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	SHC3	SHC3	HGNC:18181	True	SHC3	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	SIGLEC15	SIGLEC15	HGNC:27596	True	SIGLEC15	2	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	SLA2	SLA2	HGNC:17329	True	SLA2	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	SLC16A2	SLC16A2	HGNC:10923	True	SLC16A2	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	SLC1A3	SLC1A3	HGNC:10941	True	SLC1A3	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	SLC1A4	SLC1A4	HGNC:10942	True	SLC1A4	4	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	SLC20A1	SLC20A1	HGNC:10946	True	SLC20A1	32	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	SLC26A8	SLC26A8	HGNC:14468	True	SLC26A8	26	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	SLC26A9	SLC26A9	HGNC:14469	True	SLC26A9	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	SLC35E2B	SLC35E2B	HGNC:33941	True	SLC35E2B	3	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	SLC36A1	SLC36A1	HGNC:18761	True	SLC36A1	2	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	SLC38A2	SLC38A2	HGNC:13448	True	SLC38A2	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	SLC39A14	SLC39A14	HGNC:20858	True	SLC39A14	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	SLC39A4	SLC39A4	HGNC:17129	True	SLC39A4	3	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	SLC5A3	SLC5A3	HGNC:11038	True	SLC5A3	5	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	SLC6A14	SLC6A14	HGNC:11047	True	SLC6A14	2	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	SLC6A6	SLC6A6	HGNC:11052	True	SLC6A6	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	SLC7A2	SLC7A2	HGNC:11060	True	SLC7A2	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	SLC7A8	SLC7A8	HGNC:11066	True	SLC7A8	2	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	SLITRK3	SLITRK3	HGNC:23501	True	SLITRK3	3	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	SLN	SLN	HGNC:11089	True	SLN	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	SMAD1	SMAD1	HGNC:6767	True	SMAD1	2	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	SMAD3	SMAD3	HGNC:6769	True	SMAD3	2	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	SMARCA4	SMARCA4	HGNC:11100	True	SMARCA4	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	SMC3	SMC3	HGNC:2468	True	SMC3	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	SMCP	SMCP	HGNC:6962	False		2	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	SMG7	SMG7	HGNC:16792	True	SMG7	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	SMKR1	SMKR1	HGNC:43561	False		3	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	SMPDL3A	SMPDL3A	HGNC:17389	True	SMPDL3A	3	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	SNAP23	SNAP23	HGNC:11131	True	SNAP23	22	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	SNCG	SNCG	HGNC:11141	True	SNCG	8	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	SNHG12	SNHG12	HGNC:30062	True	SNHG12	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	SNORD66	SNORD66	HGNC:32727	False		2	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	SNRPG	SNRPG	HGNC:11163	True	SNRPG	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	SNX12	SNX12	HGNC:14976	True	SNX12	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	SNX21	SNX21	HGNC:16154	False		1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	SOAT1	SOAT1	HGNC:11177	True	SOAT1	2	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	SOCS6	SOCS6	HGNC:16833	True	SOCS6	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	SORT1	SORT1	HGNC:11186	True	SORT1	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	SP8	SP8	HGNC:19196	True	SP8	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	SPANXC	SPANXC	HGNC:14331	False		1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	SPATC1L	SPATC1L	HGNC:1298	True	SPATC1L	2	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	SPTB	SPTB	HGNC:11274	True	SPTB	5	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	SPTBN5	SPTBN5	HGNC:15680	False		4	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	SSH3	SSH3	HGNC:30581	True	SSH3	5	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	STARD10	STARD10	HGNC:10666	True	STARD10	12	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	STARD4-AS1	STARD4-AS1	HGNC:44117	False		1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	STC1	STC1	HGNC:11373	True	STC1	2	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	STEAP2	STEAP2	HGNC:17885	True	STEAP2	4	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	STIP1	STIP1	HGNC:11387	True	STIP1	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	STK40	STK40	HGNC:21373	True	STK40	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	STRA6	STRA6	HGNC:30650	True	STRA6	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	STYXL1	STYXL1	HGNC:18165	True	STYXL1	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	SULF1	SULF1	HGNC:20391	True	SULF1	13	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	SUMF1	SUMF1	HGNC:20376	True	SUMF1	2	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	SYDE1	SYDE1	HGNC:25824	True	SYDE1	3	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	SYDE2	SYDE2	HGNC:25841	True	SYDE2	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	SYNJ1	SYNJ1	HGNC:11503	True	SYNJ1	6	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	SYT14	SYT14	HGNC:23143	True	SYT14	5	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	SYT17	SYT17	HGNC:24119	False		1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	SYT2	SYT2	HGNC:11510	True	SYT2	26	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	TAB3	TAB3	HGNC:30681	True	TAB3	6	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	TACC3	TACC3	HGNC:11524	True	TACC3	9	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	TADA3	TADA3	HGNC:19422	True	TADA3	4	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	TAF7	TAF7	HGNC:11541	True	TAF7	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	TBILA	TBILA	HGNC:53943	False		2	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	TBKBP1	TBKBP1	HGNC:30140	True	TBKBP1	5	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	TBX2	TBX2	HGNC:11597	True	TBX2	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	TCAM1P	TCAM1P	HGNC:30707	False		1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	TCEA2	TCEA2	HGNC:11614	True	TCEA2	4	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	TCOF1	TCOF1	HGNC:11654	True	TCOF1	12	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	TENM3	TENM3	HGNC:29944	True	TENM3	16	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	TFDP2	TFDP2	HGNC:11751	True	TFDP2	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	TFRC	TFRC	HGNC:11763	True	TFRC	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	TGFB2	TGFB2	HGNC:11768	True	TGFB2	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	TGFBR2	TGFBR2	HGNC:11773	True	TGFBR2	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	THAP2	THAP2	HGNC:20854	True	THAP2	2	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	THAP5	THAP5	HGNC:23188	True	THAP5	7	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	THSD7A	THSD7A	HGNC:22207	True	THSD7A	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	THUMPD3	THUMPD3	HGNC:24493	False		1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	TICRR	TICRR	HGNC:28704	True	TICRR	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	TIMP3	TIMP3	HGNC:11822	True	TIMP3	2	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	TIMP4	TIMP4	HGNC:11823	True	TIMP4	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	TK1	TK1	HGNC:11830	True	TK1	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	TLN2	TLN2	HGNC:15447	True	TLN2	10	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	TM9SF2	TM9SF2	HGNC:11865	True	TM9SF2	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	TMEM159	LDAF1	HGNC:30136	False	LDAF1	6	unique_hgnc_alias_or_previous	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	TMEM187	TMEM187	HGNC:13705	True	TMEM187	4	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	TMEM217	TMEM217	HGNC:21238	True	TMEM217	26	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	TMEM218	TMEM218	HGNC:27344	False		1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	TMEM40	TMEM40	HGNC:25620	True	TMEM40	3	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	TMEM56-RWDD3	TLCD4-RWDD3	HGNC:49388	False		28	unique_hgnc_alias_or_previous	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	TMEM63B	TMEM63B	HGNC:17735	True	TMEM63B	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	TMOD2	TMOD2	HGNC:11872	True	TMOD2	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	TMPRSS13	TMPRSS13	HGNC:29808	True	TMPRSS13	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	TMTC3	TMTC3	HGNC:26899	True	TMTC3	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	TMTC4	TMTC4	HGNC:25904	True	TMTC4	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	TNFRSF1A	TNFRSF1A	HGNC:11916	True	TNFRSF1A	2	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	TNNT2	TNNT2	HGNC:11949	True	TNNT2	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	TOMM40L	TOMM40L	HGNC:25756	True	TOMM40L	6	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	TOMM7	TOMM7	HGNC:21648	True	TOMM7	2	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	TOR2A	TOR2A	HGNC:11996	True	TOR2A	33	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	TPM4	TPM4	HGNC:12013	True	TPM4	2	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	TPRA1	TPRA1	HGNC:30413	True	TPRA1	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	TPRG1L	TPRG1L	HGNC:27007	True	TPRG1L	2	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	TRBV23-1	TRBV23-1	HGNC:12201	False		1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	TRIM33	TRIM33	HGNC:16290	True	TRIM33	21	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	TRIM38	TRIM38	HGNC:10059	True	TRIM38	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	TRIM8	TRIM8	HGNC:15579	True	TRIM8	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	TRIO	TRIO	HGNC:12303	True	TRIO	5	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	TSC22D1	TSC22D1	HGNC:16826	True	TSC22D1	2	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	TSC22D2	TSC22D2	HGNC:29095	True	TSC22D2	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	TSC22D3	TSC22D3	HGNC:3051	True	TSC22D3	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	TSHZ2	TSHZ2	HGNC:13010	True	TSHZ2	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	TSNAX	TSNAX	HGNC:12380	True	TSNAX	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	TSPAN3	TSPAN3	HGNC:17752	True	TSPAN3	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	TSPAN8	TSPAN8	HGNC:11855	True	TSPAN8	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	TSPEAR-AS1	TSPEAR-AS1	HGNC:1271	False		1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	TSPYL4	TSPYL4	HGNC:21559	True	TSPYL4	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	TTLL6	TTLL6	HGNC:26664	False		2	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	TUBA1A	TUBA1A	HGNC:20766	True	TUBA1A	2	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	TUBA4A	TUBA4A	HGNC:12407	True	TUBA4A	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	TUBB	TUBB	HGNC:20778	True	TUBB	11	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	TUSC2	TUSC2	HGNC:17034	True	TUSC2	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	TXLNGY	TXLNGY	HGNC:18473	False		1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	TYK2	TYK2	HGNC:12440	True	TYK2	7	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	UBALD2	UBALD2	HGNC:28438	True	UBALD2	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	UBAP2L	UBAP2L	HGNC:29877	True	UBAP2L	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	UBASH3B	UBASH3B	HGNC:29884	True	UBASH3B	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	UBE2G1	UBE2G1	HGNC:12482	True	UBE2G1	5	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	UBE2Q2P12	UBE2Q2P12	HGNC:49523	False		1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	UBE2V1	UBE2V1	HGNC:12494	True	UBE2V1	2	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	UBE2V2	UBE2V2	HGNC:12495	True	UBE2V2	4	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	UBR2	UBR2	HGNC:21289	True	UBR2	5	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	UBR4	UBR4	HGNC:30313	True	UBR4	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	UCHL1	UCHL1	HGNC:12513	True	UCHL1	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	ULBP3	ULBP3	HGNC:14895	True	ULBP3	2	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	UNC5C	UNC5C	HGNC:12569	True	UNC5C	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	UQCRQ	UQCRQ	HGNC:29594	True	UQCRQ	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	USH1G	USH1G	HGNC:16356	True	USH1G	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	USP6	USP6	HGNC:12629	True	USP6	2	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	VAPA	VAPA	HGNC:12648	True	VAPA	11	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	VARS2	VARS2	HGNC:21642	True	VARS2	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	VCAN-AS1	VCAN-AS1	HGNC:40163	False		1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	VCL	VCL	HGNC:12665	True	VCL	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	VCP	VCP	HGNC:12666	True	VCP	24	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	VEGFA	VEGFA	HGNC:12680	True	VEGFA	16	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	VGF	VGF	HGNC:12684	True	VGF	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	VIM	VIM	HGNC:12692	True	VIM	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	VN1R1	VN1R1	HGNC:13548	True	VN1R1	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	VPS41	VPS41	HGNC:12713	True	VPS41	2	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	VWA5B1	VWA5B1	HGNC:26538	True	VWA5B1	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	WASH5P	WASH5P	HGNC:33884	False		1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	WDR4	WDR4	HGNC:12756	True	WDR4	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	WEE2-AS1	WEE2-AS1	HGNC:48669	False		3	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	WLS	WLS	HGNC:30238	True	WLS	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	WNT10A	WNT10A	HGNC:13829	True	WNT10A	2	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	WNT5A	WNT5A	HGNC:12784	True	WNT5A	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	WNT9A	WNT9A	HGNC:12778	True	WNT9A	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	XIRP1	XIRP1	HGNC:14301	True	XIRP1	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	XPNPEP2	XPNPEP2	HGNC:12823	False		10	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	XPO4	XPO4	HGNC:17796	True	XPO4	2	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	XRCC6P2	XRCC6P2	HGNC:45184	False		3	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	XRN1	XRN1	HGNC:30654	True	XRN1	20	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	YPEL5	YPEL5	HGNC:18329	True	YPEL5	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	Z92544.2			False		1	no_hgnc_match	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	Z97192.2			False		1	no_hgnc_match	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	ZBED4	ZBED4	HGNC:20721	False		1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	ZBTB47	ZBTB47	HGNC:26955	True	ZBTB47	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	ZBTB7A	ZBTB7A	HGNC:18078	True	ZBTB7A	27	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	ZC3H12C	ZC3H12C	HGNC:29362	True	ZC3H12C	6	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	ZC3H4	ZC3H4	HGNC:17808	True	ZC3H4	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	ZC3H6	ZC3H6	HGNC:24762	True	ZC3H6	3	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	ZDHHC11B	ZDHHC11B	HGNC:32962	False		21	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	ZDHHC14	ZDHHC14	HGNC:20341	True	ZDHHC14	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	ZEB2-AS1	ZEB2-AS1	HGNC:37149	False		1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	ZGPAT	ZGPAT	HGNC:15948	True	ZGPAT	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	ZMYND15	ZMYND15	HGNC:20997	True	ZMYND15	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	ZNF207	ZNF207	HGNC:12998	True	ZNF207	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	ZNF234	ZNF234	HGNC:13027	True	ZNF234	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	ZNF320	ZNF320	HGNC:13842	False		1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	ZNF345	ZNF345	HGNC:16367	True	ZNF345	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	ZNF354C	ZNF354C	HGNC:16736	True	ZNF354C	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	ZNF480	ZNF480	HGNC:23305	True	ZNF480	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	ZNF512	ZNF512	HGNC:29380	True	ZNF512	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	ZNF579	ZNF579	HGNC:26646	True	ZNF579	2	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	ZNF581	ZNF581	HGNC:25017	False		1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	ZNF598	ZNF598	HGNC:28079	True	ZNF598	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	ZNF664	ZNF664	HGNC:25406	True	ZNF664	5	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	ZNF704	ZNF704	HGNC:32291	True	ZNF704	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	ZNF711	ZNF711	HGNC:13128	True	ZNF711	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	ZNF727	ZNF727	HGNC:22785	False		1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	ZNF732	ZNF732	HGNC:37138	False		2	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	ZNF768	ZNF768	HGNC:26273	True	ZNF768	1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	ZNF845	ZNF845	HGNC:25112	True	ZNF845	5	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	ZNF862	ZNF862	HGNC:34519	False		1	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+effect_gene	ZSWIM4	ZSWIM4	HGNC:25704	True	ZSWIM4	2	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+perturbation	ACTL6A	ACTL6A	HGNC:24124	True	ACTL6A	18	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+perturbation	ADAR	ADAR	HGNC:225	True	ADAR	21	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+perturbation	ALKBH3	ALKBH3	HGNC:30141	True	ALKBH3	18	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+perturbation	AMIGO2	AMIGO2	HGNC:24073	True	AMIGO2	18	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+perturbation	AR	AR	HGNC:644	True	AR	18	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+perturbation	ARID1A	ARID1A	HGNC:11110	True	ARID1A	36	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+perturbation	ARNT	ARNT	HGNC:700	True	ARNT	18	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+perturbation	ASCL2	ASCL2	HGNC:739	True	ASCL2	18	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+perturbation	ATMIN	ATMIN	HGNC:29034	True	ATMIN	18	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+perturbation	BACH2	BACH2	HGNC:14078	True	BACH2	21	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+perturbation	BATF	BATF	HGNC:958	True	BATF	18	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+perturbation	BCL6	BCL6	HGNC:1001	True	BCL6	18	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+perturbation	BMPR2	BMPR2	HGNC:1078	True	BMPR2	18	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+perturbation	BRDT	BRDT	HGNC:1105	True	BRDT	18	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+perturbation	BUD31	BUD31	HGNC:29629	True	BUD31	18	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+perturbation	C9ORF72	C9orf72	HGNC:28337	False	C9orf72	18	approved_case_only	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+perturbation	CACNA1H	CACNA1H	HGNC:1395	True	CACNA1H	18	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+perturbation	CARM1	CARM1	HGNC:23393	True	CARM1	21	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+perturbation	CBFB	CBFB	HGNC:1539	True	CBFB	21	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+perturbation	CDK7	CDK7	HGNC:1778	True	CDK7	36	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+perturbation	CDYL	CDYL	HGNC:1811	True	CDYL	18	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+perturbation	CHKA	CHKA	HGNC:1937	True	CHKA	18	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+perturbation	CTNNB1	CTNNB1	HGNC:2514	True	CTNNB1	18	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+perturbation	CYP2J2	CYP2J2	HGNC:2634	True	CYP2J2	18	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+perturbation	CYP3A5	CYP3A5	HGNC:2638	True	CYP3A5	21	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+perturbation	DDX3X	DDX3X	HGNC:2745	True	DDX3X	18	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+perturbation	DDX41	DDX41	HGNC:18674	True	DDX41	21	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+perturbation	DICER1	DICER1	HGNC:17098	True	DICER1	18	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+perturbation	DLX5	DLX5	HGNC:2918	True	DLX5	18	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+perturbation	DNER	DNER	HGNC:24456	True	DNER	18	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+perturbation	DNMT3A	DNMT3A	HGNC:2978	True	DNMT3A	18	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+perturbation	DNMT3B	DNMT3B	HGNC:2979	True	DNMT3B	21	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+perturbation	DOCK5	DOCK5	HGNC:23476	True	DOCK5	21	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+perturbation	DOT1L	DOT1L	HGNC:24948	True	DOT1L	18	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+perturbation	ECHS1	ECHS1	HGNC:3151	True	ECHS1	21	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+perturbation	EGR1	EGR1	HGNC:3238	True	EGR1	18	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+perturbation	EHF	EHF	HGNC:3246	True	EHF	18	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+perturbation	EHMT1	EHMT1	HGNC:24650	True	EHMT1	18	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+perturbation	EIF2AK4	EIF2AK4	HGNC:19687	True	EIF2AK4	18	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+perturbation	EP300	EP300	HGNC:3373	True	EP300	18	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+perturbation	ESR1	ESR1	HGNC:3467	True	ESR1	18	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+perturbation	EYA2	EYA2	HGNC:3520	True	EYA2	18	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+perturbation	FAM120A	FAM120A	HGNC:13247	True	FAM120A	21	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+perturbation	FAT1	FAT1	HGNC:3595	True	FAT1	21	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+perturbation	FER	FER	HGNC:3655	True	FER	21	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+perturbation	FES	FES	HGNC:3657	True	FES	18	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+perturbation	FLOT2	FLOT2	HGNC:3758	True	FLOT2	21	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+perturbation	FOXA2	FOXA2	HGNC:5022	True	FOXA2	18	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+perturbation	FOXC1	FOXC1	HGNC:3800	True	FOXC1	18	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+perturbation	FOXE3	FOXE3	HGNC:3808	True	FOXE3	18	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+perturbation	FOXF1	FOXF1	HGNC:3809	True	FOXF1	18	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+perturbation	FOXL2	FOXL2	HGNC:1092	True	FOXL2	18	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+perturbation	FOXM1	FOXM1	HGNC:3818	True	FOXM1	18	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+perturbation	FOXO1	FOXO1	HGNC:3819	True	FOXO1	18	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+perturbation	FTO	FTO	HGNC:24678	True	FTO	18	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+perturbation	FURIN	FURIN	HGNC:8568	True	FURIN	18	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+perturbation	GATA2	GATA2	HGNC:4171	True	GATA2	18	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+perturbation	GDF11	GDF11	HGNC:4216	True	GDF11	18	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+perturbation	GLS	GLS	HGNC:4331	True	GLS	18	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+perturbation	GRIN2B	GRIN2B	HGNC:4586	True	GRIN2B	18	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+perturbation	H3-3B	H3-3B	HGNC:4765	True	H3-3B	21	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+perturbation	HHEX	HHEX	HGNC:4901	True	HHEX	39	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+perturbation	HIRA	HIRA	HGNC:4916	True	HIRA	18	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+perturbation	HNF4A	HNF4A	HGNC:5024	True	HNF4A	36	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+perturbation	HSPA5	HSPA5	HGNC:5238	True	HSPA5	18	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+perturbation	INSR	INSR	HGNC:6091	True	INSR	18	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+perturbation	IRAK4	IRAK4	HGNC:17967	True	IRAK4	21	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+perturbation	KDM2B	KDM2B	HGNC:13610	True	KDM2B	18	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+perturbation	KDM4A	KDM4A	HGNC:22978	True	KDM4A	18	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+perturbation	KDM5A	KDM5A	HGNC:9886	True	KDM5A	18	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+perturbation	KHDRBS1	KHDRBS1	HGNC:18116	True	KHDRBS1	18	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+perturbation	KIF3A	KIF3A	HGNC:6319	True	KIF3A	36	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+perturbation	KLF4	KLF4	HGNC:6348	True	KLF4	18	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+perturbation	KLF5	KLF5	HGNC:6349	True	KLF5	21	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+perturbation	KLF6	KLF6	HGNC:2235	True	KLF6	21	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+perturbation	KMT2C	KMT2C	HGNC:13726	True	KMT2C	18	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+perturbation	KMT5A	KMT5A	HGNC:29489	True	KMT5A	18	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+perturbation	LATS1	LATS1	HGNC:6514	True	LATS1	18	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+perturbation	LDB1	LDB1	HGNC:6532	True	LDB1	18	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+perturbation	LDHA	LDHA	HGNC:6535	True	LDHA	21	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+perturbation	LMO1	LMO1	HGNC:6641	True	LMO1	18	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+perturbation	LMTK2	LMTK2	HGNC:17880	True	LMTK2	18	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+perturbation	MAFB	MAFB	HGNC:6408	True	MAFB	18	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+perturbation	MAPK6	MAPK6	HGNC:6879	True	MAPK6	18	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+perturbation	MAPK7	MAPK7	HGNC:6880	True	MAPK7	18	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+perturbation	METTL1	METTL1	HGNC:7030	True	METTL1	18	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+perturbation	METTL3	METTL3	HGNC:17563	True	METTL3	93	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+perturbation	MEX3A	MEX3A	HGNC:33482	True	MEX3A	21	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+perturbation	MIA3	MIA3	HGNC:24008	True	MIA3	18	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+perturbation	MSI1	MSI1	HGNC:7330	True	MSI1	18	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+perturbation	MYB	MYB	HGNC:7545	True	MYB	18	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+perturbation	MYC	MYC	HGNC:7553	True	MYC	18	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+perturbation	MYCN	MYCN	HGNC:7559	True	MYCN	36	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+perturbation	N6AMT1	HEMK2	HGNC:16021	False	HEMK2	18	unique_hgnc_alias_or_previous	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+perturbation	NAP1L3	NAP1L3	HGNC:7639	False		18	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+perturbation	NCOR1	NCOR1	HGNC:7672	True	NCOR1	18	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+perturbation	NELFB	NELFB	HGNC:24324	True	NELFB	18	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+perturbation	NFATC1	NFATC1	HGNC:7775	True	NFATC1	18	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+perturbation	NFE2L2	NFE2L2	HGNC:7782	True	NFE2L2	36	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+perturbation	NFKBIA	NFKBIA	HGNC:7797	True	NFKBIA	18	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+perturbation	NPM1	NPM1	HGNC:7910	True	NPM1	21	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+perturbation	NSD2	NSD2	HGNC:12766	True	NSD2	18	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+perturbation	OGG1	OGG1	HGNC:8125	True	OGG1	21	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+perturbation	OMA1	OMA1	HGNC:29661	True	OMA1	18	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+perturbation	OTX2	OTX2	HGNC:8522	True	OTX2	18	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+perturbation	OVOL1	OVOL1	HGNC:8525	True	OVOL1	18	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+perturbation	PARP1	PARP1	HGNC:270	True	PARP1	18	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+perturbation	PDIA6	PDIA6	HGNC:30168	True	PDIA6	18	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+perturbation	PIWIL1	PIWIL1	HGNC:9007	True	PIWIL1	18	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+perturbation	PMVK	PMVK	HGNC:9141	True	PMVK	18	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+perturbation	PNN	PNN	HGNC:9162	True	PNN	18	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+perturbation	POLD1	POLD1	HGNC:9175	True	POLD1	21	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+perturbation	POU2AF2	POU2AF2	HGNC:30527	False		18	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+perturbation	PPARG	PPARG	HGNC:9236	True	PPARG	18	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+perturbation	PRKAA1	PRKAA1	HGNC:9376	True	PRKAA1	18	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+perturbation	PRMT5	PRMT5	HGNC:10894	True	PRMT5	18	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+perturbation	RAB7A	RAB7A	HGNC:9788	True	RAB7A	18	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+perturbation	RAD21	RAD21	HGNC:9811	True	RAD21	18	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+perturbation	RPTOR	RPTOR	HGNC:30287	True	RPTOR	18	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+perturbation	RREB1	RREB1	HGNC:10449	True	RREB1	21	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+perturbation	RRM2	RRM2	HGNC:10452	True	RRM2	18	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+perturbation	RUNX3	RUNX3	HGNC:10473	True	RUNX3	18	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+perturbation	RUVBL1	RUVBL1	HGNC:10474	True	RUVBL1	18	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+perturbation	SCD	SCD	HGNC:10571	True	SCD	18	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+perturbation	SEPTIN2	SEPTIN2	HGNC:7729	True	SEPTIN2	18	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+perturbation	SETDB1	SETDB1	HGNC:10761	True	SETDB1	18	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+perturbation	SETX	SETX	HGNC:445	True	SETX	21	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+perturbation	SF3B1	SF3B1	HGNC:10768	True	SF3B1	18	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+perturbation	SIRT1	SIRT1	HGNC:14929	True	SIRT1	18	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+perturbation	SLC4A11	SLC4A11	HGNC:16438	True	SLC4A11	18	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+perturbation	SMAD3	SMAD3	HGNC:6769	True	SMAD3	39	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+perturbation	SMARCA4	SMARCA4	HGNC:11100	True	SMARCA4	18	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+perturbation	SMYD3	SMYD3	HGNC:15513	True	SMYD3	18	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+perturbation	SOX15	SOX15	HGNC:11196	True	SOX15	18	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+perturbation	SOX9	SOX9	HGNC:11204	True	SOX9	18	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+perturbation	SP6	SP6	HGNC:14530	True	SP6	18	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+perturbation	SREBF1	SREBF1	HGNC:11289	True	SREBF1	36	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+perturbation	SRMS	SRMS	HGNC:11298	True	SRMS	18	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+perturbation	SRRM3	SRRM3	HGNC:26729	True	SRRM3	18	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+perturbation	SRSF6	SRSF6	HGNC:10788	True	SRSF6	18	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+perturbation	STAT2	STAT2	HGNC:11363	True	STAT2	18	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+perturbation	STAT3	STAT3	HGNC:11364	True	STAT3	18	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+perturbation	SUPT6H	SUPT6H	HGNC:11470	True	SUPT6H	18	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+perturbation	TAF1	TAF1	HGNC:11535	True	TAF1	18	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+perturbation	TAFAZZIN	TAFAZZIN	HGNC:11577	True	TAFAZZIN	18	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+perturbation	TEK	TEK	HGNC:11724	True	TEK	18	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+perturbation	TET2	TET2	HGNC:25941	True	TET2	18	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+perturbation	TFAP4	TFAP4	HGNC:11745	True	TFAP4	18	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+perturbation	TP53	TP53	HGNC:11998	True	TP53	18	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+perturbation	TRAF3	TRAF3	HGNC:12033	True	TRAF3	18	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+perturbation	TRIM21	TRIM21	HGNC:11312	True	TRIM21	18	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+perturbation	TRIM25	TRIM25	HGNC:12932	True	TRIM25	18	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+perturbation	TSG101	TSG101	HGNC:15971	True	TSG101	18	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+perturbation	TSPO	TSPO	HGNC:1158	True	TSPO	18	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+perturbation	TTBK2	TTBK2	HGNC:19141	True	TTBK2	18	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+perturbation	U2AF1	U2AF1	HGNC:12453	True	U2AF1	18	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+perturbation	UCHL1	UCHL1	HGNC:12513	True	UCHL1	18	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+perturbation	USP36	USP36	HGNC:20062	True	USP36	18	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+perturbation	XRN1	XRN1	HGNC:30654	True	XRN1	18	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+perturbation	YAP1	YAP1	HGNC:16262	True	YAP1	99	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+perturbation	YTHDF2	YTHDF2	HGNC:31675	True	YTHDF2	18	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+perturbation	ZEB1	ZEB1	HGNC:11642	True	ZEB1	18	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+perturbation	ZFP36	ZFP36	HGNC:12862	True	ZFP36	21	approved_exact	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt

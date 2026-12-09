@@ -1,0 +1,92 @@
+[
+  {
+    "path": ".downloads/des9525-source/wgEncodeGencodeAttrsV34.txt.gz",
+    "sha256": "b12d327d9d82a5ab52eebabbc1a4a92f4c7b0a9d07a88f451fb09c1cfbe91024",
+    "bytes": 5376534
+  },
+  {
+    "path": "outputs/omnipath_coverage_error/candidate_paths_offline.jsonl.gz",
+    "sha256": "4c93f26d64659bec128389749b032f0333cf2f9f19cb281b8d36fe7190e7bc51",
+    "bytes": 370821
+  },
+  {
+    "path": ".downloads/graph_refinement/collectri2_tsv_gz",
+    "sha256": "20f0c031c6a4be9a8f173a62b2a6b8787d2e640f49e766292e4f3f1703c8fb76",
+    "bytes": 7474302
+  },
+  {
+    "path": ".downloads/graph_refinement/human_core_lncRNA_Target.txt",
+    "sha256": "c7fc408dbe091ad151ca267d37786d6ba61af51d766232689dc28df25e0972cb",
+    "bytes": 4673051
+  },
+  {
+    "path": ".downloads/graph_refinement/human_core_Regulator_Gene.txt",
+    "sha256": "f2cdc447b765de312ea8ecf9b7558e428b6736e56da40d0efa929f6b888dc08b",
+    "bytes": 35717597
+  },
+  {
+    "path": ".downloads/graph_refinement/human_core_Regulator_lncRNA.txt",
+    "sha256": "24ee2c4f85375845987f0232a6ebe830ef6eee5abcd2405d746689ed87c0933b",
+    "bytes": 354176
+  },
+  {
+    "path": ".downloads/graph_refinement/human_core_TF_Target.txt",
+    "sha256": "430a91e0e01c2fbf1ea116df9cd45b484252c5739452b58f13e0772254e3a0db",
+    "bytes": 7662208
+  },
+  {
+    "path": ".downloads/graph_refinement/lnc_low_xlsx",
+    "sha256": "1a909d35678921f36787fc5f29574bb7a7d3c3286330ad487e62767fbc4f5d8f",
+    "bytes": 855991
+  },
+  {
+    "path": ".downloads/graph_refinement/reg_lncRNA_Target.7z",
+    "sha256": "5ef99670f8fbe0e90084b43f2c8683ab9e83b021fe3198f9f013f5de8bc249b7",
+    "bytes": 277418
+  },
+  {
+    "path": ".downloads/graph_refinement/reg_Regulator_Gene.7z",
+    "sha256": "a746a8470653967e2156abd8c579230ae102175fd3047f09b2361e3e6d98280e",
+    "bytes": 2479039
+  },
+  {
+    "path": ".downloads/graph_refinement/reg_Regulator_lncRNA.7z",
+    "sha256": "d3cb9b736676b4289e03b98da7cdf84828ecdd2522a5776ccee84176a45f0c08",
+    "bytes": 29966
+  },
+  {
+    "path": ".downloads/graph_refinement/reg_TF_Target.7z",
+    "sha256": "e6c7b1e119811e6fbc2f61874478395cd1ad6b632633d1a370ae213676ed9eaf",
+    "bytes": 890726
+  },
+  {
+    "path": ".downloads/graph_expansion/omni_archive.tsv.xz",
+    "sha256": "cbacbd68725e1b99114d3c8dd090a7677e0703d6fb9db6a3315a1fbf2eede332",
+    "bytes": 72430096
+  },
+  {
+    "path": ".downloads/graph_expansion/omni_resources.json",
+    "sha256": "4064ee6eca41f1f2acb1fd40cc82eacc157f2f8b274f7cf7f60f0443a3427672",
+    "bytes": 81056
+  },
+  {
+    "path": ".downloads/graph_expansion/trrust.tsv",
+    "sha256": "9b909319ccc8e36588b5a1bd3640e0dfba03936c6fc154cc4304d742bec11bed",
+    "bytes": 297659
+  },
+  {
+    "path": ".downloads/graph_expansion/signor.tsv",
+    "sha256": "eb31083c67143d990b43de6aa34d6d37db03f4db279919ae4689470898947930",
+    "bytes": 21696303
+  },
+  {
+    "path": ".downloads/graph_expansion/pc14_detailed.tsv.gz",
+    "sha256": "065707de92e189376f9ba72b850a4e2b4662ba95beda1f777b69ee7f9ca908a5",
+    "bytes": 115608500
+  },
+  {
+    "path": ".downloads/graph_expansion/mirtarbase_reporter.csv",
+    "sha256": "c6a712f717a613ca5b0e9d7fc23af9782e80ba7bd77d9dadc3eafde1fefa815c",
+    "bytes": 1717294
+  }
+]

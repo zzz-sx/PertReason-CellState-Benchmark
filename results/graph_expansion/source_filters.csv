@@ -1,0 +1,41 @@
+﻿source,check,count
+Pathway Commons,evidence_rows_accepted,8019
+Pathway Commons,explicit_control_rows,154032
+SIGNOR,evidence_rows_accepted,19931
+SIGNOR,raw_human_rows,33731
+TRRUST,evidence_rows_accepted,9336
+TRRUST,excluded_literature_mismatch,1
+TRRUST,raw_human_rows,9396
+collectri,evidence_rows_accepted,47351
+collectri,no_direct_primary_resource_pmid,77981
+collectri,raw_human_rows,64979
+collectri,sign_not_directly_supported,26332
+dorothea,evidence_rows_accepted,1925
+dorothea,no_direct_primary_resource_pmid,600898
+dorothea,raw_human_rows,278823
+kinaseextra,no_direct_primary_resource_pmid,75305
+kinaseextra,raw_human_rows,25924
+ligrecextra,no_direct_primary_resource_pmid,18111
+ligrecextra,raw_human_rows,6687
+lncrna_mrna,no_functional_rna_assay,195
+lncrna_mrna,raw_human_rows,233
+miRTarBase v11,evidence_rows_accepted,7786
+miRTarBase v11,raw_human_rows,8400
+mirnatarget,evidence_rows_accepted,7002
+mirnatarget,no_direct_primary_resource_pmid,358
+mirnatarget,no_functional_rna_assay,4407
+mirnatarget,raw_human_rows,11240
+omnipath,evidence_rows_accepted,22702
+omnipath,license_unresolved,3519
+omnipath,no_direct_primary_resource_pmid,18121
+omnipath,raw_human_rows,119983
+pathwayextra,evidence_rows_accepted,4968
+pathwayextra,no_direct_primary_resource_pmid,50549
+pathwayextra,raw_human_rows,70904
+tf_mirna,evidence_rows_accepted,117
+tf_mirna,no_direct_primary_resource_pmid,993
+tf_mirna,raw_human_rows,1236
+tf_mirna,sign_not_directly_supported,93
+tf_target,evidence_rows_accepted,10427
+tf_target,no_direct_primary_resource_pmid,42202
+tf_target,raw_human_rows,70522
